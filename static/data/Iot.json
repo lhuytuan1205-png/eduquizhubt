@@ -1,0 +1,2081 @@
+[
+    {
+        "id": 1,
+        "question": "Câu 1: IoT tiến hóa từ sự hội tụ của các công nghệ nào?",
+        "options": [
+            "Điện toán di động, dữ liệu lớn và internet",
+            "Công nghệ không dây, hệ thống vi cơ điện tử và Internet",
+            "Công nghệ không dây, trí tuệ nhân tạo và dữ liệu lớn",
+            "Cảm biến, điện toán đám mây và công nghệ máy học"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 2,
+        "question": "Câu 2: IoT phải có 2 thuộc tính nào sau đây?",
+        "options": [
+            "Phải có cảm biến và kết nối bluetooth",
+            "Phải có trao đổi dữ liệu và phân tích hệ thống",
+            "Phải có là ứng dụng internet và lấy được thông tin vật chủ",
+            "Không có câu trả lời nào đúng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 3,
+        "question": "Câu 3: Người được gọi là cha đẻ của IoT là ai?",
+        "options": [
+            "Vinton Gray Cerf",
+            "Satoshi Nakamoto",
+            "Hal Finney",
+            "Kevin Ashton"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 4,
+        "question": "Câu 4: Các công nghệ nào được sử dụng trong Iot",
+        "options": [
+            "Tất cả",
+            "RFID",
+            "Bluetooth",
+            "Wifi"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 5,
+        "question": "Câu 5: Các thiết bị IoT trong nhà giúp ích trong việc nào sau đây?",
+        "options": [
+            "Tự động hóa",
+            "Tiết kiệm năng lượng",
+            "Tất cả các câu trả lời là chính xác",
+            "An toàn và bảo mật"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 6,
+        "question": "Câu 6: Một số tính năng mà ô tô thông minh có thể cung cấp là gì?",
+        "options": [
+            "Xác định vị trí các điểm đỗ xe có sẵn",
+            "Gọi dịch vụ khẩn cấp trong trường hợp xảy ra tai nạn",
+            "Tự lái xe",
+            "Tất cả các tùy chọn đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 7,
+        "question": "Câu 7: Giao thông công cộng được hưởng lợi như thế nào từ internet vạn vật?",
+        "options": [
+            "Thông tin từ các thiết bị được kết nối với nhau được sử dụng để cải thiện chất lượng và bảo mật",
+            "Nếu tất cả ô tô cá nhân đều có IoT, thì phương tiện giao thông công cộng không còn cần thiết nữa",
+            "IoT làm giảm nhu cầu giao thông công cộng trong giờ cao điểm",
+            "Thông tin từ các thiết bị được kết nối với nhau được sử dụng để cung cấp dịch vụ được cá nhân hóa"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 8,
+        "question": "Câu 8: Trong ý tưởng về thiết bị di động, điểm hấp dẫn chính của máy tính xách tay khiến nó trở thành thiết bị phổ biến là gì?",
+        "options": [
+            "Chi phí của máy tính xách tay thấp hơn máy tính để bàn",
+            "Máy tính xách tay có chức năng máy tính để bàn có thể mang đi mọi nơi",
+            "Máy tính xách tay hiệu quả hơn máy tính để bàn",
+            "Không câu trả lời nào trong số này đúng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 9,
+        "question": "Câu 9: Phần cứng của Iot thu thập dữ liệu thông qua việc sử dụng ?",
+        "options": [
+            "Khúc xạ ánh sáng",
+            "Thiết bị Giám sát",
+            "Thiết bị truyền động",
+            "Cảm biến"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 10,
+        "question": "Câu 10: Thách thức nào giữa thiết bị IoT với các thiết bị thông minh hoặc thiết bị được kết nối?",
+        "options": [
+            "Giá trị mà chúng mang lại",
+            "Chi phí đầu tư",
+            "Các cách chúng được sử dụng",
+            "Tất cả các ý đều đúng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 11,
+        "question": "Câu 11: IOT là viết tắt?",
+        "options": [
+            "Internet of Things",
+            "Internet of Think",
+            "Internet of Technology",
+            "Intelligent of Technology"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 12,
+        "question": "Câu 12: Tuyên bố nào phù hợp nhất với Internet of Things?",
+        "options": [
+            "Internet of Things nhằm mục đích xây dựng phần mềm đáng tin cậy",
+            "Internet of Things nhằm kết nối con người và vạn vật",
+            "Internet of Things bao gồm hàng tỷ thiết bị trên khắp thế giới được kết nối với internet",
+            "Không có tuyên bố nào phù hợp"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 13,
+        "question": "Câu 13: Các thiết bị IoT phải được cập nhật khi nào?",
+        "options": [
+            "1 tuần cập nhật 1 lần",
+            "1 ngày cập nhật 1 lần",
+            "Phải luôn được cập nhật",
+            "1 tháng cập nhật 1 lần"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 14,
+        "question": "Câu 14: Một thiết bị nhận thông tin từ nhiều điểm trên mạng và truyền nó đến một mạng khác là gì?",
+        "options": [
+            "Cảm biến",
+            "Máy với Máy (M2M)",
+            "Dữ liệu lớn",
+            "Thiết bị đeo tay"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 15,
+        "question": "Câu 15: Nền tảng Internet of Things?",
+        "options": [
+            "Cung cấp các dịch vụ để truy cập, sử dụng hoặc tham gia vào Internet",
+            "Cho phép các thiết bị và ứng dụng giao tiếp với nhau",
+            "Cho phép các cá nhân và tổ chức làm cho trang web của họ có thể truy cập được",
+            "Không có phát biểu đúng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 16,
+        "question": "Câu 16: Ai đặt ra thuật ngữ IoT?",
+        "options": [
+            "IBM",
+            "Ross Ihaka",
+            "Kevin Ashton",
+            "Guido van Rossum"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 17,
+        "question": "Câu 17: Thuật ngữ IoT được đặt ra vào năm nào?",
+        "options": [
+            "2000",
+            "1999",
+            "2001",
+            "1998"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 18,
+        "question": "Câu 18: Thuật ngữ IIoT là viết tắt của những chữ nào?",
+        "options": [
+            "Index Internet of Technology",
+            "Intense Internet of Things",
+            "Incorporate Internet of Technology",
+            "Industrial Internet of Things"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 19,
+        "question": "Câu 19: Thành phần nào sau đây không phải là thành phần cơ bản của hệ thống IoT?",
+        "options": [
+            "Cảm biến",
+            "Giao diện người dùng",
+            "Máy biến áp",
+            "Kết nối và xử lý dữ liệu"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 20,
+        "question": "Câu 20: Giao thức MQTT là viết tắt của những chữ nào?",
+        "options": [
+            "Message Query Telemetry Transport",
+            "MetaQuery Telemetry Transport",
+            "Multiple Query Telemetry Transport",
+            "Multi-Queue Query Telemetry Transport"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 21,
+        "question": "Câu 21: DHCP sử dụng giao thức lớp vận chuyển nào?",
+        "options": [
+            "TCP",
+            "UDP",
+            "RSVP",
+            "DCCP"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 22,
+        "question": "Câu 22: Thiết bị nào không phải thiết bị mạng?",
+        "options": [
+            "Bridge",
+            "Switch",
+            "Traffic analyzer",
+            "Router"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 23,
+        "question": "Câu 23: Arduino UNO là gì?",
+        "options": [
+            "Protocol",
+            "Network",
+            "Software",
+            "Hardware device"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 24,
+        "question": "Câu 24: Thiết bị IoT nào dùng để thu thập dữ liệu từ thế giới thực?",
+        "options": [
+            "Actuators",
+            "Sensors",
+            "Microprocessors",
+            "Microcontrollers"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 25,
+        "question": "Câu 25: Thành phần của hệ thống IoT thực thi một chương trình là gì?",
+        "options": [
+            "Cảm biến",
+            "Bộ chuyển đổi kỹ thuật số sang tương tự",
+            "Bộ truyền động",
+            "Bộ vi điều khiển"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 26,
+        "question": "Câu 26: Thiết bị nào sau đây không thể được coi là thiết bị IoT?",
+        "options": [
+            "Đồng hồ thông minh",
+            "Điện thoại Android",
+            "Máy tính xách tay",
+            "Đèn huỳnh quang"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 27,
+        "question": "Câu 27: Mạng nào sau đây không phải là mạng không dây tầm ngắn?",
+        "options": [
+            "VPN",
+            "Wifi",
+            "Bluetooth",
+            "Điểm phát sóng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 28,
+        "question": "Câu 28: Thông số kỹ thuật quan trọng của cảm biến hình ảnh?",
+        "options": [
+            "Độ phân giải, kích thước điểm ảnh",
+            "Độ nhạy sáng, tốc độ phản hồi",
+            "Độ lệch màu",
+            "Tất cả phương án"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 29,
+        "question": "Câu 29: Phân loại cảm biến hình ảnh dựa trên tiêu chí nào?",
+        "options": [
+            "Công nghệ sản xuất chip",
+            "Kích thước và độ phân giải",
+            "Ứng dụng",
+            "Tất cả phương án"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 30,
+        "question": "Câu 30: Trong các thành phần liên kết trong IoT, thành phần nào nằm ở giữa sơ đồ biểu diễn IoT?",
+        "options": [
+            "Định danh",
+            "Cảm biến",
+            "Kết nối",
+            "Đối tượng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 31,
+        "question": "Câu 31: Bốn lĩnh vực công nghệ chính luôn gắn liền với sự phát triển xu thế IoT, chọn phương án đúng nhất?",
+        "options": [
+            "Phần cứng, truyền thông kết nối, phần mềm, ứng dụng",
+            "Phần cứng, phần mềm, thương mại, năng lượng",
+            "Phần cứng, phần mềm, dữ liệu lớn, internet",
+            "Phần mềm, internet, mã hóa, dữ liệu"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 32,
+        "question": "Câu 32: Giao nào là thức mạng dùng IPv6, cho phép quy định cơ chế đóng gói bản tin và nén header?",
+        "options": [
+            "Bluetooth",
+            "Zigbee",
+            "6LoWPAN",
+            "Z-wave"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 33,
+        "question": "Câu 33: Sóng WiFi truyền và phát tín hiệu ở tần số?",
+        "options": [
+            "1.4 GHz hoặc 2.3 GHz",
+            "6 GHz hoặc 10 GHz",
+            "15 GHz hoặc 30 GHz",
+            "2.4 GHz hoặc 5 GHz"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 34,
+        "question": "Câu 34: NFC (Near-Field Communications) là công nghệ kết nối không dây trong phạm vi tầm ngắn trong khoảng cách",
+        "options": [
+            "4 cm",
+            "15 cm",
+            "20 cm",
+            "25 cm"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 35,
+        "question": "Câu 35: Đâu là công nghệ không dây sử dụng các bóng đèn LED để truyền dữ liệu với tốc độ nhanh hơn Wifi tới 100 lần?",
+        "options": [
+            "Sigfox",
+            "Neul",
+            "LIFI",
+            "Thread"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 36,
+        "question": "Câu 36: Một cảm biến tốt tuân theo quy tắc nào?",
+        "options": [
+            "Nó nhạy cảm với thuộc tính được đo lường",
+            "Nó không nhạy cảm đến bất kỳ thuộc tính nào khác có thể gặp trong ứng dụng của nó",
+            "Nó không ảnh hưởng đến thuộc tính được đo lường",
+            "Tất cả phương án"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 37,
+        "question": "Câu 37: Chip xử lý hình ảnh CCD viết tắt là gì?",
+        "options": [
+            "Computer Controlled Display",
+            "Charge Coupled Device",
+            "Computer Crimes Divison",
+            "Coarse Control Damper"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 38,
+        "question": "Câu 38: Chip xử lý hình ảnh CMOS viết tắt là gì?",
+        "options": [
+            "Complementary Metal Oxide Semiconductor",
+            "Complementary Metal Oxide Silicon",
+            "Complementary Metal Oxide Substrate",
+            "Cargo Movement Operating System"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 39,
+        "question": "Câu 39: Trong Cảm biến lực Loadcell , thành phần Strain gauge là gì?",
+        "options": [
+            "Là một thanh kim loại chịu tải có tính đàn hồi, thường là hợp kim nhôm",
+            "Là một loại điện trở đặc biệt. Được cấp nguồn điện và giá trị điện trở thay đổi khi bị tác động lực lên nó",
+            "Là một hình thanh kim loại vòng tròn cố định trên thiết bị, có khả năng chịu tải tốt chuyên truyền điện và nhiệt",
+            "Không có đáp án đúng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 40,
+        "question": "Câu 40: Trong Cảm biến lực Loadcell , thành phần thân loadcell là gì?",
+        "options": [
+            "Là một thanh kim loại chịu tải có tính đàn hồi, thường là hợp kim nhôm",
+            "Là một loại điện trở đặc biệt. Được cấp nguồn điện và giá trị điện trở thay đổi khi bị tác động lực lên nó",
+            "Là một hình thanh kim loại vòng tròn cố định trên thiết bị, có khả năng chịu tải tốt chuyên truyền điện và nhiệt",
+            "Không có đáp án đúng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 41,
+        "question": "Câu 41: Cảm biến khói nào sử dụng các chất đồng vị phóng xạ để hoạt động?",
+        "options": [
+            "Cả (a) và (b) đều đúng",
+            "(b) Cảm biến khói quang điện",
+            "(a) Cảm biến khói Ion hóa",
+            "Cả (a) và (b) đều sai"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 42,
+        "question": "Câu 42: Cảm biến hồng ngoại thụ động có đặc điểm gì?",
+        "options": [
+            "Khi vật thể đến gần với cảm biến, thiết bị sẽ phát ra ánh sáng hồng ngoại từ đèn Led và sẽ phản xạ vào vật thể trở lại mà người nhận có thể nhận thấy được",
+            "Chỉ phát hiện ra được bức xạ từ các vật thể khác như người, động vật hay nguồn nhiệt, chứ sẽ không phát ra tia hồng ngoại",
+            "Phát hiện mọi vật thể, với khoảng cách giới hạn",
+            "Không có đáp án đúng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 43,
+        "question": "Câu 43: Light Sensor/Photoelectric Sensor là tên gọi của cảm biến nào?",
+        "options": [
+            "Cảm biến rò rỉ",
+            "Cảm biến hạt",
+            "Cảm biến quang",
+            "Cảm biến chuyển động"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 44,
+        "question": "Câu 44: Đâu là ưu điểm của cảm biến hồng ngoại?",
+        "options": [
+            "Có độ nhạy cao trong việc xác định vật thể phát ra bức xạ hồng ngoại trong không gian",
+            "Phạm vi quét cảm biến hồng ngoại không có góc bị chết",
+            "Điều kiện nhiệt độ môi trường. Những môi trường có nhiệt độ cao thì cảm biến sẽ hoạt động hiệu quả",
+            "Không bị nhầm lẫn khi phát hiện ra chuyển động"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 45,
+        "question": "Câu 45: Đâu là các hãng sản xuất hình ảnh?",
+        "options": [
+            "AUTONICS",
+            "MISUMI",
+            "SUNX",
+            "Tất cả các ý trên"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 46,
+        "question": "Câu 46: Công nghệ nhiều lớp cho phép cung cấp, quản lý và tự động hóa đơn giản các thiết bị được kết nối trong IoT?",
+        "options": [
+            "Machine Learning (ML )",
+            "Artificial Intelligence (AI)",
+            "IoT Platform",
+            "Robotic Process Automation (RPA)"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 47,
+        "question": "Câu 47: Cách thức truyền dữ liệu trong IoT là gì?",
+        "options": [
+            "Blutooth",
+            "Zigbee",
+            "Z-wave",
+            "Tất cả đáp án"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 48,
+        "question": "Câu 48: LoRaWAN là gì?",
+        "options": [
+            "Giao thức truyền thông không dây cho IoT",
+            "Ngôn ngữ lập trình cho IoT",
+            "Công nghệ kết nối dữ liệu sản xuất",
+            "Màn hình cảm ứng cho IoT"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 49,
+        "question": "Câu 49: Mục đích chính của IoT là gì ?",
+        "options": [
+            "Tạo ra một Internet mới dành riêng cho các thiết bị di động",
+            "Kết nối các thiết bị và đối tượng để chia sẻ dữ liệu",
+            "Mở rộng sự phổ biến của trò chơi trực tuyến",
+            "Tăng cường an ninh mạng cho doanh nghiệp"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 50,
+        "question": "Câu 50: 5G là gì và vai trò của nó trong IoT là gì?",
+        "options": [
+            "Một loại cảm biến tiên tiến được sử dụng trong IoT",
+            "Một dạng phân tích dữ liệu trong IoT",
+            "Một mô hình kinh doanh cho các ứng dụng IoT",
+            "Tiêu chuẩn kết nối không dây mới với tốc độ nhanh và độ trễ thấp, hỗ trợ việc triển khai IoT"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 51,
+        "question": "Câu 51: Giao thức nào làm trung gian cho các gói tin trên lớp ứng dụng với mục đích thay thế các hệ thống truyền tin độc quyền và không tương thích trong IoT?",
+        "options": [
+            "DDS",
+            "MQTT",
+            "CoAP",
+            "AMQP"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 52,
+        "question": "Câu 52: Hệ thống nhúng được hiểu như thế nào ?",
+        "options": [
+            "Là hệ thống tự trị các nhúng trong môi trường hoặc hệ thống mẹ",
+            "Là hệ thống kết hợp phần mềm và phần cứng để giải quyết các bài toán chuyên dụng",
+            "Là hệ thống có khả năng tự động hóa cao và hoạt động ổn định",
+            "Tất cả các phương án trên"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 53,
+        "question": "Câu 53: Hệ thống nhúng được thiết kế để thực hiện nhiệm vụ chuyên dụng nào?",
+        "options": [
+            "Đảm bảo tính an toàn và ứng dụng trong các lĩnh vực cụ thể",
+            "Tối ưu hóa hiệu suất và giảm thiểu chi phí sản xuất",
+            "Tăng cường tính linh hoạt và đa dạng của hệ thống",
+            "Tất cả các phương án trên"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 54,
+        "question": "Câu 54: Đâu không phải là đặc điểm của hệ thống nhúng?",
+        "options": [
+            "Tính tương tác và kết nối mạng lưới rộng lớn",
+            "Tính hoạt động ổn định và tự động hóa cao",
+            "Tính linh hoạt và đa dạng trong việc thực hiện các nhiệm vụ",
+            "Tính chuyên dụng, không phải là hệ thống máy tính đa chức năng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 55,
+        "question": "Câu 55: IoT được hiểu như thế nào so với hệ thống nhúng?",
+        "options": [
+            "IoT là một công nghệ độc lập, trong khi hệ thống nhúng là một phần của IoT",
+            "IoT là một hệ thống tổng hợp, trong khi hệ thống nhúng là một phần của hệ thống IoT",
+            "IoT là một công nghệ chủ đạo, trong khi hệ thống nhúng chủ yếu tập trung vào việc điều khiển các thiết bị trong một hệ thống cụ thể",
+            "IoT là một mạng lưới các thiết bị kết nối qua Internet, trong khi hệ thống nhúng là một tập hợp con của IoT"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 56,
+        "question": "Câu 56: Cảm biến quang loại nào sử dụng trong công nghiệp sản xuất và tự động hóa có khả năng phát hiện vật thể khá xa?",
+        "options": [
+            "Cảm biến quang khuếch tán",
+            "Cảm biến quang hồng ngoại",
+            "Cảm biến gương phản xạ",
+            "Tầm xa đều như nhau"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 57,
+        "question": "Câu 57: Tổ chức hay ai là người sáng tạo ra Raspberry Pi?",
+        "options": [
+            "Sinh viên Hernando Barragan",
+            "Bởi hãng Espressif Systems",
+            "Eben Upton",
+            "Google"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 58,
+        "question": "Câu 58: Tổ chức hay ai là người tham gia chính sáng tạo ra Arduino?",
+        "options": [
+            "Sinh viên Hernando Barragan",
+            "Eben Upton",
+            "Bởi hãng Espressif Systems",
+            "Google"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 59,
+        "question": "Câu 59: Raspberry Pi dùng ngôn ngữ lập trình nào chính thức?",
+        "options": [
+            "Java",
+            "C#",
+            "Go",
+            "Python"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 60,
+        "question": "Câu 60: Raspberry Pi hỗ trợ trên nền tảng và phần mềm nào?",
+        "options": [
+            "Raspbian",
+            "Raspbmc",
+            "OSMC",
+            "Tất cả đáp án đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 61,
+        "question": "Câu 61: Arduino đã chính thức được giới thiệu năm?",
+        "options": [
+            "2008",
+            "2007",
+            "2005",
+            "2006"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 62,
+        "question": "Câu 62: Arduino ra đời ở nước nào?",
+        "options": [
+            "Mỹ",
+            "Ý",
+            "Pháp",
+            "Nga"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 63,
+        "question": "Câu 63: Khi làm việc với UPnP, một thiết bị tự gán cái gì của chính nó?",
+        "options": [
+            "Địa chỉ UpnP",
+            "Địa chỉ gửi thư",
+            "Địa chỉ doanh nghiệp",
+            "Địa chỉ IP"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 64,
+        "question": "Câu 64: Dịch vụ nào đã được sử dụng làm mẫu thử các mối đe dọa của trung tâm điều khiển?",
+        "options": [
+            "Google Play",
+            "Amazon Echo",
+            "Apple Store",
+            "Tất cả đáp án"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 65,
+        "question": "Câu 65: Những thách thức lớn của IoT là gì?",
+        "options": [
+            "An ninh và sự riêng tư",
+            "Không có gì cả",
+            "Chia sẻ thông tin",
+            "Nó rất dễ tạo và thực hiện"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 66,
+        "question": "Câu 66: Phát biểu đúng nhất về dữ liệu khi sử dụng IoT là gì ?",
+        "options": [
+            "Dữ liệu thu được rất khó quan sát",
+            "Dữ liệu thu được hạn chế",
+            "Dữ liệu thu được theo thời gian thực",
+            "Dữ liệu thu được rất khó phân tích"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 67,
+        "question": "Câu 67: Điều nào sau đây là nhược điểm của việc sử dụng IoT?",
+        "options": [
+            "Chi phí quá đắt",
+            "Lối sống xấu đi",
+            "Năng suất không tăng",
+            "Quá phụ thuộc vào công nghệ"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 68,
+        "question": "Câu 68: Ngôn ngữ ưa thích cho phân tích IoT là ngôn ngữ nào?",
+        "options": [
+            "Python",
+            "HTML",
+            "PHP",
+            "C++"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 69,
+        "question": "Câu 69: Thành phần nào tham gia vận hành phần tử cốt lõi của IoT?",
+        "options": [
+            "PaaS",
+            "SaaS",
+            "IaaS",
+            "Nhà cung cấp dịch vụ IoT"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 70,
+        "question": "Câu 70: Lợi thế nào không chính xác đối với IoT?",
+        "options": [
+            "Thu thập dữ liệu nâng cao",
+            "Bảo mật",
+            "Giảm thiểu lãng phí",
+            "Cải thiện sự tham gia của khách hàng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 71,
+        "question": "Câu 71: Bước cuối cùng của việc truyền dữ liệu đáng tin cậy là gì?",
+        "options": [
+            "Khởi tạo",
+            "Chuyển tiếp tin nhắn",
+            "Phát hiện tin nhắn bị mất",
+            "Phục hồi có chọn lọc"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 72,
+        "question": "Câu 72: Giao thức được sử dụng để liên kết tất cả các thiết bị trong IoT?",
+        "options": [
+            "Mạng",
+            "UDP",
+            "HTTP",
+            "TCP/IP"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 73,
+        "question": "Câu 73: Arduino IDE được viết bằng ngôn ngữ lập trình nào?",
+        "options": [
+            "Java",
+            "JavaScript",
+            "Python",
+            "C/C++"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 74,
+        "question": "Câu 74: Mạng IoT có phạm vi ngắn nhất là mạng nào trong các mạng sau?",
+        "options": [
+            "SigFox",
+            "LPWAN",
+            "Short network",
+            "Short-range wireless network"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 75,
+        "question": "Câu 75: Giao thức nhẹ (lightweight protocol) là giao thức nào trong số các giao thức sau?",
+        "options": [
+            "IP",
+            "CoAP",
+            "HTTP",
+            "MQTT"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 76,
+        "question": "Câu 76: Công nghệ nào sau đây không phải là công nghệ ở lớp liên kết dữ liệu?",
+        "options": [
+            "wifi",
+            "UART",
+            "Bluetooth",
+            "HTTP"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 77,
+        "question": "Câu 77: MQTT dựa trên kiến trúc nào?",
+        "options": [
+            "Client-server architecture",
+            "Publish-subscribe architecture",
+            "Peer-to-peer architecture",
+            "Request-responde architecture"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 78,
+        "question": "Câu 78: Thuật ngữ LPWAN là viết tắt của những chữ nào?",
+        "options": [
+            "Low Power Wide Area Network",
+            "Low Protocol Wide Area Network",
+            "Long Power Wide Area Network",
+            "Long Protocol Wide Area Network"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 79,
+        "question": "Câu 79: Mô hình mạng sử dụng cho ZigBee Smart Energy?",
+        "options": [
+            "Star Topology",
+            "Bus Topology",
+            "Ring Topology",
+            "Không cần mô hình"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 80,
+        "question": "Câu 80: Công nghệ cảm biến hình ảnh nào cần ít điện năng hơn?",
+        "options": [
+            "CCD",
+            "ADC",
+            "CMOS",
+            "Nikon Coolpix"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 81,
+        "question": "Câu 81: Arduino Uno R3 dùng vi điều khiển gì?",
+        "options": [
+            "Quad core Cortex-A72",
+            "Intel® Atom ™ SoC",
+            "Atmega 328",
+            "Tensilica Diamond Standard 106Micro"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 82,
+        "question": "Câu 82: Raspberry Pi 4 Model B dùng vi điều khiển gì?",
+        "options": [
+            "Atmega 328",
+            "Quad core Cortex-A72",
+            "Intel® Atom ™ SoC",
+            "Tensilica Diamond Standard 106Micro"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 83,
+        "question": "Câu 83: Cổng bảo mật tiêu chuẩn của MQTT là cổng nào?",
+        "options": [
+            "1883",
+            "8000",
+            "8888",
+            "8883"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 84,
+        "question": "Câu 84: Phạm vi của z-wave có khoảng cách là bao nhiêu mét?",
+        "options": [
+            "30-100m",
+            "300-1000 m",
+            "<10m",
+            "100-1000m"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 85,
+        "question": "Câu 85: Tần số của z-wave là bao nhiêu GHz?",
+        "options": [
+            "708,49 GHz",
+            "888,42 GHz",
+            "928,49 GHz",
+            "908,42GHz"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 86,
+        "question": "Câu 86: I2C là viết tắt của những chữ nào?",
+        "options": [
+            "Internet Integrated Communication",
+            "Integrated Internet Communication",
+            "Inter-Integrated Communication",
+            "Internet Instigate Communication"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 87,
+        "question": "Câu 87: Thiết bị nào không phải thiết bị truyền động (actuator) trong IoT?",
+        "options": [
+            "Stepper motor",
+            "Celling fan",
+            "RGB LED",
+            "Raspberry Pi"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 88,
+        "question": "Câu 88: Giao thức nào không tồn tại trong tầng liên kết dữ liệu (data link)?",
+        "options": [
+            "ZigBee Smart Energy",
+            "LoRaWAN",
+            "WirelessHART",
+            "Secure MQTT"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 89,
+        "question": "Câu 89: NFC có thể truyền dữ liệu ở tốc độ nào?",
+        "options": [
+            "424 Kb/giây",
+            "848 Kb/giây",
+            "216 Kb/giây",
+            "Tất cả các phương án trên"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 90,
+        "question": "Câu 90: Phạm vi của Bluetooth 4.2?",
+        "options": [
+            "50m-150m",
+            "1m-20m",
+            "20m-40m",
+            "300m - 500m Phần 2"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 91,
+        "question": "Câu 1: Cơ chế nào giúp bảo đảm tính toàn vẹn dữ liệu trong khi truyền IoT?",
+        "options": [
+            "HTTP",
+            "FTP",
+            "AES",
+            "WEP"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 92,
+        "question": "Câu 2: Giao thức CoAP sử dụng mô hình truyền thông nào?",
+        "options": [
+            "Streaming",
+            "Publish-subscribe",
+            "Peer-to-peer",
+            "Request-response"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 93,
+        "question": "Câu 3: Thiết bị nào sau đây là actuator trong hệ thống IoT?",
+        "options": [
+            "Router",
+            "Bridge",
+            "Servo motor",
+            "Nhiệt kế"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 94,
+        "question": "Câu 4: Lợi ích của việc sử dụng IPv6 trong IoT là gì?",
+        "options": [
+            "Chỉ sử dụng cho mạng nội bộ",
+            "Hỗ trợ được nhiều địa chỉ hơn",
+            "Giảm tốc độ truyền",
+            "Tăng độ trễ"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 95,
+        "question": "Câu 5: Zigbee hoạt động chủ yếu ở băng tần nào?",
+        "options": [
+            "868 MHz",
+            "2.4 GHz",
+            "5 GHz",
+            "900 MHz"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 96,
+        "question": "Câu 6: Broker trong MQTT có vai trò gì?",
+        "options": [
+            "Lưu trữ dữ liệu dài hạn",
+            "Chuẩn hóa định dạng dữ liệu",
+            "Điều phối tin nhắn giữa các client",
+            "Mạng chuyển tín hiệu không dây"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 97,
+        "question": "Câu 7: Một trong những topology phổ biến của mạng LoRaWAN là gì?",
+        "options": [
+            "Star-of-stars topology",
+            "Ring topology",
+            "Bus topology",
+            "Mesh topology"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 98,
+        "question": "Câu 8: IoT phải có 2 thuộc tính nào sau đây?",
+        "options": [
+            "Không có câu trả lời nào đúng",
+            "Phải có cảm biến và kết nối bluetooth",
+            "Phải có là ứng dụng internet và lấy được thông tin vật chủ",
+            "Phải có trao đổi dữ liệu và phân tích hệ thống"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 99,
+        "question": "Câu 9: \"Digital Twin\" trong IoT có nghĩa là gì?",
+        "options": [
+            "Mô hình số hóa của thiết bị thực",
+            "Công cụ phân tích mã nguồn",
+            "Thiết bị thay thế",
+            "Bản sao sao chép dữ liệu"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 100,
+        "question": "Câu 10: Gateway trong kiến trúc IoT có chức năng chính là gì?",
+        "options": [
+            "Kết nối trực tiếp cảm biến với người dùng",
+            "Chuẩn hóa dữ liệu, chuyển đổi giao thức và định tuyến",
+            "Cung cấp điện năng cho cả hệ thống",
+            "Lưu trữ dữ liệu dài hạn"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 101,
+        "question": "Câu 11: Định nghĩa “edge computing\" trong IoT là gì?",
+        "options": [
+            "Chuyển hệ thống lên máy chủ trung tâm",
+            "Xử lý dữ liệu ngay tại thiết bị hoặc gần nguồn dữ liệu",
+            "Sử dụng mạng 5G để truyền dữ liệu",
+            "Lưu trữ tập trung trên đám mây (cloud)"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 102,
+        "question": "Câu 12: Các thiết bị trong hệ thống IoT thường tích hợp những gì?",
+        "options": [
+            "Chỉ có cảm biến",
+            "Cảm biến và cơ cấu truyền động",
+            "Không cần tích hợp gì",
+            "Chỉ có cơ cấu truyền động"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 103,
+        "question": "Câu 13: Kiến trúc IoT phổ biến nhất gồm bao nhiêu lớp?",
+        "options": [
+            "5 lớp",
+            "6 lớp",
+            "4 lớp",
+            "3 lớp"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 104,
+        "question": "Câu 14: Các lớp trong kiến trúc IoT phổ biến bao gồm:",
+        "options": [
+            "Trí giác, ứng dụng, lưu trữ, bảo mật",
+            "Mạng, hỗ trợ, lưu trữ, ứng dụng",
+            "Trí giác, mạng, hỗ trợ, ứng dụng",
+            "Trí giác, mạng, ứng dụng, bảo mật"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 105,
+        "question": "Câu 15: Giao thức MQTT được thiết kế để làm gì?",
+        "options": [
+            "Kết nối mạng WiFi",
+            "Quản lý cơ sở dữ liệu",
+            "Truyền thông tin giữa các thiết bị với năng lượng thấp",
+            "Truyền dữ liệu video"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 106,
+        "question": "Câu 16: CoAP được thiết kế cho loại thiết bị nào?",
+        "options": [
+            "Thiết bị tốc độ cao",
+            "Thiết bị ràng buộc về tài nguyên",
+            "Thiết bị lưu trữ lớn",
+            "Thiết bị không cần kết nối Internet"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 107,
+        "question": "Câu 17: AMQP là viết tắt của:",
+        "options": [
+            "Advanced Message Queue Protocol",
+            "Active Message Queue Protocol",
+            "Application Messaging Queue Protocol",
+            "Advanced Messaging Queue Protocol"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 108,
+        "question": "Câu 18: Giao thức AMQP thường sử dụng Message Broker nào?",
+        "options": [
+            "Apache Kafka",
+            "ActiveMQ",
+            "RabbitMQ",
+            "Mosquitto"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 109,
+        "question": "Câu 19: DDS (Data Distribution Service) phù hợp với ứng dụng nào?",
+        "options": [
+            "Truyền dữ liệu video streaming",
+            "Gửi email",
+            "Hệ thống thời gian thực",
+            "Quản lý cơ sở dữ liệu"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 110,
+        "question": "Câu 20: Công nghệ truyền dữ liệu nào có phạm vi 50-150m?",
+        "options": [
+            "LoRa",
+            "Bluetooth",
+            "Zigbee",
+            "Z-Wave"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 111,
+        "question": "Câu 21: BLE (Bluetooth Low Energy) được thiết kế để:",
+        "options": [
+            "Truyền dữ liệu tốc độ cao",
+            "Kết nối mạng di động",
+            "Tiêu thụ năng lượng thấp",
+            "Truyền file dung lượng lớn"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 112,
+        "question": "Câu 22: Zigbee hoạt động ở tần số nào?",
+        "options": [
+            "5 GHz",
+            "2.4 GHz",
+            "868 MHz",
+            "900 MHz"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 113,
+        "question": "Câu 23: Zigbee phù hợp với ứng dụng nào?",
+        "options": [
+            "Truyền dữ liệu qua mạng di động",
+            "Smarthome và khu vực đô thị",
+            "Kết nối vệ tinh",
+            "Truyền video trực tuyến"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 114,
+        "question": "Câu 24: Z-Wave hoạt động ở dải tần nào?",
+        "options": [
+            "868 MHz",
+            "5 GHz",
+            "900 MHz",
+            "2.4 GHz"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 115,
+        "question": "Câu 25: Z-Wave có tốc độ truyền dữ liệu tối đa bao nhiêu?",
+        "options": [
+            "600 Mbps",
+            "1 Mbps",
+            "100 kbps",
+            "250 kbps"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 116,
+        "question": "Câu 26: 6LoWPAN là giao thức thuộc lớp nào?",
+        "options": [
+            "Trí giác",
+            "Mạng",
+            "Hỗ trợ",
+            "Ứng dụng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 117,
+        "question": "Câu 27: 6LoWPAN sử dụng giao thức nào làm nền tảng?",
+        "options": [
+            "Zigbee",
+            "Bluetooth",
+            "IPv6",
+            "WiFi"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 118,
+        "question": "Câu 28: Thread là giao thức được thiết kế cho:",
+        "options": [
+            "Kết nối mạng di động",
+            "Truyền dữ liệu tốc độ cao",
+            "Truyền video",
+            "Tự động hóa trong nhà và tòa nhà"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 119,
+        "question": "Câu 29: Tốc độ tối đa của WiFi chuẩn 802.11n là bao nhiêu?",
+        "options": [
+            "300 Mbps",
+            "150 Mbps",
+            "1 Gbps",
+            "600 Mbps"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 120,
+        "question": "Câu 30: Mạng di động Cellular hỗ trợ chuẩn nào?",
+        "options": [
+            "Thread",
+            "GSM, UMTS, LTE",
+            "Zigbee",
+            "Z-Wave"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 121,
+        "question": "Câu 31: Sigfox phù hợp với ứng dụng nào?",
+        "options": [
+            "Truyền dữ liệu tốc độ cao",
+            "Kết nối mạng nội bộ",
+            "Ứng dụng IoT cần truyền dữ liệu nhỏ, khoảng cách xa",
+            "Truyền video"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 122,
+        "question": "Câu 32: LoRa có phạm vi truyền tối đa bao nhiêu?",
+        "options": [
+            "15 km",
+            "50 km",
+            "100 km",
+            "1 km"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 123,
+        "question": "Câu 33: LiFi sử dụng công nghệ gì để truyền dữ liệu?",
+        "options": [
+            "Từ trường",
+            "Sóng vô tuyến",
+            "Sóng siêu âm",
+            "Ánh sáng khả kiến"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 124,
+        "question": "Câu 34: Neul là công nghệ truyền dữ liệu thuộc loại nào?",
+        "options": [
+            "Mạng nội bộ",
+            "Mạng vệ tinh",
+            "Mạng diện rộng công suất thấp",
+            "Mạng di động"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 125,
+        "question": "Câu 35: Cảm biến được định nghĩa là gì?",
+        "options": [
+            "Thiết bị điều khiển động cơ",
+            "Thiết bị lưu trữ dữ liệu",
+            "Thiết bị truyền dữ liệu qua Internet",
+            "Thiết bị thu nhận và chuyển đổi tín hiệu vật lý thành tín hiệu điện"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 126,
+        "question": "Câu 36: Cảm biến được phân loại dựa trên lĩnh vực nào?",
+        "options": [
+            "Cơ khí, điện tử, quang học",
+            "Vật lý, hóa học, sinh học",
+            "Kích thước, trọng lượng, độ bền",
+            "Tần số, công suất, năng lượng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 127,
+        "question": "Câu 37: Cảm biến chủ động khác cảm biến thụ động ở điểm nào?",
+        "options": [
+            "Cảm biến chủ động không thu nhận tín hiệu",
+            "Cảm biến thụ động có độ chính xác cao hơn",
+            "Cảm biến chủ động cần nguồn năng lượng để hoạt động",
+            "Cảm biến chủ động không cần nguồn năng lượng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 128,
+        "question": "Câu 38: Cảm biến tiếp xúc là gì?",
+        "options": [
+            "Cảm biến sử dụng sóng vô tuyến",
+            "Cảm biến hoạt động qua ánh sáng",
+            "Cảm biến không cần tiếp xúc với vật thể",
+            "Cảm biến cần tiếp xúc trực tiếp với vật thể"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 129,
+        "question": "Câu 39: Độ lệch của cảm biến được hiểu là:",
+        "options": [
+            "Độ phân giải tối đa của cảm biến",
+            "Sai số giữa giá trị đo và giá trị thực",
+            "Tốc độ phản hồi của cảm biến",
+            "Phạm vi đo của cảm biến"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 130,
+        "question": "Câu 40: Độ phân giải của cảm biến là gì?",
+        "options": [
+            "Tốc độ truyền dữ liệu của cảm biến",
+            "Khoảng cách tối đa cảm biến có thể hoạt động",
+            "Đơn vị nhỏ nhất mà cảm biến có thể đo được",
+            "Độ bền của cảm biến"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 131,
+        "question": "Câu 41: Cảm biến hình ảnh được sử dụng để:",
+        "options": [
+            "Đo nhiệt độ",
+            "Phát hiện chuyển động",
+            "Chụp và xử lý hình ảnh",
+            "Đo áp suất"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 132,
+        "question": "Câu 42: Cảm biến nhiệt độ thường sử dụng nguyên lý nào?",
+        "options": [
+            "Sự thay đổi áp suất",
+            "Sự thay đổi từ trường",
+            "Sự thay đổi điện trở hoặc điện áp theo nhiệt độ",
+            "Sự thay đổi tần số sóng vô tuyến"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 133,
+        "question": "Câu 43: Cảm biến gia tốc được ứng dụng trong:",
+        "options": [
+            "Đo độ ẩm",
+            "Đo áp suất",
+            "Đo ánh sáng",
+            "Phát hiện chuyển động và gia tốc"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 134,
+        "question": "Câu 44: Cảm biến bức xạ mặt trời được gọi là gì?",
+        "options": [
+            "Thermometer",
+            "Pyranometer",
+            "Barometer",
+            "Hygrometer"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 135,
+        "question": "Câu 45: Cảm biến bức xạ mặt trời silicon-cell có đặc điểm gì?",
+        "options": [
+            "Độ chính xác cao trong điều kiện nhiều mây",
+            "Hiệu suất tốt trong mọi điều kiện thời tiết",
+            "Thời gian đáp ứng nhanh, giá thành thấp",
+            "Không cần bảo trì"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 136,
+        "question": "Câu 46: Cảm biến bức xạ được ứng dụng trong lĩnh vực nào?",
+        "options": [
+            "Công nghệ phần mềm",
+            "Giao thông vận tải",
+            "Truyền thông không dây",
+            "Năng lượng tái tạo, nông nghiệp, khoa học"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 137,
+        "question": "Câu 47: Cảm biến tiệm cận có chức năng chính là gì?",
+        "options": [
+            "Phát hiện vật thể gần mà không cần tiếp xúc",
+            "Đo áp suất",
+            "Đo độ ẩm",
+            "Đo nhiệt độ"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 138,
+        "question": "Câu 48: Cảm biến tiệm cận hoạt động dựa trên nguyên lý nào?",
+        "options": [
+            "Áp suất",
+            "Từ trường, điện dung, hoặc quang học",
+            "Nhiệt độ",
+            "Độ ẩm"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 139,
+        "question": "Câu 49: Cảm biến áp suất thường được sử dụng để đo gì?",
+        "options": [
+            "Độ ẩm",
+            "Ánh sáng",
+            "Áp suất khí hoặc chất lỏng",
+            "Nhiệt độ"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 140,
+        "question": "Câu 50: Cảm biến áp suất nước được sử dụng để:",
+        "options": [
+            "Đo tốc độ gió",
+            "Đo ánh sáng",
+            "Đo mực nước trong bể hoặc đường ống",
+            "Đo độ ẩm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 141,
+        "question": "Câu 51: Cảm biến áp suất khí nén thường được sử dụng trong:",
+        "options": [
+            "Hệ thống khí nén công nghiệp",
+            "Hệ thống âm thanh",
+            "Hệ thống chiếu sáng",
+            "Hệ thống tưới tiêu"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 142,
+        "question": "Câu 52: Cảm biến áp suất màng phù hợp với ngành nào?",
+        "options": [
+            "Viễn thông",
+            "Thực phẩm",
+            "Giao thông",
+            "Xây dựng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 143,
+        "question": "Câu 53: Cảm biến vị trí được sử dụng để:",
+        "options": [
+            "Đo áp suất",
+            "Đo nhiệt độ",
+            "Xác định vị trí hoặc khoảng cách của vật thể",
+            "Đo độ ẩm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 144,
+        "question": "Câu 54: Cảm biến vị trí quang hoạt động dựa trên:",
+        "options": [
+            "Từ trường",
+            "Ánh sáng phản xạ hoặc giao thoa",
+            "Áp suất",
+            "Nhiệt độ"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 145,
+        "question": "Câu 55: Cảm biến vị trí được ứng dụng trong:",
+        "options": [
+            "Truyền dữ liệu qua mạng",
+            "Đo ánh sáng",
+            "Định vị GPS, điều khiển máy bay không người lái",
+            "Đo độ ẩm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 146,
+        "question": "Câu 56: Cảm biến quang điện được sử dụng để:",
+        "options": [
+            "Đo độ ẩm",
+            "Đo nhiệt độ",
+            "Phát hiện ánh sáng hoặc vật thể qua ánh sáng",
+            "Đo áp suất"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 147,
+        "question": "Câu 57: Cảm biến chuyển động thường được sử dụng trong:",
+        "options": [
+            "Hệ thống an ninh",
+            "Hệ thống chiếu sáng công cộng",
+            "Hệ thống âm thanh",
+            "Hệ thống tưới tiêu"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 148,
+        "question": "Câu 58: Cảm biến độ ẩm được sử dụng để:",
+        "options": [
+            "Đo áp suất",
+            "Đo độ ẩm trong môi trường",
+            "Đo gia tốc",
+            "Đo ánh sáng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 149,
+        "question": "Câu 59: Cảm biến khuyết tật được ứng dụng trong:",
+        "options": [
+            "Đo ánh sáng",
+            "Truyền dữ liệu",
+            "Kiểm tra chất lượng sản phẩm công nghiệp",
+            "Đo nhiệt độ"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 150,
+        "question": "Câu 60: Cảm biến ngọn lửa thường được sử dụng trong:",
+        "options": [
+            "Hệ thống âm thanh",
+            "Hệ thống phòng cháy chữa cháy",
+            "Hệ thống chiếu sáng",
+            "Hệ thống tưới tiêu"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 151,
+        "question": "Câu 61: Cảm biến điện được sử dụng để:",
+        "options": [
+            "Đo áp suất",
+            "Đo ánh sáng",
+            "Đo các thông số điện như điện áp, dòng điện",
+            "Đo độ ẩm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 152,
+        "question": "Câu 62: Cảm biến không tiếp xúc có đặc điểm gì?",
+        "options": [
+            "Chỉ đo được nhiệt độ",
+            "Chỉ hoạt động trong môi trường nước",
+            "Phát hiện vật thể mà không cần tiếp xúc",
+            "Cần tiếp xúc trực tiếp với vật thể"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 153,
+        "question": "Câu 63: Cảm biến bức xạ RK200-04 được sử dụng để đo gì?",
+        "options": [
+            "Độ ẩm",
+            "Bức xạ mặt trời",
+            "Áp suất",
+            "Nhiệt độ"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 154,
+        "question": "Câu 64: Cảm biến áp suất lò hơi cần lưu ý điều gì khi chọn mua?",
+        "options": [
+            "Độ ẩm môi trường",
+            "Nhiệt độ hoạt động của lò",
+            "Tần số sóng vô tuyến",
+            "Phạm vi truyền dữ liệu"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 155,
+        "question": "Câu 65: Lớp vận chuyển trong IoT đảm nhiệm vai trò gì?",
+        "options": [
+            "Truyền dữ liệu giữa các thiết bị",
+            "Xử lý dữ liệu",
+            "Hiển thị dữ liệu",
+            "Lưu trữ dữ liệu"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 156,
+        "question": "Câu 66: Lớp mạng trong IoT sử dụng giao thức nào?",
+        "options": [
+            "SMTP",
+            "HTTP",
+            "IPv4, IPv6",
+            "FTP"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 157,
+        "question": "Câu 67: Tường lửa trong IoT có vai trò gì?",
+        "options": [
+            "Lưu trữ dữ liệu",
+            "Bảo vệ hệ thống khỏi các cuộc tấn công mạng",
+            "Truyền dữ liệu",
+            "Xử lý dữ liệu"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 158,
+        "question": "Câu 68: Cisco Packet Tracer được sử dụng để làm gì?",
+        "options": [
+            "Thiết kế phần cứng",
+            "Quản lý cơ sở dữ liệu",
+            "Mô phỏng và xây dựng hệ thống mạng IoT",
+            "Lập trình phần mềm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 159,
+        "question": "Câu 69: Arduino được sử dụng để làm gì trong IoT?",
+        "options": [
+            "Thiết kế giao diện người dùng",
+            "Truyền dữ liệu qua mạng di động",
+            "Lập trình và điều khiển thiết bị IoT",
+            "Lưu trữ dữ liệu"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 160,
+        "question": "Câu 70: Ứng dụng IoT hàng đầu thuộc lĩnh vực nào?",
+        "options": [
+            "Phát triển phần mềm",
+            "Giáo dục trực tuyến",
+            "Smarthome, y tế, nông nghiệp",
+            "Truyền thông quảng cáo"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 161,
+        "question": "Câu 71: Mạng vệ tinh trong IoT được sử dụng khi nào?",
+        "options": [
+            "Trong mạng LAN",
+            "Trong phạm vi nội bộ",
+            "Khi cần kết nối ở khoảng cách xa và vùng sâu vùng xa",
+            "Trong mạng WiFi"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 162,
+        "question": "Câu 72: Phần cứng trong IoT bao gồm những gì?",
+        "options": [
+            "Chỉ có phần mềm",
+            "Chỉ có giao diện người dùng",
+            "Cảm biến, bộ vi điều khiển, thiết bị truyền thông",
+            "Chỉ có cơ sở dữ liệu"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 163,
+        "question": "Câu 73: Giao thức liên kết trong IoT là gì?",
+        "options": [
+            "Giao thức xử lý dữ liệu",
+            "Giao thức kết nối các thiết bị trong mạng",
+            "Giao thức hiển thị dữ liệu",
+            "Giao thức lưu trữ dữ liệu"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 164,
+        "question": "Câu 74: Mạng di động trong IoT hỗ trợ chuẩn nào?",
+        "options": [
+            "Zigbee",
+            "Z-Wave",
+            "3G, 4G, LTE",
+            "Thread"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 165,
+        "question": "Câu 75: MQTT có ưu điểm gì so với các giao thức khác?",
+        "options": [
+            "Tốc độ truyền cao hơn",
+            "Hỗ trợ lưu trữ dữ liệu",
+            "Truyền dữ liệu video tốt hơn",
+            "Nhẹ nhàng, tiêu thụ năng lượng thấp Phần 3"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 166,
+        "question": "Câu 1: CoAP sử dụng DTLS để làm gì?",
+        "options": [
+            "Truyền dữ liệu tốc độ cao",
+            "Xử lý dữ liệu",
+            "Bảo mật dữ liệu",
+            "Lưu trữ dữ liệu"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 167,
+        "question": "Câu 2: AMQP có đặc điểm gì nổi bật?",
+        "options": [
+            "Không hỗ trợ định dạng dữ liệu",
+            "Chỉ dùng trong mạng nội bộ",
+            "Tốc độ truyền thấp",
+            "Độ tin cậy và bảo mật cao"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 168,
+        "question": "Câu 3: Zigbee có ưu điểm gì so với Bluetooth?",
+        "options": [
+            "Tiêu thụ năng lượng cao hơn",
+            "Hỗ trợ số lượng node lớn hơn",
+            "Tốc độ truyền cao hơn",
+            "Phạm vi truyền xa hơn"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 169,
+        "question": "Câu 4: Z-Wave có đặc điểm gì nổi bật?",
+        "options": [
+            "Không hỗ trợ smarthome",
+            "Tốc độ truyền cao",
+            "Tiêu thụ năng lượng cực thấp",
+            "Phạm vi truyền rất xa"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 170,
+        "question": "Câu 5: 6LoWPAN hỗ trợ giao thức nào?",
+        "options": [
+            "Bluetooth, WiFi",
+            "FTP, SMTP",
+            "Zigbee, Z-Wave",
+            "TCP, UDP, HTTP, CoAP"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 171,
+        "question": "Câu 6: Thread có khả năng xử lý bao nhiêu nút?",
+        "options": [
+            "100 nút",
+            "500 nút",
+            "250 nút",
+            "50 nút"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 172,
+        "question": "Câu 7: WiFi có nhược điểm gì trong IoT?",
+        "options": [
+            "Không hỗ trợ mạng LAN",
+            "Tốc độ truyền thấp",
+            "Tiêu thụ năng lượng cao",
+            "Phạm vi truyền ngắn"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 173,
+        "question": "Câu 8: Cellular phù hợp với ứng dụng nào?",
+        "options": [
+            "Truyền dữ liệu năng lượng thấp",
+            "Truyền dữ liệu khoảng cách xa",
+            "Truyền video tốc độ cao",
+            "Truyền dữ liệu trong mạng nội bộ"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 174,
+        "question": "Câu 9: NFC thường được sử dụng trong:",
+        "options": [
+            "Kết nối mạng nội bộ",
+            "Thanh toán không tiếp xúc",
+            "Truyền video",
+            "Truyền dữ liệu khoảng cách xa"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 175,
+        "question": "Câu 10: Cảm biến nhiệt độ có ứng dụng nào?",
+        "options": [
+            "Giám sát môi trường, y tế",
+            "Đo khoảng cách",
+            "Truyền dữ liệu qua mạng",
+            "Phát hiện chuyển động"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 176,
+        "question": "Câu 11: Cảm biến gia tốc có ứng dụng nào?",
+        "options": [
+            "Đo độ ẩm",
+            "Đo ánh sáng",
+            "Phát hiện chuyển động trong thiết bị di động",
+            "Đo áp suất"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 177,
+        "question": "Câu 12: Cảm biến áp suất màng có đặc điểm gì?",
+        "options": [
+            "Không cần bảo trì",
+            "Chỉ đo được áp suất khí",
+            "Chống bám bẩn, đạt tiêu chuẩn vệ sinh",
+            "Không phù hợp với thực phẩm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 178,
+        "question": "Câu 13: Cảm biến vị trí GPS được sử dụng trong:",
+        "options": [
+            "Đo độ ẩm",
+            "Đo áp suất",
+            "Đo nhiệt độ",
+            "Xác định vị trí trên bản đồ"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 179,
+        "question": "Câu 14: Cảm biến quang học có ưu điểm gì?",
+        "options": [
+            "Không bị nhiễu điện từ",
+            "Chỉ hoạt động trong môi trường nước",
+            "Tiêu thụ năng lượng cao",
+            "Phạm vi đo ngắn"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 180,
+        "question": "Câu 15: Cảm biến MEMS là gì?",
+        "options": [
+            "Cảm biến sử dụng nhiệt độ",
+            "Cảm biến sử dụng ánh sáng",
+            "Cảm biến cơ điện vi mô",
+            "Cảm biến sử dụng sóng vô tuyến"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 181,
+        "question": "Câu 16: Cảm biến áp suất điện trở hoạt động dựa trên:",
+        "options": [
+            "Sự thay đổi từ trường",
+            "Sự thay đổi ánh sáng",
+            "Sự thay đổi tần số sóng",
+            "Sự thay đổi điện trở của strain gauge"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 182,
+        "question": "Câu 17: Cảm biến áp suất điện dung có đặc điểm gì?",
+        "options": [
+            "Chỉ đo áp suất khí",
+            "Tiêu thụ năng lượng cao",
+            "Không chịu được quá tải",
+            "Độ nhạy cao, đo áp suất thấp"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 183,
+        "question": "Câu 18: Cảm biến áp suất quang học phù hợp với môi trường nào?",
+        "options": [
+            "Môi trường áp suất thấp",
+            "Môi trường nhiễu điện từ cao",
+            "Môi trường nhiệt độ thấp",
+            "Môi trường nước"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 184,
+        "question": "Câu 19: Cảm biến vị trí từ tính hoạt động dựa trên:",
+        "options": [
+            "Từ trường",
+            "Áp suất",
+            "Ánh sáng",
+            "Nhiệt độ"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 185,
+        "question": "Câu 20: Cảm biến vị trí quang hoạt động dựa trên cơ chế nào?",
+        "options": [
+            "Nhiệt độ",
+            "Điện dung",
+            "Phản xạ hoặc giao thoa ánh sáng",
+            "Từ trường"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 186,
+        "question": "Câu 21: Cảm biến bức xạ mặt trời có ứng dụng nào trong nông nghiệp?",
+        "options": [
+            "Đo áp suất",
+            "Đo gia tốc",
+            "Tối ưu hóa môi trường trồng trọt",
+            "Đo độ ẩm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 187,
+        "question": "Câu 22: Cảm biến tiệm cận được ứng dụng trong:",
+        "options": [
+            "Đo ánh sáng",
+            "Đo nhiệt độ",
+            "Kiểm soát chất lượng sản phẩm",
+            "Đo độ ẩm"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 188,
+        "question": "Câu 23: Cảm biến áp suất lò hơi thường được sử dụng để đo gì?",
+        "options": [
+            "Nhiệt độ",
+            "Độ ẩm",
+            "Áp suất hơi hoặc quạt",
+            "Ánh sáng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 189,
+        "question": "Câu 24: Cảm biến vị trí được ứng dụng trong y tế để làm gì?",
+        "options": [
+            "Đo áp suất",
+            "Đo độ ẩm",
+            "Đo nhiệt độ",
+            "Xác định vị trí bệnh nhân hoặc thiết bị y tế"
+        ],
+        "answer": 3
+    }
+]

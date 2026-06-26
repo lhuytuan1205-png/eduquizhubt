@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EduQuiz HUBT</title>
+
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+<link rel="stylesheet" href="mobile.css">
+
+
+</head>
+
+
+<body>
+
+
+<div class="home">
+
+
+<h1>
+EduQuiz HUBT
+</h1>
+
+
+
+<h3>
+Chọn bộ câu hỏi
+</h3>
+
+
+
+<select id="questionFile">
+
+
+{% for f in files %}
+
+
+<option value="{{f}}">
+
+{{f}}
+
+</option>
+
+
+{% endfor %}
+
+
+</select>
+
+
+
+
+<br><br>
+
+
+
+
+<h3>
+Cài đặt ôn tập
+</h3>
+
+
+
+<label>
+
+
+<input 
+type="checkbox"
+id="shuffleQuestion"
+>
+
+
+Đảo câu hỏi
+
+
+</label>
+
+
+
+
+<br>
+
+
+
+
+<label>
+
+
+<input 
+type="checkbox"
+id="shuffleAnswer"
+>
+
+
+Đảo câu trả lời
+
+
+</label>
+
+
+
+
+
+<br><br>
+
+
+
+
+<button onclick="startQuiz()">
+
+Bắt đầu ôn tập
+
+</button>
+
+
+
+
+</div>
+
+
+
+
+
+<script src="{{ url_for('static', filename='js/index.js') }}"></script>
+
+
+
+</body>
+
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>EduQuiz HUBT</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+
+        <h2>Câu hỏi</h2>
+
+        <div id="questionList"></div>
+
+    </div>
+
+    <div class="content">
+
+        <div class="topbar">
+
+            <h2>Ôn Thi Quản Trị Mạng</h2>
+
+            <div id="timer">
+
+                60:00
+
+            </div>
+
+        </div>
+
+        <div id="questionArea">
+
+        </div>
+
+        <div class="buttons">
+
+            <button onclick="prevQuestion()">
+                Câu trước
+            </button>
+
+            <button onclick="nextQuestion()">
+                Câu sau
+            </button>
+
+            <button onclick="checkCurrentQuestion()">
+                Kiểm tra câu này
+            </button>
+
+            <button onclick="submitQuiz()">
+                Nộp bài
+            </button>
+            <button onclick="resetQuiz()">
+                Làm lại
+            </button>
+
+        </div>
+        <div id="checkResult"></div>
+
+
+        <div id="result">
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static',filename='js/quiz.js') }}"></script>
+
+</body>
+
+</html>

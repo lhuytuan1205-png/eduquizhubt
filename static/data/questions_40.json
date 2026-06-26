@@ -1,0 +1,5558 @@
+[
+    {
+        "id": 1,
+        "question": "1. Mình không biết phần thi MMT (Mạng máy tính) có nằm trong nội dung thi không,",
+        "options": [
+            "Không đọc được",
+            "Không đọc được",
+            "Không đọc được",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": true
+    },
+    {
+        "id": 2,
+        "question": "Mô hình tường lửa ISA là viết tắt của?\nU",
+        "options": [
+            "Microsoft International Security",
+            "Manager Internet Security and\nD\nand Acceleration Association",
+            "MicrosoEft Internet Security and",
+            "Microsoft Internet System and\nAcceleration Acknowledgement"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 3,
+        "question": "Khi cấu hình cho dịch vụ DNS mục Reverse Lookup Zone là?\nI",
+        "options": [
+            "Chứa toàn bộ zone của DNS UB. Vùng ánh xạ từ địa chỉ tên miền\nthành địa chỉ IP",
+            "Vùng ánh xạ từ địa chỉ IP thành",
+            "Chứa các zone không sử dụng\nU\nđịa chỉ tên miền",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 4,
+        "question": "Thông tin về DNS được ghi ở đâu?\nE",
+        "options": [
+            "Unix/etc/bin",
+            "system32\\etc\\DNS",
+            "Win/bin/etc/DNS",
+            "Window\\system32\\DNS\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 5,
+        "question": "DNS chủ yếu hoạt động trên mô hình mạng nào?I\nU",
+        "options": [
+            "Peer to peer",
+            "Tất cả đều đúng",
+            "Client/Server",
+            "Server-based"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 6,
+        "question": "Hệ thống phân giải tên miền DNS ra đời năm nào?\nD",
+        "options": [
+            "1995",
+            "1984",
+            "1985",
+            "1981"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 7,
+        "question": "Trường hợp nào sau đây là sai đối với DNS Root Server?\nI",
+        "options": [
+            "Root DNS database được duy trì bởi người có thẩm quyền",
+            "Các Root Server cung cấp các địa chỉ để các server domain kết hợp với Root đó",
+            "Root Server được sử dụng để định tuyến các yêu cầu tới các server tiếp theo",
+            "Không nhất thiết phải có DNS Root Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 8,
+        "question": "DNS Name RoEot được quản lý bởi tổ chức nào?",
+        "options": [
+            "ISO",
+            "ICANC",
+            "ICANN",
+            "INZIC"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 9,
+        "question": "Ký hiệu mặc định của Root Name là gì? U",
+        "options": [
+            "()",
+            "(.)",
+            "()",
+            "Không có"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 10,
+        "question": "Chọn phát biểu đúng?\nE",
+        "options": [
+            "Địa chỉ IP của máy trạm do người",
+            "Địa chỉ IP của máy trạm do máy chủ\ndùng tự cài đặt tự động cấp phát",
+            "Các phương án trên đều đúng",
+            "KZhông có phương án nào đúng\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 11,
+        "question": "Truy vấn đệ quy là gì?",
+        "options": [
+            "Truy vấn giữa DNS Server và DQNS",
+            "Không được sử dụng trong DNS\nServer",
+            "Là một truy vấn trong quá trình cấp",
+            "Truy vấn giữa Resolver và DNS\nD\nphát IP động Server\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 12,
+        "question": "Thành phần của DNS gồm? I\nU",
+        "options": [
+            "DNS Server, các Resolver, Client và các Resource Record",
+            "DNS Server, các Zone và các Resource Record",
+            "DNS Server, các Zone, các Resolver và các Resource Record",
+            "DNS Server, các Zone, các Resolver, Client và các Resource Record"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 13,
+        "question": "Khi bạn dùng lệnh nslookup, nếu thấy báo có địa chỉ IP nhưng tên Server là Unknow\ncó nghĩa là?\nZ",
+        "options": [
+            "Máy của bạn không kết nối mạng",
+            "Chưa tìm được DNS Server",
+            "Dùng lệnh sai",
+            "DNS Server đã cài đặt chưa thành\ncông"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 14,
+        "question": "Khi cấu hình cho dịch vụ DUNS mục Forward Lookup Zone là?\nD\nE\nZ\nI\nU\nQ\nU\nD\nE",
+        "options": [
+            "Chứa toàn bộ Zone của DNS",
+            "Vùng ánh xạ từ địa chỉ tên miền\nZthành địa chỉ IP",
+            "Chứa các Zone không sử dụng DI. Vùng ánh xạ từ địa chỉ IP thành địa\nU\nchỉ tên miền",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 15,
+        "question": "Hệ thống tên miền DNS được cài đặt nhằm để làm gì?\nU",
+        "options": [
+            "Giúp Server cấp phát địa chỉ IP cho Client",
+            "Định danh một máy tính trên mạng cục bộ",
+            "Dễ nhớ địa chỉ máy tính hơn",
+            "Để thay thế địa chỉ IP, máy tính sẽ không cần dùng địa chỉ IP nữa\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 16,
+        "question": "Khi dùng lệnh Ping www.google.com bạn khôngI thấy reply. Nguyên nhân là gì?\nU",
+        "options": [
+            "Trong cơ sở dữ liệu của DNS Server không có tên máy này",
+            "Tất cả đều sai",
+            "Do bạn chưa khai báo địa chỉ Server DNS cho máy bạn",
+            "Do máy có tên miền này không cùng NetID với máy bạn"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 17,
+        "question": "Truy vấn tương tác là?",
+        "options": [
+            "Không được sử dụng trong DNS",
+            "Tất cả đều sai",
+            "Truy vấn giữa DNS Server và DNS",
+            "Truy vấn giữa Resolver và DNS\nI\nServer UServer"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 18,
+        "question": "Nếu một DNS Server không phân giải được tên miền trong cơ sở dữ liệu cục bộ nó sẽ\nlàm gì? U",
+        "options": [
+            "Dừng phân giải nDgay lập tức",
+            "Gửi trả thôEng báo không tồn tại tên miền đó cho Resolver",
+            "DNS Server sẽ tiếp tục gửi truy vấn tới các DNS Server khác ở mức cao hơn, để\nName Server này sẽ tự gửi trả địa chỉ cho các Resolver",
+            "DNS Server sẽ tiếp tục gửi truy vấn tới cáIc DNS Server khác ở mức cao hơn"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 19,
+        "question": "Resource Records là gì?\nQ",
+        "options": [
+            "Bản ghi nhật ký của các DNS Client khi tham gia vào truy vấn đệ quy",
+            "Là danh sách cơ sở dữ liệu được sử dụng để trả lời các truy vấn từ DNS Client",
+            "Nơi lưu giữ các Top Level Name",
+            "Là các Root Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 20,
+        "question": "Theo bạn nếu không có DNS thì sẽ ra sao? Z\nI",
+        "options": [
+            "Không thể truy cập Internet",
+            "Phải nhớ địa chỉ IP khi gõ vào một trình duyệt",
+            "Chỉ sử dụng mạng LAN",
+            "Phải ghi tên miền ra danh bạ như sử dụng danh bạ điện thoại\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 21,
+        "question": "Một DNS Domain Namespace gồm? I\nU",
+        "options": [
+            "Root Name, Top-Level Domain, Zone, Subdomain, Host",
+            "Root Name, Top-Level Domain, Second-Level-Domain, Subdomain",
+            "Root Name, Top-Level Domain, Second-Level-Domain, Subdomain, Host",
+            "Root Name, Top-Level Domain, Second-Level-Domain, Zone, Subdomain, Host"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 22,
+        "question": "Bạn có thể tạo ra mấy loại DNS Zone?",
+        "options": [
+            "4",
+            "2",
+            "3",
+            "1\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 23,
+        "question": "Truy vấn tới một Name Server là công việc của?\nQ",
+        "options": [
+            "DHCP Server",
+            "Root Hint",
+            "Zone",
+            "Resolver"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 24,
+        "question": "ISA là sản phEẩm của hãng nào?",
+        "options": [
+            "Apple",
+            "Novell",
+            "Microsoft",
+            "BZekerly"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 25,
+        "question": "ISA Server 2006 có mấy phiên bản? U",
+        "options": [
+            "3 QB. 1",
+            "4 U",
+            "2",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 26,
+        "question": "Microsoft ISA Server 2006 có khả năng bảo vệ như thế nào?\nE",
+        "options": [
+            "Bảo vệ một máy duy nhất có cài đặt",
+            "Tùy vào người quản trị cấu hình ISA\nISA",
+            "Bảo vệ toàn hệ thống mạng",
+            "BZảo vệ Web Server và Mail Server\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 27,
+        "question": "ISA Server tối thiểu cần bao nhiêu card mạng?",
+        "options": [
+            "4",
+            "2",
+            "3",
+            "1"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 28,
+        "question": "ISA Client nào không thể chứng thực được User?\nE",
+        "options": [
+            "Firewall Client",
+            "Web Proxy Client",
+            "Tất cả các ý trên đều sai",
+            "SecureNAT Client\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 29,
+        "question": "ISA Client nào phải sử dụng cài Software? I\nU",
+        "options": [
+            "Web Proxy Client",
+            "Firewall Client",
+            "Tất cả các ý trên",
+            "SecureNAT Client"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 30,
+        "question": "Firewall Client có thể cài được trên môi trường nào?\nD",
+        "options": [
+            "MSDOS",
+            "Unix",
+            "Window",
+            "Tất cả các hệ điều hành"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 31,
+        "question": "Web Proxy trên ISA chạy port là bao nhiêu?\nI",
+        "options": [
+            "25",
+            "80",
+            "8098",
+            "8080"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 32,
+        "question": "Mô hình ISA nào cho phépU ta có thể cài đặt nhiều ISA Server trong mạng?",
+        "options": [
+            "3-Leg PerimeterD",
+            "Front/Back Firewall",
+            "Tất cả đềuE đúng",
+            "Edge Firewall"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 33,
+        "question": "Khi muốn xin lại IP Address, DHCP Client sẽ gửi lại gói tin DHCP REQUEST trực tiếp\nZ\ncho DHCP Server mà nó đã xin ban đầu với dạng truyền gói tin nào?\nI",
+        "options": [
+            "Broadcast",
+            "Multicast",
+            "Unicast",
+            "Tất cả đều sai\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 34,
+        "question": "ISA Client chỉ có thể cài trên hệ điều hành Window?\nD",
+        "options": [
+            "SecureNAT Client",
+            "Tất cả các ý trên",
+            "FirewallE Client",
+            "Web Proxy Client"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 35,
+        "question": "Theo thời gian mặc định của DHCP Server thì mỗi IP Lease chỉ được 8 ngày. Sau\nZ\nkhoảng thời gian bao lâu thì DHCP Client phải tự động gửi một DHCP Request trực\nI\ntiếp tới DHCP Server mà nó xin ban đầu để xin lại IP Address?\nU",
+        "options": [
+            "8 ngày (sau khi hết thời gian xin cấp phát IP)",
+            "4 ngày (sau 50% thời gian xin cấp phát IP)",
+            "Không phải gửi lại gói tin xin cấp lại, vẫn hoạt động bình thường với IP đã được cấp",
+            "Không thể xin cấp lại, DHCP Server chỉ cấp phát 1 lần duy nhất\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 36,
+        "question": "Cổng mặc định của Remote Desktop là? I\nU",
+        "options": [
+            "2120",
+            "3389",
+            "8080",
+            "8098"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 37,
+        "question": "Cổng mặc định của Remote Web Browser là?\nD",
+        "options": [
+            "3389",
+            "2120",
+            "8098",
+            "8080"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 38,
+        "question": "Nếu sau 50% thời gian hoạt động DHCP Client gửi DHCP Request tới DHCP Server đã\ncấp phát cho nó địa chỉ IP, nhưng DHCP đó đã nIgưng hoạt động, thì sẽ xảy ra vấn đề gì?\nU",
+        "options": [
+            "DHCP Client đó không thể kết nối vào mạng nữa",
+            "DHCP vẫn hoạt động bình thường đến hết thời gian Lease mặc định thì xin DHCP\nkhác cấp phát địa chỉ IPU cho mình",
+            "DHCP Client vẫnD hoạt động bình thường cho đến hết thời gian Lease mặc định ban\nđầu thì ngừng hoạt động, không thể xin cấp phát IP một lần nữa",
+            "DHCP vẫn hoạt động bình thường đến hết 87,5% thời gian Lease mặc định thì\nxin DHCP khác cấp phát địa chỉ IP cho mình\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 39,
+        "question": "Thông tin người dùng được lưu trong tệp nào tại Domain Controller Server khi sử dụng\nU\ndịch vụ Active Directory?\nQ",
+        "options": [
+            "SYSTEM32",
+            "NTDS.DIT",
+            "Không đọc được",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 40,
+        "question": "Tệp SAM viết tắt của?\nE",
+        "options": [
+            "Security Access Manager",
+            "Set Accounts Manager",
+            "Security Accounts Manager",
+            "Security Accounts Management\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 41,
+        "question": "Bạn quản trị mạng trong công ty A, tất cả các máy kiểm soát miền là Window Server\nU\n2003, bạn sẽ phải cài đặt dịch vụ gì để có thể cấu hình một máy thành Web Server?\nQ",
+        "options": [
+            "Active Directory",
+            "DNS",
+            "IIS",
+            "DHCP\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 42,
+        "question": "Chọn phát biểu đúng về tài khoản cục bộ được tIạo trên máy trạm?\nU",
+        "options": [
+            "Đăng nhập được trên máy cục bộ và",
+            "Quản lý việc đăng nhập\nmáy chủ",
+            "Không thể truy nhậpU tài nguyên",
+            "Có trên Domain Controller\nmiền\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 43,
+        "question": "Muốn cài đặt dịch vụ AD (Active Directory) ta sử dụng lệnh nào sau đây?",
+        "options": [
+            "Start Run gpedit.msc",
+            "Khởi động tệp ActiveDirectory.exe",
+            "Không cần cài đặt vì đã tự động chạy",
+            "Start Run dcpromo\nkhi cài Window I"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 44,
+        "question": "Chọn phát biểu đúng nhất về DomQain Controller là gì?",
+        "options": [
+            "Một máy trạm được quyền truy xuất",
+            "Được sử dụng để quản lý miền\nU\ntài nguyên miền",
+            "Chỉ lưu thông tin DNS",
+            "Được dùng để lưu thông tin Account\nE\ncục bộ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 45,
+        "question": "Chọn phát biểu đúng về OU (Organizational Unit)?\nZ",
+        "options": [
+            "Là đối tượng để làm tăng số miền BI. OU không thể thay thế cho\n(Domain) USubdomain",
+            "Là một thành phần trong cấQu",
+            "Một nhóm địa chỉ IP để cấp phát\ntrúc AD động\nU",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 46,
+        "question": "Thế nào được gọi là một Domain?",
+        "options": [
+            "Chỉ gồm cEác Server được cài đặt hệ điều hành Window Server",
+            "Một vùng làm việc với hạn chế về tài nguyên",
+            "Một vùng dùng chung cơ sở dữ liệu Z",
+            "Gồm các máy hoạt động riêng lẻ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 47,
+        "question": "Exchange là sản phẩm của hãng nQào?",
+        "options": [
+            "Novell",
+            "Apple",
+            "Microsoft",
+            "Bekerly"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 48,
+        "question": "Khi cài đặt xong DNS, có mấy thành phần trong DNS?",
+        "options": [
+            "2",
+            "3",
+            "5",
+            "4"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 49,
+        "question": "Khi cài đặt xong DNS, những thành phần nào cóI trong DNS?\nU",
+        "options": [
+            "Forward Lookup Server, Reverse Lookup Server, Event Lookup Server",
+            "Forward Lookup Zones, Reverse Lookup Zones, Event Lookup Zones",
+            "Forward Lookup Zones, Reverse Lookup Zones, Event Viewer",
+            "Forward Lookup Server, Reverse Lookup Server, Event Viewer"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 50,
+        "question": "Chức năng của Event Viewer trong DNS là?",
+        "options": [
+            "Chứa tất cả các Zone nghịch của dịch vụ DNS, Zone này được lưu tại máy DNS\nZ\nServer",
+            "Đây là trình theo dõi sự kiện nhật Uký dịch vụ DNS, nó sẽ lưu trữ các thông tin\nvề cảnh giác Alert, cảnh báo Warnings, lỗi Errors",
+            "Tất cả đều sai",
+            "Chứa tất cả các Zone thuận của dịch vụ DNS, Zone này được lưu tại máy DNS Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 51,
+        "question": "Chức năng củEa Forward Lookup Zones trong DNS là?",
+        "options": [
+            "Đây là trình theo dõi sự kiện nhật ký dịch vụ DNS, nó sẽ lưu trữ các thông tin về\ncảnh giác Alert, cảnh báo Warnings, lỗi Errors",
+            "Chứa tất cả các Zone nghịch của dịch vụ DNSI, Zone này được lưu tại máy DNS\nServer",
+            "Chứa tất cả các Zone thuậnQ của dịch vụ DNS, Zone này được lưu tại máy DNS\nServer",
+            "Tất cả đều sai"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 52,
+        "question": "Lấy thông tinE cấu hình TCP/IP từ DHCP Server ta dùng lệnh nào trên máy Client?",
+        "options": [
+            "Ipconfig/all",
+            "Ping",
+            "Ipconfig/release",
+            "ZIpconfig/renew\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 53,
+        "question": "Một Client phải gửi một gói tin Broadcast nào để yêu cầu DHCP Server cấp phát IP cho\nmình?\nQ",
+        "options": [
+            "DHCP ACK",
+            "Không cần gửi",
+            "DHCP DISCOVER",
+            "DHCP OFFER\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 54,
+        "question": "Khi nào Client phải gửi gói tin DHCP Request tớIi DHCP Server?\nU",
+        "options": [
+            "Khi Client yêu cầu cấp phát IP từ một DHCP Server",
+            "Khi Client chấp nhận lời đề nghị cấp phát IP DHCP OFFER từ một DHCP\nServer",
+            "Tất cả đều đúngD",
+            "Khi ClientE chấp nhận lời đề nghị cấp phát IP DHCP ACK từ một DHCP Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 55,
+        "question": "Lệnh Ipconfig/release dùng để làm gì?\nZ",
+        "options": [
+            "Tất cả đều sai",
+            "Khi muốn xem cấu hình trên máy\nI\nClient",
+            "Trả thông tin TCP/IP cho DHCP",
+            "Lấy thông tin TCP/IP cho DHCP\nQ\nServer Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 56,
+        "question": "Giao thức DHCP được phát triển bởi tổ chức nào?\nD",
+        "options": [
+            "IETT",
+            "IEEE",
+            "IETF",
+            "INIC"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 57,
+        "question": "Chức năng của Reverse Lookup Zones trong DNS là?\nI",
+        "options": [
+            "Đây là trình theo dõi sự kiện nhật ký dịch vụ DNS, nó sẽ lưu trữ các thông tin về\nU\ncảnh giác alert, cảnh báo warnings, lỗi errors",
+            "Chứa tất cả các Zone thuận của dịch vụ DNS, zone này được lưu tại máy DNS Server",
+            "Chứa tất cả các Zone nghịch của dịch vụ DNS, zone này được lưu tại máy DNS\nD\nServer",
+            "Tất cả đềuE sai"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 58,
+        "question": "Chính sách mật khẩu Password Policies, chính sách này?\nZ\n*",
+        "options": [
+            "Cho phép bạn qui định chiều dài ngắn nhất của mật khẩu, độ phức tạp của\nI\nmật khẩu…",
+            "Cho phép bạn hạn chế tấn công thông qua hình thức logon từ xa",
+            "Cho phép bạn giám sát và ghi nhận các sự kiện xảy ra trong hệ thống, trên các đối\nU\ntượng cũng như đối với các người dùng.",
+            "Tất cả đều đúng\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 59,
+        "question": "Chính sách khóa tài khoản Account Lockout PoIlicy, chính sách này?\nU",
+        "options": [
+            "Cho phép bạn qui định chiều dài ngắn nhất của mật khẩu, độ phức tạp của mật\nkhẩu…",
+            "Cho phép bạn hạn chUế tấn công thông qua hình thức logon từ xa",
+            "Cho phép bạn giDám sát và ghi nhận các sự kiện xảy ra trong hệ thống, trên các đối\ntượng cũng như đối với các người dùng.",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 60,
+        "question": "Chính sách kiểm tra Audit Policies, chính sách này?\nI",
+        "options": [
+            "Cho phép bạn qui định chiều dài ngắn nhất của mật khẩu, độ phức tạp của mật\nU\nkhẩu…",
+            "Cho phép bạn hạn chế tấn công thông qua hình thức logon từ xa",
+            "Cho phép bạn giám sát và ghi nhận các sự kiện xảy ra trong hệ thống, trên các\nđối tượng cũnDg như đối với các người dùng.",
+            "Tất cả đềuE đúng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 61,
+        "question": "Chọn phát biểu đúng?\nZ",
+        "options": [
+            "Chính sách nhóm chỉ xuất hiện trên miền Active Directory. Chính sách nhóm làm\nI\nđược nhiều điều hơn chính sách hệ thống.",
+            "Chính sách nhóm tự động hủy bỏ tác dụng khi được gỡ bỏ. Chính sách nhóm được\nQ\náp dụng thường xuyên hơn chính sách hệ thống.",
+            "Có nhiều mức độ để gán chính sách nhóm này cho người từng nhóm hoặc từng\nD\nnhóm từng đối tượng.",
+            "Tất cả đềEu đúng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 62,
+        "question": "Có mấy loại tài khoản người dùng?\nZ\n*",
+        "options": [
+            "2",
+            "3\nI",
+            "4",
+            "5"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 63,
+        "question": "Có mấy loại tài khoản nhóm?\nU\n*",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 64,
+        "question": "Tài khoản người dùng cục bộ được quản lý bằngI công cụ?\nU\n*",
+        "options": [
+            "Computer Management",
+            "Active Directory Users and\nCOMPMGMT.MSC Q Computer DSA.MSC",
+            "Security Accounts ManUager SAM",
+            "Domain Controller"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 65,
+        "question": "Tài khoản người dùng miền được quản lý bằng công cụ?\nE",
+        "options": [
+            "Computer Management",
+            "Active Directory Users and\nCOMPMGMT.MSC Computer DSA.MSC",
+            "Security Accounts Manager SAM",
+            "Domain Controller\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 66,
+        "question": "Mail Server là?\nQ\n*",
+        "options": [
+            "Chứa mailbox của người dùng.",
+            "Những chương trình hỗU trợ chức năng đọc và soạn thảo thư",
+            "Máy giữ vai trò mDáy chủ mail chính trong hệ thống mạng",
+            "Máy kết nEối giữa các mạng dùng các giao thức truyền thông khác nhau hoặc kết nối\ncác mạng khác nhau dùng chung giao thức.\nZ\nPHẦN 2"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 67,
+        "question": "Group policy trên Hệ điều hành Window là gì?\nU",
+        "options": [
+            "Lưu giữ thông tin về tài khoản và mật khẩu đã tạo trên máy cục bộ",
+            "Lưu giữ thông tin về quyền chia sẻ và bảo mật dữ liệu",
+            "Dùng để tạo chính sách nhóm và là tệp ứng dụng được tạo ra bởi công cụ\nD\nMMC",
+            "Thông tin về tài khoản người dùng quản lý trên máy chủ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 68,
+        "question": "Microsoft Exchange Server 2003 tồn tại mấy phiên bản chính?\nZ",
+        "options": [
+            "1 BI. 2",
+            "3",
+            "4",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 69,
+        "question": "Muốn cài đặt thêm một máy chủ Mail Exchange Server trong hệ thống mạng mà bạn\nU\nđang quản trị, bạn chọn tuỳ chọn nào khi cài đặt Microsoft Exchange Server 2003?\nD\n*",
+        "options": [
+            "Install Exchange 2003 on",
+            "Deploy the First Exchange 2003\nE\nadditions Server Server",
+            "Additions mail Server",
+            "Deploy the additions Exchange 2003\nSeZrver"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 70,
+        "question": "Giao thức nào cho phép Web Server và Web ClieInt có thể giao tiếp với nhau qua dịch\nU\nvụ WWW?",
+        "options": [
+            "POP3 QB. HTML",
+            "SMTP U",
+            "HTTP",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 71,
+        "question": "Ứng dụng máy khách loại nào được hỗ trợ bởi Exchange Server 2003?\nE",
+        "options": [
+            "SMTP",
+            "Microsoft Word 2003",
+            "Các ứng dụng Internet E-mail",
+            "Microsoft"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 72,
+        "question": "Cổng hoạt động TCP của dịch vụ Web là? I\nU",
+        "options": [
+            "21",
+            "80",
+            "81",
+            "8080"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 73,
+        "question": "Một máy chủ Domain Controller phải được cài đặt?\nD\n*",
+        "options": [
+            "Active Directory",
+            "DHCP",
+            "DNS",
+            "WINS"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 74,
+        "question": "Để hệ thống AD (Active Directory) hoạt động được thì trong Domain phải có?\nI\n*",
+        "options": [
+            "Một máy làm DNS Server",
+            "Một máy làm DHCP Server",
+            "Hoạt động bình thường không cần phụ thuộc vào dịch vụ nào khác",
+            "Chỉ cần cài đặt dịch vụ AD trên máy Domain Controller"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 75,
+        "question": "Công việc quEản trị chính của DC (Domain Controller) là?\n*",
+        "options": [
+            "Account người dùng",
+            "DNS",
+            "Quản lý địa chỉ cấp phát IP động",
+            "TấZt cả đáp án trên\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 76,
+        "question": "Một Domain có thể có bao nhiêu DC (Domain Controller)?",
+        "options": [
+            "Chỉ được một DC QB. Tối đa là hai DC",
+            "Có thể cài đặt nhiều UDC",
+            "Không thể cài đặt DC",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 77,
+        "question": "Active Directory được xây dựng dựa trên?\nE\n*",
+        "options": [
+            "DNS và LDAP",
+            "DHCP và DNS",
+            "MMC",
+            "LDAP\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 78,
+        "question": "Công cụ nào có chức năng tạo và quản lý các đốIi tượng cơ bản của hệ thống Active\nU\nDirectory?\n*",
+        "options": [
+            "Active Directory User and QB. Computer Management\nComputer",
+            "Active Directory Domains and",
+            "Active Directory Sites and Services\nD\nTrusts",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 79,
+        "question": "Cấu trúc vật lý của AD gồm?",
+        "options": [
+            "Domain Controller và Site",
+            "Object, Organization Unit, Domain, Domain ITree, Forest",
+            "Domain Controller, Domain Tree, Forest, Object, Organization Unit",
+            "Domain Controller, Domain Tree, Forest và Site"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 80,
+        "question": "Cấu trúc logic của AD gồm?\nD",
+        "options": [
+            "Domain Controller và Site",
+            "Domain Controller, Domain Tree, Forest, Object, Organization Unit",
+            "Object, Organization Unit, Domain, Domain Tree, Forest",
+            "Domain Controller, Domain Tree, Forest và SIite"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 81,
+        "question": "Một nút trong DNS Name Space quy định tối đa bao nhiêu ký tự?\nQ",
+        "options": [
+            "255",
+            "63",
+            "256",
+            "60"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 82,
+        "question": "Bạn tạo tài khEoản trên máy trạm, thì thông tin tài khoản cục bộ sẽ tồn tại ở đâu?",
+        "options": [
+            "Máy chủ",
+            "Máy trạm Z",
+            "Máy chủ và máy trạm",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 83,
+        "question": "Lợi ích khi sử dụng dịch vụ ActivQe Directory?",
+        "options": [
+            "Quản trị tài khoản và tàUi nguyên tập trung, cần ít người quản trị",
+            "Cho phép người Dsử dụng tự log on",
+            "Cung cấp mEột Server chứng thực",
+            "Tất cả đều đúng\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 84,
+        "question": "Tệp NTDS.DIT là viết tắt của? I\nU\n*",
+        "options": [
+            "New Technology Directory Service. Directory Information Tree",
+            "Network Technology Directory Service. Directory Information Tree",
+            "New Technology Domain Service. Directory Internet Tree",
+            "New Technology Directory Service. Directory Information Training"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 85,
+        "question": "Firewall phần mềm hoạt động trên tầng nào trong mô hình TCP/IP?",
+        "options": [
+            "Tầng ứng dụng và Tầng mạng",
+            "Tầng mạng và Tầng vận chuyển",
+            "Tầng vật lý",
+            "Tầng vận chuyển\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 86,
+        "question": "Nếu sau 50% thời gian hoạt động DHCP Client gửi DHCP Request tới DHCP Server đã\nQ\ncấp phát cho nó địa chỉ IP, nhưng DHCP Server đó đã ngưng hoạt động, thì sẽ xảy ra\nvấn đề gì? U",
+        "options": [
+            "DHCP Client đó Dkhông thể kết nối vào mạng nữa",
+            "DHCP ClieEnt vẫn hoạt động bình thường cho đến hết thời gian Lease mặc định ban\nđầu thì ngừng hoạt động, không thể xin cấp phát IP một lần nữa",
+            "DHCP vẫn hoạt động bình thường đến hết khoảng 87,5% thời gian Lease mặc\nZ\nđịnh thì xin DHCP Server khác cấp phát địa chỉ IP cho mình",
+            "DHCP vẫn hoạt động bình thường đếnU hết khoảng 60% thời gian Lease mặc định thì\nxin DHCP Server khác cấp phát địa chỉ IP cho mình\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 87,
+        "question": "Firewall phần cứng hoạt động trên tầng nào trong mô hình TCP/IP?\nD\n*",
+        "options": [
+            "Tầng ứng dụng",
+            "Tầng mạng",
+            "Tầng vận cEhuyển",
+            "Tầng vật lý"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 88,
+        "question": "Bạn đang muốn ngưng dịch vụ DNS trên máy chủ, bạn sẽ chọn lệnh nào sau đây?\nZ\n*",
+        "options": [
+            "Net stop dns",
+            "Net start dns\nI",
+            "Stop dns",
+            "Start dns"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 89,
+        "question": "Bạn đang muốn khởi động dịch vụ DNS trên máy chủ, bạn sẽ chọn lệnh nào sau đây?\nU",
+        "options": [
+            "Net stop dns",
+            "Net start dns",
+            "Stop dns",
+            "Start dns\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 90,
+        "question": "Có mấy loại ISA Client? I\nU",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 91,
+        "question": "DHCP Server phụ trách công việc gì?\nD\n*",
+        "options": [
+            "Cấp phát và thu hồi IP động cho, từ các máy DHCP Client",
+            "Quản lý tệp tin trong mạng",
+            "Cấp phát địa chỉ gửi Email",
+            "Quản lý và chia sẻ tài nguyên trên mạng\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 92,
+        "question": "SMTP viết tắt của cụm từ nào sau đây?\nQ\n*",
+        "options": [
+            "Simple Mail Transfer Protocol",
+            "Simplex Mail Transfer Protocol",
+            "Source Mail Transfer Protocol",
+            "Simple Message Transfer Protocol"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 93,
+        "question": "Tường lửa là Egì?",
+        "options": [
+            "Một hệ thống được xây dựng để đảm bảo an ninh cho công ty",
+            "Một hệ thống có mục đích chống lại sự xâm nZhập trái phép từ Internet",
+            "Một hệ thống báo cháy",
+            "Một hệ thống bảo vệ thông tin"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 94,
+        "question": "Trong các mô hình hoạt độUng của thư điện tử, mô hình Internet cho phép các máy chủ\nphục vụ thư kết nối Internet và chuyển thư cho nhau qua giao thức?\nD\n*",
+        "options": [
+            "SMTP",
+            "POP3",
+            "FTP",
+            "HTTP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 95,
+        "question": "Những biện pháp gì để bảo vệ an toàn thông tin trênZ mạng?\nI",
+        "options": [
+            "Tường lửa",
+            "Phần mềm virus",
+            "Mã hoá dữ liệu",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 96,
+        "question": "Tại sao phải duy trì an ninUh mạng?",
+        "options": [
+            "Bảo vệ tài nguyêDn máy tính",
+            "Đảm bảo danh tiếng",
+            "An toàn dữE liệu",
+            "Tất cả đều đúng\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 97,
+        "question": "Mô hình ISA nào có độ bảo mật cao nhưng chi pIhí đầu tư ban đầu rất lớn?\nU",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả các phương án trên"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 98,
+        "question": "Bạn là một quản trị viên, trên Server bạn đã bật chức năng Remote Desktop, vậy tại\nD\nmáy trạm bạn phải gõ lệnh gì tiếp theo khi đã chọn Start - Run để thực hiện điều khiển\nE\nServer?\n*",
+        "options": [
+            "MSTSC",
+            "GPEDIT.MSC",
+            "NSLOOKUP",
+            "CMD\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 99,
+        "question": "IIS 6.0 cung cấp những công cụ gì để hỗ trợ và quản lý Website?\nQ",
+        "options": [
+            "IIS Manager",
+            "Remote Administration (HTML)\nTool",
+            "Command-line Administration",
+            "Tất cả các đều đúng\nD\nScripts"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 100,
+        "question": "HTTP viết tắt của cụm từ nào sau đây?",
+        "options": [
+            "Hexa Transfer Protocol",
+            "HZypertext Transfer Program",
+            "Hypertext Transfer Protocol",
+            "Header Transfer Protocol"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 101,
+        "question": "DNS Name Space quy định tối đQa bao nhiêu ký tự?\n*",
+        "options": [
+            "255",
+            "63",
+            "256",
+            "60"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 102,
+        "question": "Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa\nISA, công ty đã đăng ký dịch vụ Internet có băng thông là 25Mbps, yêu cầu cho bộ\nnhớ máy chủ để cài đặt được ISA Server là bao nhiêu?\nZ\n*",
+        "options": [
+            "512Mb BI. 1Gb",
+            "2Gb",
+            "4Gb",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 103,
+        "question": "Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa\nU\nISA, công ty đã đăng ký dịch vụ Internet có băng thông là 7.5Mbps, yêu cầu cho bộ\nD\nnhớ máy chủ để cài đặt được ISA Server là bao nhiêu?\nE\n*",
+        "options": [
+            "512Mb",
+            "1Gb",
+            "2Gb",
+            "4Gb\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 104,
+        "question": "Bạn đang làm việc tại một công ty, công ty bạnI đang thiết lập một hệ thống tường lửa\nU\nISA, công ty đã đăng ký dịch vụ Internet có băng thông là 90Mbps, cho phép số VPN\nđồng thời kết nối là bao nhiêu?\nQ",
+        "options": [
+            "850",
+            "2000",
+            "150",
+            "700\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 105,
+        "question": "Những thông số có thể lọc được của một Packet, khi bạn áp dụng tường lửa có chức\nnăng Packet Filtering?",
+        "options": [
+            "Địa chỉ IP nguồn",
+            "ĐZịa chỉ IP đích",
+            "Cổng TCP nguồn và đích ID. Tất cả đều đúng",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 106,
+        "question": "Bạn đang làm việc tại một công Qty, công ty bạn đang thiết lập một hệ thống tường lửa\nISA, công ty đã đăng ký dịch vụ Internet có băng thông là 45Mbps, yêu cầu cho bộ\nU\nnhớ máy chủ để cài đặt được ISA Server là bao nhiêu?\nD",
+        "options": [
+            "512Mb",
+            "1Gb",
+            "2Gb",
+            "4Gb"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 107,
+        "question": "Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa\nZ\nISA, công ty đã đăng ký dịch vụ Internet có băng thông là 45Mbps, cho phép số VPN\nI\nđồng thời kết nối là bao nhiêu?\nU",
+        "options": [
+            "2000",
+            "700",
+            "850",
+            "150\nU"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 108,
+        "question": "Hệ điều hành Windows Server 2003 gồm mấy phiên bản?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 109,
+        "question": "Khi bạn sử dụng công cụ quản trị MMC, bạn sẽ cài đặt chế độ làm việc nào để cho\nI\nphép người sử dụng có quyền truy cập Uđầy đủ tới các chức năng trong MMC nhưng\nkhông thể thêm bớt các Snap-in?\nQ",
+        "options": [
+            "Author Mode",
+            "User Mode - Limited Access\nU\nMultiple Window",
+            "User Mode - Limited Access Single",
+            "User Mode - Full Access\nWindow E\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 110,
+        "question": "Khi bạn sử dụng công cụ quản trị MMC, bạn sẽI cài đặt chế độ làm việc nào để cho\nU\nphép người sử dụng chỉ có quyền truy cập các chức năng trong MMC đã được lưu, có\nthể tạo cửa sổ mới nhưng không thể đóng cửa sổ hiện tại?\nQ",
+        "options": [
+            "Author Mode",
+            "User Mode - Full Access",
+            "User Mode - Limited Access",
+            "User Mode - Limited Access Single\nD\nMultiple Window Window"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 111,
+        "question": "Khi bạn sử dụng công cụ quản trị MMC, bạn sẽ cài đặt chế độ làm việc nào để cho\nphép người sử dụng chỉ có quyền truy cập các chức năng trong MMC đã được lưu\nZ\nnhưng không thể mở cửa sổ mới?\nI",
+        "options": [
+            "Author Mode UB. User Mode - Full Access",
+            "User Mode - Limited Access",
+            "User Mode - Limited Access\nMultiple Window Single Window",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 112,
+        "question": "Công cụ quản trị MDMC viết tắt của?\n*",
+        "options": [
+            "MicrosoEft Management Console",
+            "Microsoft Management Control",
+            "Management Module Control",
+            "Microsoft Manager Console"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 113,
+        "question": "Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa\nI\nISA, công ty đã đăng ký dịch vụ Internet có băng thông là 90Mbps, yêu cầu cho bộ\nU\nnhớ máy chủ để cài đặt được ISA Server là bao nhiêu?\nQ",
+        "options": [
+            "1Gb",
+            "2Gb",
+            "4Gb",
+            "512Mb"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 114,
+        "question": "Trước khi cài đặt dịch vụ DHCP trên Windows 2003 Server, cần thiết lập các thành\nE\nphần nào sau?\n*",
+        "options": [
+            "Địa chỉ IP tĩnh, Subnet Mask và",
+            "Subnet Mask và DNS\nZ\nDefault Gateway",
+            "Địa chỉ IP tĩnh và DNS UD. Subnet Mask và Default Gateway",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 115,
+        "question": "Thiết lập địa chỉ IP tĩnh chỉ dùng khi nào?\nU",
+        "options": [
+            "Quy mô hoạt động mạng nhỏ",
+            "Khó thiết lập IP động",
+            "Tất cả đều đúng",
+            "Không có DHCP Server\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 116,
+        "question": "Sau khi tạo Scope trong việc cấu hình dịch vụ DIHCP, làm thế nào để hiệu chỉnh địa\nU\nchỉ mạng?",
+        "options": [
+            "Hiệu chỉnh bình thường bằng cQách nhập địa chỉ mạng mới",
+            "Xóa và tạo lại Scope",
+            "Hiệu chỉnh SubnDet Mask",
+            "Không thểE thay đổi được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 117,
+        "question": "Lấy thông tin cấu hình TCP/IP từ DHCP Server ta dùng lệnh nào trên máy Client?\nZ\n*",
+        "options": [
+            "Ipconfig /renew",
+            "Ipconfig /all",
+            "Ipconfig /release UD. Ping",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 118,
+        "question": "Một Client phải gửi một gói tin Broadcast nào để yêu cầu DHCP Server cấp phát IP\ncho mình? U",
+        "options": [
+            "DHCP OFFER",
+            "DHCP ACK",
+            "DHCP DEISCOVER",
+            "Không cần gửi"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 119,
+        "question": "Khi nào Client phải gửi gói tin DHCP Request tới DHCP Server?\nZ\n*",
+        "options": [
+            "Khi Client chấp nhận lời đề nghị cấp phát IP DHCP OFFER từ một DHCP\nI\nServer",
+            "Khi Client yêu cầu cấp phát IP từ một DHCP Server",
+            "Khi Client chấp nhận lời đề nghị cấp phát IP DHCP ACK từ một DHCP Server",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 120,
+        "question": "Lệnh IpconfiEg /release dùng để làm gì?",
+        "options": [
+            "Lấy thông tin TCP/IP cho DHCP",
+            "Trả thông tin TCP/IP cho DHCP\nServer Server",
+            "Khi muốn xem cấu hình trên máy DI. Tất cả đều sai\nU\nClient",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 121,
+        "question": "Giao thức DHCP được phát triển bởi tổ chức nào?\nU\n*",
+        "options": [
+            "IETF",
+            "IEEE",
+            "INIC",
+            "IETT\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 122,
+        "question": "DHCP Server gửi gói tin DHCP ACK cho ClientI để làm gì?\nU",
+        "options": [
+            "Không chấp nhận cấp phát địa chỉ IP cho Client đó",
+            "Chấp nhận lời đề nghị cấp phát IP cho Client",
+            "Tất cả đều sai",
+            "Xác nhận lời đề nghị cấp phát địa chỉ IP của Client từ DHCP Server đó"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 123,
+        "question": "Khi cài đặt cấu hình DHCP thì mục IP Address Range là?\n*",
+        "options": [
+            "Khoảng địa chỉ cấp cho Client",
+            "Khoảng địa chỉ không cấp cho Client",
+            "Địa chỉ riêng",
+            "Để nhập địa chỉ mạng\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 124,
+        "question": "Khi cài đặt cấu hình DHCP thì mục Add Exclusion là?\nQ",
+        "options": [
+            "Khoảng địa chỉ cấp cho Client",
+            "Khoảng địa chỉ để dành",
+            "Địa chỉ riêng",
+            "Để nhập địa chỉ mạng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 125,
+        "question": "Trong gói tinE DHCP OFFER được gửi từ DHCP Server tới Client gồm những nội dung\ngì?",
+        "options": [
+            "Địa chỉ IP của DHCP Server đó",
+            "Địa chỉ IP sẽ cấp phát cho Client",
+            "Default Gateway ID. Tất cả đều đúng",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 126,
+        "question": "Tên miền nào là thuộc các trung tâm hỗ trợ về mạng?\nQ\n*",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM\nE. .INT\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 127,
+        "question": "Tên miền nào là thuộc các tổ chức quân sự?\nU",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM\nE\nE. .INT\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 128,
+        "question": "Tên miền nào là thuộc các tổ chức giáo dục? I\nU",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM\nE\nE. .INT"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 129,
+        "question": "Tên miền nào là thuộc các tổ chức thương mại?\nZ",
+        "options": [
+            ".NET\nI",
+            ".MIL",
+            ".EDU",
+            ".COM U\nE. .INT D"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 130,
+        "question": "Tên miền nào thuộc các tổ chức được thành lập bởi các hiệp ước quốc tế?",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM Q\n E. .INT U"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 131,
+        "question": "LDAP là viết tắt của?\nE\n*",
+        "options": [
+            "Lightweight Directory Access",
+            "Light Directory Access Program\nProtocol",
+            "Light Directory Access Protocol",
+            "LiZghtweight Directory Access\nIProgram\nU\nPHẦN 3"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 132,
+        "question": "Giao thức nào được hỗ trợ bởi Exchange 2003 để các ứng dụng nhận Mail có thể truy\nU\nxuất Mail trên máy chủ Exchange và tải các thư điện tử này về?\nD",
+        "options": [
+            "POP3",
+            "PPTP",
+            "BITS",
+            "SMTP\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 133,
+        "question": "Trên máy Client, bạn không thể kết nối vào mạIng Internet. Bạn dùng lệnh PING vẫn\nU\ncó thể kết nối tới địa chỉ 172.28.220.1, đây là địa chỉ của một máy chủ ở trong mạng\ncủa bạn. Bạn thử PING tên một Website và nhận được thông báo lỗi sau: \"PING\nQ\nREQUEST COULD NOT FIND HOST\". Bạn nên kiểm tra gì trước?\nU\n*",
+        "options": [
+            "Máy chủ DNS",
+            "Card mạng",
+            "Máy chủ Web",
+            "Máy chủ DHCP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 134,
+        "question": "Khi cài đặt cấu hình cho DHCP thì thời gian mặc định để cấp phát 1 địa chỉ IP là bao\nnhiêu?\nZ\n*",
+        "options": [
+            "Trong 8 ngày",
+            "Vô thời gian đến khi nào Client tắt\nI\nUkết nối",
+            "Cấp phát đến khi DHCP ServerQ thu",
+            "Trong 4 ngày\nhồi địa chỉ IP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 135,
+        "question": "Một máy chủ đượcD gọi là một DHCP Server khi nào?\n*",
+        "options": [
+            "Được càEi đặt dịch vụ DHCP, được cấu hình bằng địa chỉ IP tĩnh",
+            "Được cài đặt dịch vụ DHCP, được cấu hình bằng địa chỉ IP động",
+            "Được cài đặt dịch vụ DNS Z",
+            "Tự động mặc định khi cài đặt hệ điều hành Windows Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 136,
+        "question": "DHCP viết tắt của cụm từ nào? Q",
+        "options": [
+            "Dynamic Home ConfigUuration",
+            "Driver Host Configuration Protocol\nProtocol",
+            "Dynamic Host Configuration",
+            "Dynamic Host Configuration\nE\nProgram Protocol"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 137,
+        "question": "Hãy chọn phát biểu đúng?\nZ",
+        "options": [
+            "Một mô hình mạng chỉ cài đặt được duy nhấtI một DHCP Server",
+            "Một mô hình mạng có thể tồn tại nhiều DHCP Server",
+            "Một mô hình mạng hoạt động không thể cài đặt được DHCP Server",
+            "DHCP Server chỉ hoạt động trên những mô hình mạng nhỏ\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 138,
+        "question": "Công ty A đang dự kiến triển khai hệ thống thưI điện tử Exchange 2003. Để đảm bảo\nU\nkiến trúc AD (Active Directory) được chuẩn bị hỗ trợ cho việc cài đặt, công ty đó cần\nphải làm gì?\nQ",
+        "options": [
+            "Thực hiện cài đặt DHCP",
+            "Thực hiện cài đặt IIS",
+            "Thực hiện lệnh chuẩn bị về rừng",
+            "Thực hiện tạo nhóm người dùng cho\nD\nsetup/forestprep Exchange"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 139,
+        "question": "Trong Group Policy có 3 từ khoá quan trọng là:\n*",
+        "options": [
+            "Not Config, Enable và Disable",
+            "NZot Config, Enable và Config",
+            "Not Config, Enable DI. Tất cả đều sai",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 140,
+        "question": "Trong Group Policy, ý nghĩa củaQ từ khoá Not Config là:\n*",
+        "options": [
+            "Registry sẽ giữ nguyên trạng thái ban đầu của nó",
+            "Thực thi hành động trong gpedit và Registry sẽ phát sinh 1 khoá mới để thực thi",
+            "Cấm không cho phép thực thi hành động đó",
+            "Tất cả đều sai"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 141,
+        "question": "Trong Group Policy, ý nghĩa của từ khoá Enable là:\nI\n*",
+        "options": [
+            "Thực thi hành động trong gpedit và Registry sẽ phát sinh 1 khoá mới để thực\nU\nthi",
+            "Registry sẽ giữ nguyên trạng thái ban đầu của nó",
+            "Cấm không cho phép thực thi hành động đó",
+            "Tất cả đều sai"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 142,
+        "question": "Trong Group Policy, ý nghĩa của từ khoá Disable là:\n*",
+        "options": [
+            "Cấm không cho phép thực thi hành động đó",
+            "Thực thi hành động trong gpedit và Registry Isẽ phát sinh 1 khoá mới để thực thi",
+            "Registry sẽ giữ nguyên trạng thái ban đầu của nó",
+            "Cho phép thực thi hành động đó\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 143,
+        "question": "Thao tác thực hiện cấm truy cập vào ổ D là thaIo tác thuộc thành phần xử lý nào trong\nU\nGroup Policy?\n*",
+        "options": [
+            "Windows Component",
+            "Start Menu và TaskBarU",
+            "Desktop",
+            "System E\nE. Control Panel"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 144,
+        "question": "Thao tác thực hiện ẩn ổ D là thao tác thuộc thành phần xử lý nào trong Group Policy?\nI\n*",
+        "options": [
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "Desktop",
+            "System\nD\nE. Control Panel"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 145,
+        "question": "Thao tác thực hiện ẩn Folder Option của Menu Tools là thao tác thuộc thành phần xử\nlý nào trong Group Policy? Z\nI\n*",
+        "options": [
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "Desktop",
+            "System\nD\nE. Control Panel"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 146,
+        "question": "Thao tác thực hiện tắt chức năng All Programs là thao tác thuộc thành phần xử lý nào\ntrong Group Policy?\nZ\n*",
+        "options": [
+            "Start Menu và TaskBar\nI",
+            "Windows Component",
+            "Desktop",
+            "System U\nE. Control Panel D\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 147,
+        "question": "Thao tác thực hiện loại bỏ nút Logoff là thao táIc thuộc thành phần xử lý nào trong\nU\nGroup Policy?\n*",
+        "options": [
+            "Start Menu và TaskBar",
+            "Windows Component",
+            "Desktop",
+            "System E\nE. Control Panel"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 148,
+        "question": "Thao tác thực hiện bỏ thuộc tính (Properties) của Recycle Bin là thao tác thuộc thành\nI\nphần xử lý nào trong Group Policy?\nU\n*",
+        "options": [
+            "Desktop",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "System\nE\nE. Control Panel"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 149,
+        "question": "Thao tác thực hiện loại bỏ thuộc tính (Properties) cZủa My Computer là thao tác thuộc\nthành phần xử lý nào trong Group Policy? I\nU\n*",
+        "options": [
+            "Desktop",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "System\nE. Control PaEnel"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 150,
+        "question": "Thao tác thực hiện vô hiệu hóa chức năng Add/Remove Programs là thao tác thuộc\nZ\nthành phần xử lý nào trong Group Policy?\nI\n*",
+        "options": [
+            "Control Panel",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "System\nD\nE. Desktop\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 151,
+        "question": "Thao tác thực hiện ẩn danh sách các chương trIình ứng dụng trong danh mục\nU\nAdd/Remove Programs là thao tác thuộc thành phần xử lý nào trong Group Policy?\n*",
+        "options": [
+            "Control Panel",
+            "Windows Component",
+            "Start Menu và TaDskBar",
+            "System E\nE. Desktop"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 152,
+        "question": "Thao tác thực hiện không cho phép dùng trình ứng dụng Command Prompt (CMD) là\nI\nthao tác thuộc thành phần xử lý nào trong Group Policy?\nU\n*",
+        "options": [
+            "System",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "Control Panel\nE\nE. Desktop"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 153,
+        "question": "Hãy chọn phát biểu đúng về Recursive Query (truZy vấn đệ quy) trong quá trình hoạt\nđộng của dịch vụ DNS? I\nU",
+        "options": [
+            "Khi Name Server nhận được truy vấn đệ quy, nó không nhất thiết phải trả về kết\nquả tìm được hoặc thông báo lQỗi nếu như truy vấn này không phân giải được",
+            "Khi Name Server nhậUn được truy vấn đệ quy, nó trả lời cho DNS Client với\nthông tin tốt nhất mà nó có được vào thời điểm đó",
+            "Khi Name Server nhận được truy vấn đệ quy, nó không cần trả lời ngay cho DNS\nE\nClient với thông tin tốt nhất mà nó có được vào thời điểm đó",
+            "Khi Name Server nhận được truy vấn đệ quy thông báo lỗi nếu như truy vấn này\nphân giải được Z\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 154,
+        "question": "Hãy chọn phát biểu đúng về Interactive QueryI (truy vấn tương tác) trong quá trình\nU\nhoạt động của dịch vụ DNS?",
+        "options": [
+            "Khi Name Server nhận được trQuy vấn tương tác, nó không nhất thiết phải trả về kết\nquả tìm được hoặc thông báo lỗi nếu như truy vấn này không phân giải được",
+            "Khi Name Server nhận được truy vấn tương tác, nó trả lời cho DNS Client với thông\nD\ntin tốt nhất mà nó có được vào thời điểm đó",
+            "Khi Name Server nhận được truy vấn tương tác, nó không cần trả lời ngay cho DNS\nClient với thông tin tốt nhất mà nó có được vào thời điểm đó",
+            "Khi Name Server nhận được truy vấn tương tác, nó bắt buộc phải trả về kết\nquả tìm được hoặc thông báo lỗi nếu nhưI truy vấn này không phân giải được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 155,
+        "question": "Sau khi cài đặt và cấu hình dịchQ vụ DHCP Server, một số máy tính đặt địa chỉ IP tĩnh\nrơi vào trong vùng địa chỉ cần cấp phát của DHCP. Như vậy, hệ thống mạng hiện tại\nU\ncó ảnh hưởng gì không? Nếu có thì cách khắc phục thế nào?\nD\n*",
+        "options": [
+            "Các máy tính đặt địa chỉ IP tĩnh có thể bị đụng địa chỉ IP với các máy nhận IP\nđộng. DoE đó chúng ta cần phải khai báo vùng loại trừ để loại bỏ các địa chỉ IP\nđã khai báo",
+            "Các máy tính đặt địa chỉ IP tĩnh sẽ không ảnh hưởng gì",
+            "Các máy tính đặt địa chỉ IP tĩnh không bị đụnIg địa chỉ IP với các máy nhận IP động.\nDo đó chúng ta không cần phải khai bUáo vùng loại trừ để loại bỏ các địa chỉ IP đã\nkhai báo",
+            "Các phương án trên đều sai\nU"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 156,
+        "question": "Tài khoản tạo sẵn nào trên Windows cho phép người dùng truy cập vào các máy tính\nnếu họ không có mật mã riêng. Mặc định là tài khoản này không được sử dụng, nếu\nE\nđược sử dụng thì nó bị giới hạn về quyền?",
+        "options": [
+            "Administrator",
+            "User",
+            "Remote Local User",
+            "Guest\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 157,
+        "question": "Khi một người dùng nào đó đăng nhập vào mạng, Domain Controller (DC) sẽ kiểm tra\nQ\ntính hợp lệ của Username và Password họ nhập vào có chính xác và khớp với dữ liệu\nlưu trong máy chủ hay kUhông. Vậy DC đã cung cấp dịch vụ gì?\n*",
+        "options": [
+            "Dịch vụ thẩm Dđịnh",
+            "Dịch vụ cấp phép",
+            "Dịch vụ DNES",
+            "Dịch vụ bảo mật\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 158,
+        "question": "Cùng một công ty nhưng đó là công ty cực lớn vIà cần nhiều người quản lý các vùng\nU\nkhác nhau để đảm bảo việc quản lý DNS một cách dễ dàng. Khi một hệ thống tên\nmiền được chia nhỏ ra để dễ quản lý được gọi là gì?\nQ",
+        "options": [
+            "Các Domain",
+            "Các Domain Tree",
+            "Các Zone",
+            "Không thể chia nhỏ\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 159,
+        "question": "Một DNS Name Space như Servertt.hubt.edu.vn còn được gọi là gì?",
+        "options": [
+            "FQND",
+            "QDFN",
+            "FFQD",
+            "FQDN\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 160,
+        "question": "Bạn có dự tính sử dụng hệ thống thư điện tử Exchange 2003 và sẽ sử dụng HTTP,\nSMTP/POP3 để kết nối tới ExchaQnge Server. Hãy lựa chọn các thành phần chỉ định\ncủa Windows Server 2003 được yêu cầu?\nU",
+        "options": [
+            "SMTP Service",
+            "World Wide Web Service",
+            "NNTP Service",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 161,
+        "question": "Tài khoản thực hiện cài đặt Exchange Server 2003 trên một máy Windows Server\n2003 phải thuộc nhóm tài khoản nào dưới đây?\nZ",
+        "options": [
+            "Domain Users BI. Domain Name",
+            "Administrators",
+            "Local Administrators",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 162,
+        "question": "Một công ty A đang lập kế hoạch cài đặt MS ISA Server 2006 và muốn có một vài chọn\nU\nlọc để giới hạn sự truy cập của người dùng tới Internet. Bước đầu tiên nên làm gì khi\nD\ncài đặt ISA Server 2006?",
+        "options": [
+            "Cài đặt ISAE Server 2006",
+            "Thiết kế các quy tắc truy cập sẽ cho phép truy cập Internet",
+            "Tạo dựng một chính sách sử dụng Internet đZịnh nghĩa các đòi hỏi an toàn của\ntổ chức I",
+            "Thiết kế một chiến lược xuất bản máy chủ (Server Publishing)\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 163,
+        "question": "Hình ảnh mô tả mô hình ISA nào? I\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\n*",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả đều đúng\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 164,
+        "question": "Hình ảnh trên mô tả mô hình ISA nào?\nZ\nI\nU\nQ\nU\nD\nE\nZ",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter\nI",
+            "Front/Back Firewall",
+            "Tất cả đều đúng\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 165,
+        "question": "Hình ảnh trên thể hiện mô hình ISA nào? I\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả đều đúng\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 166,
+        "question": "Hãy cho biết ý nghĩa của hình ảnh trên? I\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\n*",
+        "options": [
+            "Máy ABC luôn nhận địa chỉ 192.168.0.19 từ Server DHCP",
+            "Máy ABC có địa chỉ tĩnh là 192.168.0.19",
+            "Máy ABC luôn nhận địa chỉ IP động trừ địa chỉ 192.168.0.19",
+            "Máy ABC không thể đặt địa chỉ tĩnh là 192.168.0.19 trong mọi trường hợp\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 167,
+        "question": "Bạn hãy cho biết Domain mới được tạo ra dướiI dạng nào sau đây khi chọn tùy chọn 1\nU\ntrong hình?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\n*",
+        "options": [
+            "Tạo Domain đầu tiên trong một UB. Tạo Domain dựa trên cây đã có sẵn\nrừng mới",
+            "Tạo ra một cây Domain mới trong",
+            "Không tạo được cây Domain\nU\nmột rừng có sẵn\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 168,
+        "question": "Bạn hãy cho biết Domain mới được tạo ra dướiI dạng nào sau đây khi chọn tùy chọn 2\nU\ntrong hình?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI",
+        "options": [
+            "Tạo Domain đầu tiên trong một rừngU",
+            "Tạo Domain dựa trên cây đã có\nmới sẵn",
+            "Tạo ra một cây Domain mới trong",
+            "Không tạo được cây Domain\nU\nmột rừng có sẵn\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 169,
+        "question": "Bạn hãy cho biết Domain mới được tạo ra dướiI dạng nào sau đây khi chọn tùy chọn 3\nU\ntrong hình?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI",
+        "options": [
+            "Tạo Domain đầu tiên trong một rừngUB. Tạo Domain dựa trên cây đã có sẵn\nmới",
+            "Tạo ra một cây Domain mới",
+            "Không tạo được cây Domain\nU\ntrong một rừng có sẵn",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 170,
+        "question": "Hãy cho biết biểu tượng máy tính bị chéo đỏ cho biết Card mạng đang ở trạng thái\nE\nnào sau đây?\nZ\nI",
+        "options": [
+            "Card mạng đang nhận IP",
+            "Card mạng không nhận được IP",
+            "Card mạng bị trùng IP với một Card",
+            "Card mạng không được gắn cáp\nQ\nmạng khác\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 171,
+        "question": "Khi cài đặt dịch vụ AD, ta chọn tùy chọn 1 tronIg hình, thì hệ điều hành nào được sử\nU\ndụng?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU",
+        "options": [
+            "Windows 2000 Server và Windows",
+            "Windows XP và Windows 2003\nQ\n2003 Server Server",
+            "Những hệ điều hành trước",
+            "Windows NT\nWindows 2000D Server\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 172,
+        "question": "Khi cài đặt dịch vụ AD, ta chọn tùy chọn 2 tronIg hình, thì hệ điều hành nào được sử\nU\ndụng?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\n*",
+        "options": [
+            "Windows 2000 Server và",
+            "Windows XP và Windows 2003\nQ\nWindows 2003 Server Server",
+            "Những hệ điều hành trước Windows",
+            "Windows NT\n2000 Server D\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 173,
+        "question": "Hãy cho biết ý nghĩa của hình ảnh trên trong qIuá trình cấu hình dịch vụ DHCP?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE",
+        "options": [
+            "Client nhận được IP và Subnet Mask",
+            "CZlient nhận được Default Gateway",
+            "DHCP không được cấu hình",
+            "Client nhận được địa chỉ DNS"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 174,
+        "question": "Mô hình ISA nào có độ bảo mật kQém nhất trong các mô hình dưới đây?\n*",
+        "options": [
+            "Edge Firewall",
+            "Front/Back Firewall",
+            "3-Leg PerimeterD",
+            "Tất cả đều sai\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 175,
+        "question": "Thông số 1 trong hình có ý nghĩa là gì trong quIá trình cấu hình dịch vụ DHCP?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\n*",
+        "options": [
+            "Tên máy tính được phép sử dụng 1 địa chỉ IP cố định trên mạng",
+            "Tên máy chủ DHCP cấp địa chỉ IP động cho toàn mạng",
+            "Tên Client đã được cấu hình địa chỉ IP tĩnh từ trước do người quản trị cài đặt",
+            "Các phương án đều sai\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 176,
+        "question": "Thông số 3 trong hình có ý nghĩa gì trong quá tIrình cấu hình dịch vụ DHCP?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\n*",
+        "options": [
+            "Địa chỉ vật lý của một máy tính",
+            "Tên máy tính cho người dùng đặt\nD ngẫu nhiên",
+            "Số ký tự củEa thông số trong chip của",
+            "Các phương án đều sai\nmáy tính\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 177,
+        "question": "Thông số 2 trong hình có ý nghĩa gì trong quá tIrình cấu hình dịch vụ DHCP?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\n*",
+        "options": [
+            "Địa chỉ IP chỉ dành riêng cho máy ABC",
+            "Địa chỉ IP của máy chủ DHCP",
+            "Địa chỉ IP tĩnh của máy ABC đã được cài đặt, không thể cấp phát cho máy khác",
+            "Địa chỉ IP có thể cấp phát cho các máy trong mạng trừ máy ABC\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 178,
+        "question": "Hãy cho biết trong quá trình cấu hình dịch vụ IDHCP ta chọn tùy chọn \"Yes, I want to\nU\nconfigure these options now\" có tác dụng gì?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ",
+        "options": [
+            "Đồng ý lưu toàn bộ thông tin cấu hình vào máIy tính và thoát khỏi quá trình cài đặt",
+            "Đồng ý tiếp tục khai báo các lựa chọn cơ bản trong quá trình cấu hình DHCP",
+            "DHCP không được cấu hình",
+            "Đồng ý xóa hoàn toàn các cài đặt trong quá trình cấu hình DHCP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 179,
+        "question": "Để xem địa chỉ MAC của một PC, chúng ta dùng lệnh nào?\nE",
+        "options": [
+            "Ipconfig /renew",
+            "Ipconfig /all",
+            "Ipconfig /release",
+            "Ping\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 180,
+        "question": "Chức năng của Group Policy? I\nU\n*",
+        "options": [
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng.\nGiới hạn những ứng dụng mQà người dùng được phép thi hành. Kiểm soát các\nthiết lập hệ thống. Thiết lập các kịch bản đăng nhập, thoát, khởi động và tắt\nU\nmáy. Đơn giản hóa và hạn chế các chương trình. Hạn chế tổng quát màn hình\nD\ncủa người dùng.",
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng. Giới hạn\nnhững ứng dụng mà người dùng được phép thi hành. Kiểm soát các thiết lập hệ\nthống.",
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng. Giới hạn\nI\nnhững ứng dụng mà người dùng đượcU phép thi hành. Kiểm soát các thiết lập hệ\nthống. Thiết lập các kịch bản đăng nhập, thoát, khởi động và tắt máy. Đơn giản hóa\nQ\nvà hạn chế các chương trình.",
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng. Giới hạn\nnhững ứng dụngD mà người dùng được phép thi hành. Kiểm soát các thiết lập hệ\nthống. Thiết lập các kịch bản đăng nhập, thoát, khởi động và tắt máy. Đơn giản hóa\nE\nvà hạn chế các chương trình. Hạn chế tổng quát màn hình của người dùng. Hạn chế\nhệ thống."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 181,
+        "question": "Chọn câu sai, phân loại Domain Name Server Igồm có?\nU",
+        "options": [
+            "Primary Name Server",
+            "Secondary Name Server",
+            "Caching Name Server",
+            "Address Name Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 182,
+        "question": "Có mấy loại tài khoản người dùng?\nD\n*",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 183,
+        "question": "Có mấy loại tài khoản nhóm? Z\nI\n*",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 184,
+        "question": "Tài khoản người dùng cụUc bộ được quản lý bằng công cụ?\n*",
+        "options": [
+            "Computer MaDnagement",
+            "Active Directory Users and\n(COMPMGMT.MSC) Computer (DSA.MSC)",
+            "Security Accounts Manager (SAM)",
+            "Domain Controller\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 185,
+        "question": "Tài khoản người dùng miền được quản lý bằngI công cụ?\nU",
+        "options": [
+            "Computer Management",
+            "Active Directory Users and\n(COMPMGMT.MSC) Q Computer (DSA.MSC)",
+            "Security Accounts ManUager (SAM)",
+            "Domain Controller"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 186,
+        "question": "Mail Server là?\nE\n*",
+        "options": [
+            "Chứa Mailbox của người dùng.",
+            "Những chương trình hỗ trợ chức năng đọc và soạn thảo thư.",
+            "Máy giữ vai trò máy chủ Mail chính trong hệ thống mạng.",
+            "Máy kết nối giữa các mạng dùng các gUiao thức truyền thông khác nhau hoặc kết nối\ncác mạng khác nhau dùng chung giao thức.\nQ\nU\nPHẦN 4"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 187,
+        "question": "Để nâng cao bảo mDật trong mạng bạn thực hiện chính sách Maximum Password Age\nlà 7 ngày. Chính sách này sẽ yêu cầu người sử dụng phải đổi mật khẩu hàng tuần. Tuy\nE\nnhiên sau một thời gian bạn nhận thấy có một vài người sử dụng sau khi đổi sang mật\nkhẩu mới lại đổi ngay về mật khẩu cũ. Bạn sẽ dùng chính sách nào dưới đây để tránh\ntình trạng này? Z\nI",
+        "options": [
+            "Minimum Password Age",
+            "Store Passwords Using Reversible\nU\nEncryption",
+            "Enforce Password History",
+            "Maximum Password Age"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 188,
+        "question": "Địa chỉ IPv4 được hiểu thế nào?\nD",
+        "options": [
+            "Là một dãy gồm 4 nhóm số, mỗi nhóm có giá trị 1 bit dùng để định danh địa chỉ\nE\nmáy tính trong một mạng nào đó",
+            "Là một dãy gồm 6 nhóm số, mỗi nhóm có giá trị 2 byte dùng để định danh địa chỉ\nmáy tính trong một mạng nào đó Z",
+            "Là một dãy gồm 4 nhóm số, mỗi nhóm có giá trị 1 byte dùng để định danh địa\nU\nchỉ máy tính trong một mạng nào đó",
+            "Là một dãy gồm 6 nhóm số, mỗi nhóm có giá trị 1 byte dùng để định danh địa chỉ\nmáy tính trong một mạUng nào đó"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 189,
+        "question": "Địa chỉ IP được cấp phát thế nào?\nE",
+        "options": [
+            "Do người dùng tự cài đặt",
+            "Do máy chủ tự động cấp phát",
+            "Các phương án trên đều đúng",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 190,
+        "question": "IIS 6.0 cung cấp những công cụ gì để hỗ trợ và Iquản lý Website?\nU",
+        "options": [
+            "IIS Manager",
+            "Remote Administration (HTML)\nQ Tool",
+            "Command-line AdminiUstration",
+            "Tất cả các đều đúng\nScripts\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 191,
+        "question": "Server (máy chủ) là gì?",
+        "options": [
+            "Là một máy tính dùng để cung cấp dịch vụ Web",
+            "Là một máy tính dùng để cung cấp dịch vụ tên miền",
+            "Là một máy tính dùng để cung cấp các thông tin dịch vụ mà người quản trị cài\nU\nđặt trên đó",
+            "Là một máy tính dùng để quản trị mạng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 192,
+        "question": "HTTP viết tắt của cụm từ nào sau đây?\nD",
+        "options": [
+            "Hexa Transfer Protocol",
+            "Hypertext Transfer Program",
+            "Hypertext Transfer Protocol",
+            "Header Transfer Protocol"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 193,
+        "question": "Hệ điều hành máy chủ là gì?\nI\n*",
+        "options": [
+            "Là phần mềm đóng vai trò như là một môi trường trên đó người quản trị có\nU\nthể cài đặt thêm các phần mềm ứng dụng theo yêu cầu",
+            "Là một phần mềm quản trị nội dung Web và các tài nguyên như Email hay chia sẻ\nU\nứng dụng",
+            "Là phần cứng đóng vai trò như là một môi trường trên đó người quản trị có thể cài\nđặt thêm các phần mềm ứng dụng theo yêu cầu",
+            "Là một chương trình ứng dụng hỗ trợ soạn thảo văn bản và in ấn"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 194,
+        "question": "DNS Name Space quy định tối đa bao nhiêu ký tự?\nI\n*",
+        "options": [
+            "255 UB. 63",
+            "256",
+            "60\nQ",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 195,
+        "question": "Subdomain (tên miền con) là gì?\nD",
+        "options": [
+            "Không có tên miền con",
+            "Là tên một máy tính trong Workgroup",
+            "Là tên đặt theo tên miền chính nhằm chia nhỏ tên miền chính",
+            "Tên miền con được xem như là một tên miền chính"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 196,
+        "question": "ICANN viết tắt là gì? I\nU",
+        "options": [
+            "International Corporation for Assigned Names and Numbers",
+            "Internet Corporate for Assigned Names and Nations",
+            "Internet Corporation for Assigned Names and Numbers",
+            "Internet Corporate for Assigned Names and Numbers"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 197,
+        "question": "Máy chủ Web là gì?\n*",
+        "options": [
+            "Là một máy tính trong đó cài các hệ điều hành dòng Server và được cài đặt các\nZ\nphần mềm xử lý yêu cầu truy cập dịch vụ Web",
+            "Là một máy tính trong đó cài các hệ đUiều hành Windows XP và được cài đặt các\nphần mềm xử lý yêu cầu truy cập dịch vụ Web",
+            "Là một máy tính trong đó cài các hệ điều hành Windows và được cài đặt các phần\nU\nmềm xử lý yêu cầu truy cập dịch vụ Web",
+            "Là một máy tính trong đó cài các hệ điều hành Unix được cài đặt các phần mềm xử\nlý yêu cầuE truy cập dịch vụ Web"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 198,
+        "question": "Các đối tượng (Object) lưu trữ trong Active Directory gồm?\nZ",
+        "options": [
+            "User, Printers",
+            "Server, Computer",
+            "Tất cả đều đúng UD. Database, Groups",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 199,
+        "question": "Chọn phát biểu đúng về Forest trong cấu trúc AD (Active Directory)?\nU\n*",
+        "options": [
+            "Forest gồm một nhóm hay tổ chức phân cấp của nhiều cây Domain độc lập\nD\nhoàn toàn",
+            "Forest tồnE tại trong cấu trúc vật lý của AD",
+            "Forest là một đối tượng trong OU",
+            "Tất cả đều đúng Z\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 200,
+        "question": "Domain Name (tên miền) là gì?\n*",
+        "options": [
+            "Là một tên định danh trên mQạng Internet dùng để thay thế cho một địa chỉ IP\ncủa một máy chủ nào đó",
+            "Là một tên định danh trên mạng Internet dùng để phân chia thành nhiều lớp mạng\nD\ncon",
+            "Là tên một máy trạm",
+            "Là tên máy tính do người dùng đặt tùy ý\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 201,
+        "question": "Phiên bản Web Edition thuộc hệ điều hành nàoI sau đây?\nU",
+        "options": [
+            "Windows XP",
+            "Unix",
+            "Windows Server 2003",
+            "Tất cả các phương án trên"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 202,
+        "question": "Mục đích chính của việc đăng nhập (Logging) vào AD (Active Directory) của một\nD\nUser Account?\nE\n*",
+        "options": [
+            "Để truy nhập Domain Controller",
+            "Để truy nhập các dịch vụ mạng",
+            "Để truy nhập file trong máy tính cục",
+            "Để duy trì bảo mật cục bộ\nZ\nbộ\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 203,
+        "question": "Bạn phải hoàn thành những tác vụ gì trước khi nâng cấp một máy chủ Domain\nController? Q",
+        "options": [
+            "Cấu hình địa chỉ IP động và cài đặt",
+            "Cấu hình địa chỉ IP tĩnh và cài\nU\nDNS đặt DNS",
+            "Cài đặt dịch vụ DHCP và DNS",
+            "Cấu hình địa chỉ IP tĩnh và cài đặt\nE\nDHCP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 204,
+        "question": "OU trong cấu trúc của AD (Active Directory) là viết tắt của?\nZ\n*",
+        "options": [
+            "Organizational Unit BI. Object Unknown",
+            "Object Unit",
+            "Organizational Unique",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 205,
+        "question": "Chọn một phát biểu sai về AD (Active Directory)?\nU",
+        "options": [
+            "AD có thể lưu trữ phân bố trên nhiều máy",
+            "Thông tin trong AD được sử dụng cho việc quản lý và xử lý các tài nguyên trên\nE\nmạng",
+            "Cấu trúc logic của AD gồm nhiều Site nối với nhau",
+            "Cấu trúc logic hoàn toàn khác với cấu trúc vật lý của AD\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 206,
+        "question": "Phần mềm Web Server là gì?\nQ",
+        "options": [
+            "Là một phần mềm chia sẻ ứng dụng Web",
+            "Là một hệ điều hành quản lý quá trình duyệt Web và dịch vụ Email",
+            "Là một phần mềm đóng vai trò xử lý các yêu cầu duyệt Web và các dịch vụ\ntrên InteErnet từ phía người dùng",
+            "Tất cả đều đúng\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 207,
+        "question": "Với hình vẽ sau bạn hãy cho biết máy tính củaI bạn đang hoạt động trong môi trường\nU\nnào?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ",
+        "options": [
+            "Môi trường Domain",
+            "Môi trường Workgroup",
+            "Môi trường là một Domain UD. Môi trường là một máy cấp phát địa\nController chỉ IP\nQ\nU\nD\nE\nZ",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 208,
+        "question": "Bạn hãy cho biết 24 dưới đây có ý nghĩa như thIế nào?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ",
+        "options": [
+            "Số máy tối đa trong mạng có thể BI. Địa chỉ cuối cùng trong vùng cấp IP\nU\nnhận được địa chỉ IP động",
+            "Số Bit thuộc vùng mạng",
+            "Số Bit thuộc vùng Host\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 209,
+        "question": "Chọn đáp án đúng cho ý nghĩa của hình ảnh trIên trong các bước cấu hình DHCP?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\n*",
+        "options": [
+            "Server sẽ cấp địa chỉ từ 172.29.1.100 đến 1I72.29.1.200",
+            "Server sẽ không cấp địa chỉ từ 172.29.1.100 đến 172.29.1.200",
+            "Server sẽ cấp địa chỉ theo lớp địa chỉ 172.29.1.0",
+            "Server không được cài đặt dịch vụ DHCP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 210,
+        "question": "Để đăng nhập một máy con vào một máy Domain Controller bạn phải đảm bảo\nE\nnhững yêu cầu nào sau đây?",
+        "options": [
+            "Khai báo IP DNS",
+            "Tất cả các đáp án đều đúng",
+            "Thay đổi môi trường Workgroup",
+            "Tất cả các đáp án đều sai\nI\nthành Domain\nU"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 211,
+        "question": "Dịch vụ mạng nào sau đây có thể đảm bảo cho máy tính của bạn nhận được IP,\nDefault Gateway, SubnetU Mask, DNS...?\n*",
+        "options": [
+            "DHCP",
+            "DNS",
+            "IIS",
+            "FTP\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 212,
+        "question": "Khi cài đặt AD, Password được đặt trong trườnIg hợp nào sau đây?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ",
+        "options": [
+            "Password đặt cho User Administrator",
+            "Password đặt cho hệ thống khởi độngU ở chế độ Safe Mode",
+            "Password đặt cho hệ thốngQ khởi động ở chế độ Directory Service Restore\nMode",
+            "Tất cả các đáp án trên đều sai"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 213,
+        "question": "Để đảm bảoE cho việc quản lý một cách dễ dàng và thuận tiện thì người quản trị mạng\nphải tạo ra các User như thế nào?\n*",
+        "options": [
+            "Tạo ra một Organizational Unit và tạo các User trong đó",
+            "Tạo ra một Group riêng và tạo các User vào GIroup đó",
+            "Tạo ra các User và phân quyền đặc trưng cho các User đó",
+            "Tạo ra các User và gán cho các User vào nhóm Administrator\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 214,
+        "question": "Hãy cho biết ý nghĩa của hình ảnh trên? I\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\n*",
+        "options": [
+            "Vùng địa chỉ không được cấp phát bởi DHCP Server\nI",
+            "Vùng địa chỉ được ưu tiên khi cấp phát",
+            "Vùng địa chỉ từ 172.29.14.100 đến 172.29.14.110 không có trong danh sách địa chỉ IP\ncủa DHCP Server\nU",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 215,
+        "question": "Tại công ty A, có hệ thống mạng Workgroup với 60 máy, dữ liệu hiện tại của công ty\nđược lưu trữE phân tán tại mỗi PC. Nhu cầu của công ty muốn quản lý hệ thống mạng\ntập trung với mọi thông tin, dữ liệu, tài nguyên... Công ty sẽ phải làm gì để có thể\ntriển khai hệ thống mạng theo yêu cầu trên?\nZ",
+        "options": [
+            "Chọn một Server chuyên dụng và cài đặt Windows Server 2003",
+            "Cài đặt dịch vụ Active Directory cho SUerver",
+            "Gia nhập hệ thống Client vào DQomain",
+            "Các đáp án đều đúngU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 216,
+        "question": "Các phiên bản Windows Server sau đây, phiênI bản nào không có dịch vụ Active\nU\nDirectory?\n*",
+        "options": [
+            "MS Windows Server 2003 WQeb",
+            "MS Windows Server 2003 Standard\nEdition",
+            "MS Windows Server 2003",
+            "MS Windows Server 2003 Data\nD\nEnterprise Center"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 217,
+        "question": "Cấu hình mặc định khi chúng ta thực hiện các Policy là?\n*",
+        "options": [
+            "Not Configured",
+            "DZisabled",
+            "Default Configured DI. Enabled",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 218,
+        "question": "Trên máy tính sử dụng WindowQs 2000 Pro, bạn tạo ra phân vùng D: sử dụng file hệ\nthống FAT32, sau một thời gian sử dụng để tăng tính bảo mật, bạn quyết định chuyển\nU\nphân vùng này thành NTFS. Bạn sẽ dùng lệnh nào?\nD\n*",
+        "options": [
+            "Convert D: /FS:NTFS",
+            "Convert D: /FS-NTFS",
+            "Convert D: /FS/NTFS",
+            "Convert D: /NTFS"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 219,
+        "question": "Bạn là quản trị mạng cho một công ty A, công ty bạn muốn triển khai 2 NetID khác\nZ\nnhau cho hai phòng ban, bạn làm thế nào để trên mạng không bị trùng IP và tiết kiệm\nI\ncông sức nhất cho người quản trị?\nU",
+        "options": [
+            "Sử dụng IP tĩnh trên mỗi nhánh mạng",
+            "Cài đặt và cấu hình DHCP Server trên mỗi nhánh mạng",
+            "Một nhánh mạng dùng DHCP Server, nhánh còn lại sử dụng IP tĩnh",
+            "Cấu hình DHCP Server và DNS Server"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 220,
+        "question": "Tại hệ thống mạng của công ty A đã cài đặt và cấu hình DHCP Server. Công ty hiện\ntriển khai thêm một vài Server và muốn dành riêng một số địa chỉ IP cho các Server\nZ\nnày, bạn sẽ làm gì để thực hiện việc cấp IP cho các Server mới như yêu cầu?\nI\nU",
+        "options": [
+            "Xóa và tạo lại Scope",
+            "Trong DHCP Server không cho phép\nbổ sung",
+            "Trong DHCP Server chọn Address",
+            "Trong DHCP Server chọn DHCP\nU\nPool Reservation\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 221,
+        "question": "Dịch vụ nào sau đây cần phải cài đặt khi cài đặIt Mail Exchange Server 2003 trên các\nU\nMail Server?",
+        "options": [
+            "ASP.NET, IIS",
+            "ASP.NET, IIS, SMTP, NNTP",
+            "ASP.NET, IIS, SMTP, NNUTP, FTP",
+            "Không yêu cầu dịch vụ nào"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 222,
+        "question": "Tổ chức IETF viết tắt là?\nE\n*",
+        "options": [
+            "Internet Engineering Task Force",
+            "International Engineering Task\nForce",
+            "Internet Engineering Task Form",
+            "Internet Electric Task Force\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 223,
+        "question": "Trước khi cài đặt DNS hay DHCP cần phải đảm bảo vấn đề nào sau đây?\nQ",
+        "options": [
+            "Máy được cài đặt phải đảm bảo là một máy điều khiển vùng",
+            "Máy được cài đặt phải đUảm bảo nằm trong Domain của một máy điều khiển vùng",
+            "Máy được cài đDặt phải đảm bảo cấu hình IP",
+            "Máy đượcE cài đặt phải đảm bảo không cài dịch vụ khác trên máy DNS hay máy\nDHCP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 224,
+        "question": "Phần nào dưới đây không phải là một dịch vụ mạng?\nI\n*",
+        "options": [
+            "File",
+            "In ấn",
+            "Remote Desktop",
+            "Cơ sở dữ liệu\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 225,
+        "question": "Giao thức truyền Mail trên Windows 2003 Server?\nD\n*",
+        "options": [
+            "SMTP và POP3",
+            "SMTP",
+            "FTP",
+            "HTTP và SMTP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 226,
+        "question": "Sau bao nhiêu thời gian thuê thì Client gửi tín hiệu DHCP Request?\nZ\n*",
+        "options": [
+            "87.5%",
+            "100%\nI",
+            "80%",
+            "50%\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 227,
+        "question": "Địa chỉ IP 172.28.146.2 là địa chỉ của Server nàIo?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\n*",
+        "options": [
+            "Server DNS",
+            "Mail Server\nI",
+            "Server FTP",
+            "Server DHCP\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 228,
+        "question": "Để cấu hình cho Client nhận địa chỉ IP động taI chọn tùy chọn nào trong hình trên?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\n*",
+        "options": [
+            "1",
+            "3",
+            "2",
+            "KZhông thể cấu hình IP động\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 229,
+        "question": "Để cấu hình cho Client nhận địa chỉ IP tĩnh ta cIhọn tùy chọn nào trong hình trên?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE",
+        "options": [
+            "1",
+            "3",
+            "2",
+            "KZhông thể cấu hình IP tĩnh\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 230,
+        "question": "Để cấu hình địa chỉ DNS Server trên Client ta cIhọn tùy chọn nào trong hình trên?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE",
+        "options": [
+            "1",
+            "3",
+            "2",
+            "TấZt cả đều sai\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 231,
+        "question": "Khi cài đặt cấu hình Web Server để chỉ định địIa chỉ sử dụng cho Website trong mục\nU\n1, nếu ta nhập 172.18.100.2 có nghĩa là gì?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ",
+        "options": [
+            "HTTP không thể hoạt độUng trên địa chỉ 172.18.100.2 của Server mà bạn đang cấu\nhình",
+            "HTTP được hoạt động trên địa chỉ IP của Server là 172.18.100.2",
+            "Chưa khai báo địa chỉ Server",
+            "Địa chỉ của Client khi tham gia truy cập tới Web Server\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 232,
+        "question": "Khi cài đặt cấu hình Web Server, mục 2 trong hIình có tác dụng làm gì?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\n*",
+        "options": [
+            "Chỉ định cổng hoạt động cho dịch vụ",
+            "Chỉ định số máy Client có thể truy cập tới Web Server",
+            "Chỉ định số WebD Server có trong mạng",
+            "Các phươnEg án đều sai\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 233,
+        "question": "Khi cài đặt cấu hình Web Server, khi nào thì taI không cần cài đặt thông số cho mục 3\nU\ntrong hình?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\n*",
+        "options": [
+            "Khi ta tổ chức 1 WebUsite tương ứng với 1 địa chỉ IP",
+            "Khi ta tổ chức nhiều Website tương ứng với 1 địa chỉ IP",
+            "Khi ta tổ chức 1 Website tương ứng với nhiều địa chỉ IP",
+            "Các phương án đều đúng\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 234,
+        "question": "Khi cài đặt cấu hình Web Server, khi nào thì taI cần cài đặt thông số (Ví dụ:\nU\nwww.hubt.edu.vn) cho mục 3 trong hình?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ",
+        "options": [
+            "Khi ta tổ chức 1 WebsiteU tương ứng với 1 địa chỉ IP",
+            "Khi ta tổ chức nhiều Website cùng dùng chung 1 địa chỉ IP",
+            "Khi ta tổ chức 1 Website tương ứng với nhiều địa chỉ IP",
+            "Các phương án đều đúng\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 235,
+        "question": "Hình ảnh trên là? I\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\n*",
+        "options": [
+            "Cấu trúc logic của Active",
+            "Cấu trúc vật lý của Active Directory\nDirectory",
+            "Mô hình dEịch vụ DNS",
+            "Mô hình dịch vụ DHCP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 236,
+        "question": "Tạo tài khoản đăng nhập trên Windows Server 2003 có thể tối đa bao nhiêu ký tự?\nZ\n*",
+        "options": [
+            "104",
+            "20",
+            "100 UD. 255",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 237,
+        "question": "Giao thức HTTP sử dụng Port bao nhiêu?\nU\n*",
+        "options": [
+            "443",
+            "80",
+            "8080",
+            "21\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 238,
+        "question": "DNS nhận nhiệm vụ gì? I\nU\n*",
+        "options": [
+            "Phân giải IP thành tên miền và",
+            "Phân giải IP thành tên miền\ntên miền thành IP",
+            "Phân giải tên miền thànUh IP",
+            "Là máy điều khiển vùng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 239,
+        "question": "Trên Domain, bạn cấu hình Password Policy đặt thông số Minimum Password Age là\nE\n1 ngày. Hãy chọn đáp án đúng đối với người sử dụng thông thường trong Domain này?\n*",
+        "options": [
+            "Người sử dụng sau khi thay đổi mật khẩu phải đợi một ngày sau mới thay đổi\nmật khẩu lần nữa",
+            "Người sử dụng có thể thay đổi mật khẩu ngayI tức khắc",
+            "Sau một ngày người sử dụng này sẽ nhận được thông báo mật khẩu của bạn đã hết\nQ\nhạn",
+            "Các đáp án đều sai U"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 240,
+        "question": "Có thể áp dụng chính sách nhóm (Group Policy) trực tiếp cho những đối tượng nào\nE\nsau đây?",
+        "options": [
+            "OU",
+            "Domain",
+            "Group",
+            "Các đáp án đều đúng\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 241,
+        "question": "ISP viết tắt của?\nQ\n*",
+        "options": [
+            "Internet Service Providers",
+            "Internet Service Promotion",
+            "Internet Service Protocol",
+            "International Service Providers"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 242,
+        "question": "Windows Server 2003 hỗ trợ bộ giao thức nào?\nE\n*",
+        "options": [
+            "Các đáp án đều đúng",
+            "Apple Talk",
+            "IPX/SPX",
+            "TCP/IP\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 243,
+        "question": "Windows Server 2003 có thêm những chức năng nào so với các hệ điều hành\nU\nWindows thông thường?\nQ\n*",
+        "options": [
+            "Web Server",
+            "Application Server",
+            "File Server",
+            "Các đáp án đều đúng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 244,
+        "question": "Sử dụng công cụ MMC trong Windows 2003 Server có tác dụng lớn là gì?\nE\n*",
+        "options": [
+            "Quản trị tập trung từ máy tính",
+            "Cấu hình dịch vụ Web",
+            "Quản lý phân tán tài nguyên các",
+            "Cấu hình dịch vụ DNS\nZ\nmáy Client"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 245,
+        "question": "Công cụ nào được sử dụng để kích hoạt RemotIe Desktop trên một máy chủ?\nU\n*",
+        "options": [
+            "System Properties",
+            "Terminal Services Licensing",
+            "Services Manager",
+            "Terminal Services Configuration"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 246,
+        "question": "Một máy tính khi bắt đầu tham gia vào mạng thì đã tồn tại địa chỉ gì?\nD\n*",
+        "options": [
+            "Địa chỉ vật lý",
+            "Địa chỉ IP",
+            "Địa chỉ IP và vật lý",
+            "Không có địa chỉ nào"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 247,
+        "question": "Công ty của bạn kết nối Internet. Bạn mở cửa sổ trình duyệt trên máy để truy nhập\nvào một Web trên Internet nhưng thông báo lỗIi. Bạn chạy lệnh Ipconfig và nhận được\nU\nthông báo Media Disconnected và cũng không thể thực hiện được lệnh Ping tới bất kỳ\nmột địa chỉ nào khác. Nguyên nQhân nào gây ra trục trặc này?",
+        "options": [
+            "Máy chủ DHCP",
+            "Card mạng",
+            "Máy chủ Web",
+            "Máy chủ DNS\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 248,
+        "question": "Bạn đang quản trị mạng tại một công ty. Công ty này đang sử dụng một Server với\ndịch vụ Proxy để chia sẻ quyền truy cập Internet cho các máy trong công ty. Bạn cần\ntriển khai một tường lửa nào để cung cấp một kết nối an toàn giữa mạng bên trong và\nZ\nInternet?\nI",
+        "options": [
+            "Packet Filtering UB. Stateful Filtering",
+            "Intrusion Detection",
+            "Application Gateway",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 249,
+        "question": "Khi cài đặt cấu hình Web Server để chỉ định địa chỉ sử dụng cho Website trong mục\nD\nEnter the IP Address to use for this Website, nếu ta chỉ định All Unassigned có nghĩa\nlà gì?\nE",
+        "options": [
+            "HTTP không thể hoạt động trên địa chỉ của Server mà bạn đang cấu hình",
+            "HTTP được hoạt động trên tất cả các địa chỉ của Server",
+            "Chưa khai báo địa chỉ Server I",
+            "Mặc định không cần chỉ định"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 250,
+        "question": "Khi tiến hành cài đặt dịch vụ Active Directory, muốn nâng cấp thành Domain\nU\nController để quản lý một miền con của một Domain đã có sẵn thì sẽ chọn mục nào?\nD",
+        "options": [
+            "Domain in a new forest",
+            "Domain tree in an existing forest",
+            "Tất cả đều đúng",
+            "Child domain in an existing\ndomain tree\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 251,
+        "question": "Để xây dựng thêm một Server đảm nhiệm cùnIg nhiệm vụ với Domain Controller\nU\nServer đã có trong hệ thống mạng, về việc quản lý tài nguyên, tài khoản và chính\nsách hệ thống. Bạn cần xây dựng Server nào cho hệ thống mạng của mình?\nQ",
+        "options": [
+            "Child Domain Controller Server",
+            "Sub Domain Controller Server",
+            "Backup Domain Controller Server",
+            "Domain Controller Server\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 252,
+        "question": "Cấu hình DHCP như trong hình. Hãy cho biết máy nhận IP động sẽ nhận địa chỉ nào\nsau đây?\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE\n*",
+        "options": [
+            "Default Gateway",
+            "IP Address",
+            "Subnet Mask",
+            "Preferred DNS Server\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 253,
+        "question": "Hãy chọn phát biểu đúng khi nói về quá trình cài đặt Windows Server 2003?\nU",
+        "options": [
+            "Trình cài đặt có thể được nạp bằng cách khởi động từ đĩa CD",
+            "Trình cài đặt yêu cầu mật khẩu của tài khoản Administrator không là trống để đáp\nU\nứng các yêu cầu về tính phức tạp",
+            "Trình cài đặt yêu cầu bạn phải kích hoạt bản quyền sản phẩm trước khi cài đặt hệ\nđiều hànhE",
+            "Tất cả đều đúng\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 254,
+        "question": "Tạo tên tài khoản đăng nhập trên Windows 200I0/XP có thể tối đa bao nhiêu ký tự?\nU",
+        "options": [
+            "104",
+            "20",
+            "105",
+            "255"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 255,
+        "question": "Mail Client là?\nD",
+        "options": [
+            "Máy kết nối giữa các mạng dùng các giao thức truyền thông khác nhau hoặc kết nối\nE\ncác mạng khác nhau dùng chung giao thức",
+            "Máy giữ vai trò máy chủ Mail chính trong hệ thống mạng",
+            "Chứa Mailbox của người dùng",
+            "Chương trình hỗ trợ chức năng đọUc và soạn thảo thư"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 256,
+        "question": "Mail Gateway là?\nU\n*",
+        "options": [
+            "Máy kết nối giữa các mạng dùng các giao thức truyền thông khác nhau hoặc\nkết nối các mạDng khác nhau dùng chung giao thức",
+            "Máy giữ vaEi trò máy chủ Mail chính trong hệ thống mạng",
+            "Chứa Mailbox của người dùng",
+            "Chương trình hỗ trợ chức năng đọc và soạn thảo tZhư\nI\nPHẦN 5"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 257,
+        "question": "Hãy cho biết mục ʻReverse lookQup Zoneʼ trong DNS Manager là gì?\n*",
+        "options": [
+            "Là vùng ánh xạ từ địUa chỉ IP",
+            "Là vùng ánh xạ từ địa chỉ tên miền\nthành địa chỉ tên miền. thành địa chỉ IP.",
+            "Là vùng chứa các zone không sử",
+            "Là vùng chứa toàn bộ zone của DNS.\nE\ndụng."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 258,
+        "question": "Hãy cho biết thông tin về DNS được lưu ở đâu trong Window Server?\nZ",
+        "options": [
+            "Win/bin/etc/DNS IB. Window\\system32\\DNS",
+            "Unix/etc/bin",
+            "system32\\etc\\DNS",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 259,
+        "question": "Hãy cho biết, DNS gồm những thành phần nào sau đây?\nU",
+        "options": [
+            "DNS Server, các Zone, các Resolver, Client và các Resource Record.",
+            "DNS Server, các Zone, các Resolver và các Resource Record.",
+            "DNS Server, các Zone và các Resource Record.",
+            "DNS Server, các Resolver, Client và các Resource Record.\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 260,
+        "question": "Hãy cho biết, mục ʻForward Lookup Zoneʼ tronIg DNS Manager là gì trong các phương\nU\nán sau đây?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD",
+        "options": [
+            "Vùng ánh xạ từ địa chỉ IP thành địa",
+            "Vùng ánh xạ từ địa chỉ tên miền\nchỉ tên miền. thành địa chỉ IP.",
+            "Chứa các zone không sử dụng.",
+            "Chứa toàn bộ zone của DNS."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 261,
+        "question": "Chức năng chính của hệ thống tên miền DNS là gì trong các phương án sau?\nI\n*",
+        "options": [
+            "Dễ dàng nhớ địa chỉ Host hơn.",
+            "Định danh một máy tính trên mạng cục bộ.",
+            "Để thay thế địa chỉ IP, máy tính sẽ không cần dùng địa chỉ IP nữa.",
+            "Giúp Server cấp phát địa chỉ IP cho Client.\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 262,
+        "question": "Trong cơ chế phân giải tên miền của dịch vụ DNS thì truy vấn tương tác là gì trong\ncác phương án sau?",
+        "options": [
+            "Truy vấn giữa Resolver và DNS",
+            "KZhông được sử dụng trong DNS.\nServer.\nI",
+            "Truy vấn giữa DNS Server và DNS",
+            "Truy vấn giữa Resolver và Resolver.\nServer. Q"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 263,
+        "question": "Trong dịch vụ DNS, hãy cho biết Resource Records là gì sau đây?\nD",
+        "options": [
+            "Là nơi lưu giữ các Top Level Name.",
+            "Là bản ghi nhật ký của các DNS Client khi tham gia vào truy vấn đệ quy.",
+            "Là các Root Server.",
+            "Là danh sách cơ sở dữ liệu được sử dụng để trả lời các truy vấn từ DNS Client."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 264,
+        "question": "Sau khi hiệu chỉnh Group Policy cho máy tínhI, để có hiệu lực ngay lập tức thì ta gõ\nU\nlệnh nào sau đây?\n*",
+        "options": [
+            "Gpupdate /force QB. Gpupdate.force",
+            "Gpupdate /msc",
+            "UpdateGP",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 265,
+        "question": "Hãy cho biết dịch vụ nào sau đây là dịch vụ truyền tệp tin trên mạng?\nE",
+        "options": [
+            "DHCP",
+            "DNS",
+            "IIS",
+            "FTP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 266,
+        "question": "Hãy cho biết cổng mặc định của Remote DeskItop là gì?\nU",
+        "options": [
+            "8098",
+            "3389",
+            "8080",
+            "2120"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 267,
+        "question": "Hãy cho biết cổng mặc định của Remote Web Browser là gì?\nD",
+        "options": [
+            "8098",
+            "8080",
+            "3389",
+            "2120"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 268,
+        "question": "Hãy cho biết máy chủ Web là gì trong các phương án sau đây?\nI\n*",
+        "options": [
+            "Là một máy tính trong đó cài các hệ điều hành dòng Server và được cài đặt các\nU\nphần mềm xử lý yêu cầu truy cập dịch vụ Web.",
+            "Là một máy tính trong đó cài các hệ điều hành Window 7 và được cài đặt các phần\nU\nmềm xử lý yêu cầu truy cập dịch vụ Web.",
+            "Là một máy tính trong đó cài các hệ điều hành Window và được cài đặt các phần\nmềm xử lý yêu cầu truy cập dịch vụ Web.",
+            "Là một máy tính trong đó cài các hệ điều hành Unix được cài đặt các phần mềm xử\nlý yêu cầu truy cập dịch vụ Web.\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 269,
+        "question": "Để đăng nhập một máy con vào một máy DC (Domain Controller) bạn phải đảm bảo\nU\nyêu cầu nào sau đây?\nQ",
+        "options": [
+            "Nhận địa chỉ IP động từ máy chủ và phải có User đã tạo trên Domain Controller.",
+            "Khai báo địa chỉ máy chủ làm Domain Controller.",
+            "Khai báo IP DNS và thay đổi môi trường Workgroup thành Domain.",
+            "Tất cả các đáp án đều sai.\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 270,
+        "question": "Hãy chọn phát biểu đúng nhất về Domain ConItroller là gì trong các phương án sau\nU\nđây?",
+        "options": [
+            "Thiết bị lưu thông tin DNS.",
+            "Được sử dụng để quản lý miền.",
+            "Một máy trạm được quUyền truy xuất",
+            "Được dùng để lưu thông tin Account\ntài nguyên miền. cục bộ.\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 271,
+        "question": "Hãy chọn phát biểu đúng về OU (Organizational Unit) là gì trong các phương án sau\nđây?\n*",
+        "options": [
+            "Là một thành phần trong cấu",
+            "LàZ một nhóm địa chỉ IP để cấp phát\ntrúc AD. động.\nI",
+            "Là đối tượng để làm tăng số miền",
+            "Là đối tượng không thể thay thế cho\n(Domain). Q Subdomain."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 272,
+        "question": "Hãy cho biết, một Domain là gì trong các phương án sau đây?\nD",
+        "options": [
+            "Gồm các máy hoạt động riêng lẻ.",
+            "Một vùng dùng chung cơ sở dữ liệu.",
+            "Một vùng làm việc với hạn chế về tài nguyên.",
+            "Chỉ gồm các Server được cài đặt hệ điều hành Window Server.\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 273,
+        "question": "Để nâng cấp một máy chủ thành Domain Controller thì phải được cài đặt dịch vụ gì\nsau đây? Q\n*",
+        "options": [
+            "Active Directory",
+            "DHCP",
+            "DNS",
+            "WINS"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 274,
+        "question": "Để hệ thống AD (Active Directory) hoạt động được thì trong Domain phải có yêu cầu\nnào sau đây?\n*",
+        "options": [
+            "Một máy làm DNS Server. Z",
+            "Một máy làm DHCP Server.",
+            "Hoạt động bình thường không cần phụ thuộc vào dịch vụ nào khác.",
+            "Chỉ cần cài đặt dịch vụ AD trên máy Domain Controller."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 275,
+        "question": "Công việc quản trDị chính của DC (Domain Controller) là gì trong các phương án sau?\n*",
+        "options": [
+            "AccountE người dùng.",
+            "DNS.",
+            "Quản lý địa chỉ cấp phát IP động.",
+            "Tất cả đáp án trên.\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 276,
+        "question": "Hãy chọn đáp án đúng cho biết một Domain cóI thể có bao nhiêu DC (Domain\nU\nController)?",
+        "options": [
+            "Chỉ được một DC. QB. Tối đa là hai DC.",
+            "Có thể cài đặt nhiều UDC.",
+            "Không thể cài đặt DC.",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 277,
+        "question": "Cấu trúc vật lý của AD (Active Directory) gồm những thành phần nào sau đây?\nE\n*",
+        "options": [
+            "Domain Controller và Site.",
+            "Object, Organizational Unit, Domain, Domain Tree, Forest.",
+            "Domain Controller, Domain Tree, Forest, Object, Organizational Unit.",
+            "Domain Controller, Domain Tree, ForUest và Site."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 278,
+        "question": "Cấu trúc logic của AD (Active Directory) gồm những thành phần nào sau đây?\nU",
+        "options": [
+            "Domain Controller và Site.",
+            "Domain Controller, Domain Tree, Forest, Object, Organizational Unit.",
+            "Object, Organizational Unit, Domain, Domain Tree, Forest.",
+            "Domain Controller, Domain Tree, Forest và Site."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 279,
+        "question": "Hãy chọn đáp án đúng cho biết lợi ích khi sử dIụng dịch vụ Active Directory là gì?\nU",
+        "options": [
+            "Quản trị tài khoản và tài nguyên tập trung, cần ít người quản trị.",
+            "Cho phép người sử dụng tự Log On.",
+            "Cung cấp một Server chứng thực.",
+            "Tất cả đều đúng."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 280,
+        "question": "Hãy cho biết tệp NTDS.DIT là viết tắt của cụm từ nào sau đây?\n*",
+        "options": [
+            "New Technology Directory Service. Directory Information Tree.",
+            "Network Technology Directory Service. Directory Information Tree.\nI",
+            "New Technology Domain Service. Directory Internet Tree.",
+            "New Technology Directory SeQrvice. Directory Information Training."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 281,
+        "question": "Hãy chọn biết OU trong cấu trúc của AD (Active Directory) là viết tắt của cụm từ nào\nD\nsau đây?\nE\n*",
+        "options": [
+            "Organizational Unit.",
+            "Object Unkhown.",
+            "Object Unit.",
+            "Organizational Unique.\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 282,
+        "question": "Hãy cho biết HTTP viết tắt của cụm từ nào sauI đây?\nU",
+        "options": [
+            "Hexa Transfer Protocol.",
+            "Hypertext Transfer Program.",
+            "Hypertext Transfer Protocol.",
+            "Header Transfer Protocol."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 283,
+        "question": "Hãy cho biết MMC viết tắt của cụm từ nào sau đây?\nD\n*",
+        "options": [
+            "Microsoft Management Console.",
+            "Microsoft Management Control.",
+            "Management Module Control.",
+            "Microsoft Manager Console."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 284,
+        "question": "Để đảm bảo cho việc quản lý một cách dễ dàng và thuận tiện trên Domain Controller\nthì người quản trị mạng phải tạo ra các User nhIư thế nào?\nU\n*",
+        "options": [
+            "Tạo ra một Organizational Unit và tạo các User trong đó.",
+            "Tạo ra một Group riêng và tạo các User vào Group đó.",
+            "Tạo ra các User và phân quyền đặc trưng cho các User đó.",
+            "Tạo ra các User và gán cho các User vào nhóm Administrator."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 285,
+        "question": "Trong Group Policy, hãy cho biết ý nghĩa của từ khóa Not Configured là gì?\n*",
+        "options": [
+            "Registry sẽ giữ nguyên trạng thái ban đầu của nó.",
+            "Thực thi hành động trong gpedit và Registry Isẽ phát sinh một khóa mới để thực thi.",
+            "Cấm không cho phép thực thi hành động đó.",
+            "Không thể lựa chọn cấu hình cho hành động."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 286,
+        "question": "Trong Group Policy, hãy cho biết ý nghĩa của từ khóa Enable là gì?\nD",
+        "options": [
+            "Registry sẽ giữ nguyên trạng thái",
+            "Thực thi hành động trong\nE\nban đầu của nó. gpedit.",
+            "Cấm không cho phép thực thi hành",
+            "Không thể lựa chọn cấu hình cho\nđộng đó. hàZnh động.\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 287,
+        "question": "Trong Group Policy, hãy cho biết ý nghĩa của từ khóa Disable là gì?",
+        "options": [
+            "Thực thi hành động trong gpedQit.",
+            "Registry sẽ giữ nguyên trạng thái\nban đầu của nó.",
+            "Cấm không cho phép thực thi",
+            "Cho phép thực thi hành động đó.\nD\nhành động đó.\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 288,
+        "question": "Khi cài đặt cấu hình Web Server để chỉ định địIa chỉ sử dụng cho Website trong mục\nU\nIP Address nếu ta nhập 192.168.1.1 có nghĩa là gì?\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE",
+        "options": [
+            "HTTP không thể hoạt động trên địa chỉ 192.168.1.1 của Server mà bạn đang cấu\nhình.",
+            "HTTP được hoạt động trên địa chỉ IP của SerZver là 192.168.1.1.",
+            "Địa chỉ của Router trong kết nối Internet để tIruy cập Web.",
+            "Địa chỉ của Client khi tham gia truy cập tới Web Server."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 289,
+        "question": "Khi cài đặt cấu hình WebU Server mục Port trong hình có tác dụng làm gì?\n*",
+        "options": [
+            "Chỉ định cổngD hoạt động cho dịch vụ.",
+            "Chỉ định số máy Client có thể truy cập tới Web Server.",
+            "Chỉ định số Web Server có trong mạng.",
+            "Các phương án đều sai.\nZ\nI\nU\nQ\nU\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 290,
+        "question": "Hãy cho biết ý nghĩa của hình ảnh trên trong qIuá trình nâng cấp DC?\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU",
+        "options": [
+            "Mật khẩu đặt chDo User Administrator.",
+            "Mật khẩu Eđặt cho hệ thống khởi động ở chế độ Safe Mode.",
+            "Mật khẩu đặt cho hệ thống khởi động ở chế độ Directory Service Restore\nMode.",
+            "Mật khẩu để truy cập máy trạm.\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 291,
+        "question": "Hãy chọn đáp án đúng cho biết địa chỉ IPv4 được hiểu như thế nào?\nQ",
+        "options": [
+            "Là một dãy gồm 4 nhóm số, mỗi nhóm có giá trị 1 bit dùng để định danh địa chỉ\nU\nmáy tính trong một mạng nào đó.",
+            "Là một dãy gồm 6 nhóm số, mỗi nhóm có giá trị 2 byte dùng để định danh địa chỉ\nmáy tính tErong một mạng nào đó.",
+            "Là một dãy gồm 4 nhóm số, mỗi nhóm có giá trị 1 byte dùng để định danh địa\nchỉ máy tính trong một mạng nào đó.",
+            "Là một dãy gồm 6 nhóm số, mỗi nhóm có giáI trị 1 byte dùng để định danh địa chỉ\nmáy tính trong một mạng nào đó. U"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 292,
+        "question": "Hãy chọn đáp án đúng cho biết Server (máy chủ) là gì?\nU",
+        "options": [
+            "Là một máy tính dùng để cung cấp dịch vụ Web.",
+            "Là một máy tính dùng để cung cấp dịch vụ tên miền.",
+            "Là một máy tính dùng để cung cấp các thông tin dịch vụ mà người quản trị cài\nđặt trên đó.",
+            "Là một máy tính dùng để quản trị mạng. Z"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 293,
+        "question": "Hãy cho biết HTTP viết tắt của cụm từ nào sauI đây?\nU",
+        "options": [
+            "Hexa Transfer Protocol.",
+            "Hypertext Transfer Program.",
+            "Hypertext Transfer Protocol.",
+            "Header Transfer Protocol."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 294,
+        "question": "Hãy cho biết hệ điều hành máy chủ là gì trong các phương án sau đây?\nD\n*",
+        "options": [
+            "Là phần mềm đóng vai trò như là một môi trường trên đó người quản trị có\nE\nthể cài đặt thêm các phần mềm ứng dụng theo yêu cầu.",
+            "Là một phần mềm quản trị nội dung Web và các tài nguyên như Email hay chia sẻ\nZ\nứng dụng.",
+            "Là phần cứng đóng vai trò như là một môi trường trên đó người quản trị có thể cài\nU\nđặt thêm các phần mềm ứng dụng theo yêu cầu.",
+            "Là một chương trình ứng dụng hỗ trợ soạn thảo văn bản và in ấn."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 295,
+        "question": "Hãy chọn đáp án đúng cho biết Subdomain (tên miền con) là gì?\nD",
+        "options": [
+            "Không có tên miền con.",
+            "Là tên một máy tính trong Workgroup.",
+            "Là tên đặt theo tên miền chính nhằm chia nhỏ tên miền chính.",
+            "Tên miền con được xem như là một tên miềnI chính."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 296,
+        "question": "Hãy cho biết ICANN là viết tắt của cụm từ nào sau đây?\nQ",
+        "options": [
+            "International Corporation for Assigned Names and Numbers.",
+            "Internet Corporate for Assigned Names and Nations.",
+            "Internet Corporation for Assigned Names and Numbers.",
+            "Internet Corporate for Assigned Names and Numbers.\nPHẦN MMT 1 Z"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 297,
+        "question": "Hãy chọn phương án đúng cho biết thứ tự các tầng của mô hình OSI là thế nào?\nU\n*",
+        "options": [
+            "Physical, Data-Link, Network, Transport, Session, Presentation, Application.",
+            "Physical, Data-Link, Transport, Network, Session, Presentation, Application.",
+            "Physical, Data-Link, Network, Session, Transport, Presentation, Application.",
+            "Physical, Data-Link, Network, Transport, Presentation, Session, Application.\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 298,
+        "question": "Hãy xác định độ dài của địa chỉ IPv6 là bao nhIiêu trong các phương án sau đây?\nU",
+        "options": [
+            "256 bits.",
+            "128 bits.",
+            "8 bits.",
+            "32 bits."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 299,
+        "question": "Thiết bị nào sau đây có chức năng quyết định đường đi của các gói tin tới đích?\nD",
+        "options": [
+            "Switch",
+            "Repeater",
+            "Router",
+            "Bridge"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 300,
+        "question": "Hãy chọn mục tiêu chính nào để kết nối các máy tính thành một mạng trong các\nphương án sau đây? I\nU\n*",
+        "options": [
+            "Để cung cấp các dịch vụ mạng đa dạng và chia sẻ tài nguyên chung.",
+            "Để cung cấp tài nguyên trên mạng và sử dụng các thiết bị giá thành rẻ.",
+            "Để hạn chế sử dụng nhiều thiết bị cùng lúc.",
+            "Để cung cấp được nhiều thông tin cho nhiều người biết."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 301,
+        "question": "POF là loại cáp gì?\n*",
+        "options": [
+            "Cáp quang làm bằng Plastic.",
+            "Cáp quang làm bằng thuỷ tinh.",
+            "Cáp đồng trục Thinnet. DI. Cáp đồng trục Thicknet.",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 302,
+        "question": "Xác định Mask default của địa chỉ 200.50.2.4 là?\nQ",
+        "options": [
+            "255.255.255.4",
+            "255.0.0.0",
+            "255.255.0.0",
+            "255.255.255.0"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 303,
+        "question": "Hãy chọn khEái niệm nào đúng về giao thức (Protocol) trong phương án sau đây?\n*",
+        "options": [
+            "Giao thức là một tập các quy ước mà các thiết bị trên mạng phải tuân theo để\ncó thể liên lạc được với nhau.",
+            "Giao thức là các tín hiệu nhị phân truyền đi tIrước khi truyền dữ liệu thực sự.",
+            "Giao thức là cơ chế \"bắt tay ba lần\" mà mọi thiết bị trên mạng phải tuân theo để có\nthể liên lạc được với nhau.",
+            "Giao thức là chương trìUnh mà các máy tính phải có để hoạt động được trong mạng."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 304,
+        "question": "Hãy chọn phương án đúng cho biết cáp xoắn đôi CAT 6 có tốc độ truyền là bao nhiêu?\nE",
+        "options": [
+            "10Mbps",
+            "1000Mbps",
+            "50Mbps",
+            "100Mbps\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 305,
+        "question": "Hãy cho biết nhược điểm chính của mạng dạnIg Star là gì trong các phương án sau\nU\nđây?\n*",
+        "options": [
+            "Cần quá nhiều cáp để kết nốQi tới nút mạng trung tâm.",
+            "Khó cài đặt và bảo trì.",
+            "Khó khắc phục kDhi lỗi cáp xảy ra, và ảnh hưởng tới các nút mạng khác.",
+            "Không có kEhả năng thay đổi khi đã lắp đặt."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 306,
+        "question": "Hãy quan sát hình ảnh (Cáp xoắn đôi có lớp bọc kim loại), cho biết đây là loại cáp nào\nZ\ntrong các phương án sau đây?\nI\nU\nQ\nU\nD\nE\nZ\nI",
+        "options": [
+            "Cáp UTP. UB. Cáp đồng trục.",
+            "Cáp STP. QD. Cáp quang.",
+            "Không đọc được",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 307,
+        "question": "Phương pháp truy nhập nào dưới đây lắng nghe lưu thông mạng trên đường truyền\nD\ntrước khi truyền dữ liệu?\n*",
+        "options": [
+            "CSMA/CED",
+            "CSMA/CA",
+            "Token RING",
+            "Token BUS"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 308,
+        "question": "Hãy chọn nguyên nhân chính phá vỡ hệ thống của mạng Token ring là gì trong các\nI\nphương án sau đây? U\n*",
+        "options": [
+            "Là do mất thẻ bài.",
+            "Là do không khởi tạo vòng logic.",
+            "Là do khôi phục dữ liệu bị mất do",
+            "Là do dung lượng của dữ liệu quá\nU\ngẫy vòng logic. nhẹ.\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 309,
+        "question": "Chuẩn nào sau đây đặc tả mạng cục bộ hình vòIng, sử dụng thẻ bài (Token) để điều\nU\nkhiển truy nhập đường truyền?",
+        "options": [
+            "IEEE 802.4 QB. IEEE 802.2",
+            "IEEE 802.3 U",
+            "IEEE 802.5",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 310,
+        "question": "Tia hồng ngoại thuộc?\nE\n*",
+        "options": [
+            "Đường truyền vô tuyến.",
+            "Đường truyền hữu tuyến.",
+            "Hữu tuyến và vô tuyến.",
+            "Không được sử dụng trên mạng."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 311,
+        "question": "3G là viết tắt của? I\nU\n*",
+        "options": [
+            "3rd Generation.",
+            "3rd Group.",
+            "3rd Gopher.",
+            "Goto 3."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 312,
+        "question": "Phương thức định tuyến nào không sử dụng giao thức định tuyến?\nD",
+        "options": [
+            "Định tuyến động",
+            "Định tuyến tĩnh",
+            "Định tuyến giao nhau",
+            "Định tuyến ngẫu nhiên"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 313,
+        "question": "Chọn đáp án sai về chức năng của Card mạng?\nI\n*",
+        "options": [
+            "Chuyển dữ liệu từ CPU tới các slot thích hợp trong máy tính",
+            "Chuyển đổi dữ liệu từ các đường truyền song song thành chuỗi dữ liệu tuần tự để có\nQ\nthể truyền thông qua mạng",
+            "Truyền và nhận dữ liệu dựa trên địa chỉ vật lý của card mạng",
+            "Định dạng dữ liệu theo những giao thức tương ứng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 314,
+        "question": "Loại thiết bị nào cho phép sử dụng toàn bộ băng thông của đường truyền?",
+        "options": [
+            "Hub",
+            "Switch",
+            "Repeater DI. Transceiver",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 315,
+        "question": "Địa chỉ mạng riêng (Private IP address) được quy định trong lớp C là?\nQ",
+        "options": [
+            "200.168.0.0 đến 200.168.255.255",
+            "195.168.0.0 đến 195.168.255.255",
+            "192.168.0.0 đến 192.168.255.255",
+            "192.100.0.0 đến 192.100.255.255\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 316,
+        "question": "Đặc điểm của Subnet Mask là gì? I\nU\n*",
+        "options": [
+            "Tất cả các bit của phần Netid là 1, tất cả các bit của phần Hostid là 0",
+            "Tất cả các bit của phần Netid là 0, tất cả các bit của phần Hostid là 1",
+            "Tất cả các bit của phần Netid là 1, tất cả các bit của phần Hostid là 1",
+            "Mask là một số nhị phân 32 bit"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 317,
+        "question": "Địa chỉ 191.10.255.255 là địa chỉ gì?",
+        "options": [
+            "Broadcast lớp",
+            "Broadcast lớp A",
+            "Broadcast lớp",
+            "Subnet mask lớp B\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 318,
+        "question": "Mỗi phần (octet) trong một địa chỉ IPv4 chiếm bao nhiêu Bit?\nQ",
+        "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 319,
+        "question": "Mạng FDDIE sử dụng loại cáp nào?",
+        "options": [
+            "Cáp xoắn",
+            "Cáp quang",
+            "Cáp đồng trục",
+            "CZáp S"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 320,
+        "question": "Sự giống nhau giữa 2 mô hình OSI và TCUP/IP là?\n*",
+        "options": [
+            "Sử dụng kỹ thuật chuyển mQạch",
+            "Đều có lớp trình diễn\ngói",
+            "Cấu trúc 7 tầng",
+            "Sử dụng kỹ thuật chuyển mạch kênh"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 321,
+        "question": "Địa chỉ mạnEg riêng (Private IP address) được quy định trong lớp A là?",
+        "options": [
+            "5.0.0.0 đến 10.255.255.255.255",
+            "10.0.0.0 đến 10.255.255.255.255",
+            "20.0.0.0 đến 20.255.255.255.255",
+            "10Z.0.0.0 đến 15.255.255.255.255.255\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 322,
+        "question": "Địa chỉ trang web ʻ[www.hubt.edu.vnʼ](http://www.hubt.edu.vnʼ). ʻvnʼ trên địa chỉ có\nnghĩa là gì?\nQ\n*",
+        "options": [
+            "Ký hiệu tên nước Việt Nam",
+            "Ký hiệu nào đó",
+            "Hiển thị thông tin tổ chức kinh",
+            "Khác\nD\ndoanh\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 323,
+        "question": "Trong chuẩn 10BaseT, chữ T viết tắt của từ nàoI?\nU\n*",
+        "options": [
+            "Twisted Pair",
+            "Thinet",
+            "Thicknet",
+            "Tall"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 324,
+        "question": "Hãy xác định giao thức nào sau đây là một giao thức kết nối song công (Full-Duplex),\nD\nđáng tin cậy và chịu trách nhiệm trong việc truyền dữ liệu?\nE\n*",
+        "options": [
+            "TCP",
+            "UDP",
+            "IP",
+            "ARP"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 325,
+        "question": "Chiều dài giới hạn của dây cáp xoắn nối giữa 2I thiết bị (PC, Hub, Switch…) là bao\nU\nnhiêu trong các phương án sau đây?\nQ",
+        "options": [
+            "10 mét.",
+            "50 mét.",
+            "100 mét.",
+            "200 mét."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 326,
+        "question": "Hãy quan sát hình ảnh (Cáp xoắn đôi không bọc kim loại), cho biết đây là loại cáp\nE\nnào trong các phương án sau đây?\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\n*",
+        "options": [
+            "Cáp UTP.",
+            "Cáp đồng trục.",
+            "Cáp STP.",
+            "Cáp quang.\nD\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 327,
+        "question": "Khi thi công giải cáp mạng (cáp xoắn đôi), hãyI cho biết góc giới hạn của cáp là bao\nU\nnhiêu trong các phương án sau đây?",
+        "options": [
+            "90 độ. QB. 45 độ.",
+            "60 độ. U",
+            ">90 độ.",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 328,
+        "question": "Hãy chọn tầng nào sau đây trong mô hình OSI có chức năng kiểm soát lỗi và kiểm\nE\nsoát luồng dữ liệu?\n*",
+        "options": [
+            "Tầng liên kết dữ liệu.",
+            "Tầng mạng.",
+            "Tầng vật lý.",
+            "Tầng vận chuyển.\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 329,
+        "question": "Hãy xác định đâu là mạng cục bộ (LAN) trong các trường hợp sau đây?\nQ",
+        "options": [
+            "Hai máy tính, một ở Đại học Kinh Doanh và Công nghệ HN, một ở Đại học Hải Phòng\nđược nối mạng và gửi thông tin cho nhau.",
+            "Một máy tính và một máy in trong một văn phòng, nối với nhau thông qua một\nD\nPrinter Switch box.",
+            "Một số máy tính đặt trong các phòng học tại khu D - Đại học Kinh Doanh và\nCông Nghệ HN nối cáp với nhau, chia sẻ và sử dụng chung các tài nguyên.",
+            "Các máy tính trong một công ty cùng kết nối vào Internet bằng USB 3G.\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 330,
+        "question": "Việc phân loại mạng thường được tuân theo những tiêu chí nào sau đây?\nQ\n*",
+        "options": [
+            "Địa lý, kỹ thuật chuyển mạch, kiến trúc mạng và nguyên tắc quản lý.",
+            "Kỹ thuật chuyển mạch, kiến trúc mạng, nguyên tắc quản lý và hệ điều hành mạng.",
+            "Hệ điều hành, kỹ thuật chuyển mạch và nguyên tắc quản lý.",
+            "Địa lý, kiếEn trúc mạng và nguyên tắc quản lý."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 331,
+        "question": "Hệ thống mạng của Trường Đại Học Kinh Doanh và Công nghệ Hà Nội đang sử dụng\nZ\nmột địa chỉ mạng lớp C, khi cần chia 12 subnets thì ta phải dùng Subnet Mask nào\nI\ntrong các phương án sau đây?\nU\n*",
+        "options": [
+            "255.255.255.240",
+            "255.255.255.0",
+            "255.255.12.0",
+            "255.255.255.12"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 332,
+        "question": "Hãy xác định độ dDài của địa chỉ MAC là bao nhiêu trong các phương án sau đây?",
+        "options": [
+            "24 bits. E",
+            "48 bits.",
+            "8 bits.",
+            "36 bits.\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 333,
+        "question": "Phương pháp thẻ bài trong mạng Token Ring hIoạt động hiệu quả ở điều kiện nào sau\nU\nđây?",
+        "options": [
+            "Tải nhẹ. QB. Tải nặng.",
+            "Tắc nghẽn đường truyềUn.",
+            "Có xung đột.",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 334,
+        "question": "Hãy chọn phương án đúng cho biết một địa chỉ mạng lớp C được phép mượn tối đa\nE\nbao nhiêu bit cho Subnet?",
+        "options": [
+            "2 bits",
+            "8 bits",
+            "4 bits",
+            "6 bits\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 335,
+        "question": "Theo chuẩn T568B của cáp xoắn đôi UTP (Unshielded Twisted Pair), hãy xác định\ndây Xanh dương nằm ở chân số mQấy trong các phương án sau đây?",
+        "options": [
+            "Số 5",
+            "Số 6",
+            "Số 3",
+            "Số 4\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 336,
+        "question": "Hãy xác định cổng giao tiếp SC (Subscriber Connector) nối Card mạng với loại cáp\nnào trong các phương án sau đây?\n*",
+        "options": [
+            "Cáp Quang.",
+            "CZáp Đồng trục gầy.",
+            "Cáp Xoắn đôi.",
+            "Cáp Đồng trục béo."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 337,
+        "question": "Hãy xác định giao thức UDP đượQc sử dụng cho các ứng dụng nào trong các phương án\nsau đây?\nU\n*",
+        "options": [
+            "Các ứng dụng không yêu cầu độ tin cậy cao.",
+            "Các ứng dụng yêu cầu kiểm soát luồng và kiểm soát lỗi.",
+            "Các ứng dụng yêu cầu độ tin cậy cao.",
+            "Các ứng dụng không yêu cầu liên kết vật lý.\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 338,
+        "question": "Hãy chọn phương án nào sau đây cho biết chức năng chính của giao thức ICMP trong\nU\nbộ giao thức TCP/IP?\nQ",
+        "options": [
+            "Kiểm soát luồng dữ liệu truyền trên",
+            "Thông báo lỗi và các thông tin\nmạng. U trạng thái khác.",
+            "Định hướng tìm Dđường cho gói tin.",
+            "Hiển thị thông tin các gói tin không\ntheo thứ tự.\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 339,
+        "question": "Trong mô hình TCP/IP, giao thức nào dùng để tIìm địa chỉ MAC khi biết địa chỉ IP\nU\ntrong các phương án sau đây?\n*",
+        "options": [
+            "ARP QB. TCP",
+            "UDP",
+            "RARP",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 340,
+        "question": "Dùng phương pháp bấm cáp xoắn - chéo giữa hai thiết bị nào?\nE\n*",
+        "options": [
+            "Hub - Hub",
+            "Modem - PC",
+            "Hub - NIC",
+            "Switch - PC"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 341,
+        "question": "Giao thức OSPF hoạt động theo phương thức địInh tuyến nào?\nU",
+        "options": [
+            "Vector khoảng cách",
+            "Trạng thái liên kết",
+            "Định tuyến tĩnh",
+            "Định tuyến ngẫu nhiên"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 342,
+        "question": "Hãy xác định đâu là Subnet Mask của địa chỉ mạng lớp C trong các phương án sau\nD\nđây?\nE\n*",
+        "options": [
+            "255.255.255.0",
+            "255.255.0.0",
+            "255.0.0.0",
+            "225.255.255.255\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 343,
+        "question": "Một mạng sử dụng địa chỉ lớp B cần chia thành 9 mạng con, hãy xác định Subnet\nU\nMask là gì trong các phương án sau đây?\nQ\n*",
+        "options": [
+            "255.255.240.0",
+            "255.0.0.255",
+            "255.224.255.0",
+            "255.255.255.224"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 344,
+        "question": "Hãy xác định cổng giao tiếp RJ-45 (Registered Jack – 45) nối Card mạng với loại cáp\nE\nnào trong các phương án sau đây?",
+        "options": [
+            "Cáp Đồng trục gầy",
+            "Cáp Quang",
+            "Cáp Xoắn đôi",
+            "Cáp Đồng trục béo\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 345,
+        "question": "Hãy chọn phương án đúng nào sau đây cho biết địa chỉ Broadcast của lớp C?\nQ\n*",
+        "options": [
+            "221.218.2.255",
+            "190.44.255.255",
+            "129.219.145.255",
+            "190.12.2.255"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 346,
+        "question": "Hãy xác định địa chỉ IP nào sau đây là địa chỉ quảng bá nội bộ cho một mạng bất kỳ?\nE",
+        "options": [
+            "10.16.1.255",
+            "230.20.30.255",
+            "255.255.255.255",
+            "12.255.255.255\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 347,
+        "question": "Hãy xác định các giao thức RIP, OSPF hoạt độnIg ở tầng nào trong mô hình TCP/IP\nU\ntrong các phương án sau đây?",
+        "options": [
+            "Application layer",
+            "Network layer",
+            "Transport layer",
+            "Presentation layer"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 348,
+        "question": "Subnet Mask mặc định của địa chỉ 112.50.30.4 là gì trong các phương án sau đây?\nE",
+        "options": [
+            "255.255.255.0",
+            "255.0.0.0",
+            "255.255.0.0",
+            "255.255.255.4"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 349,
+        "question": "Hãy cho biết địa chỉ 182.18.8.1 thuộc lớp nào trIong các phương án sau đây?\nU",
+        "options": [
+            "Lớp C",
+            "Lớp B",
+            "Lớp",
+            "Lớp A"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 350,
+        "question": "Một mạng lớp B mượn 5 bit để chia subnet, hãy xác định Subnet Mask của mạng là\nD\nbao nhiêu trong các phương án sau đây?\nE\n*",
+        "options": [
+            "255.255.248.0",
+            "255.255.255.1",
+            "255.255.255.248",
+            "255.255.255.128\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 351,
+        "question": "Để chia thành 5 mạng con của 1 địa chỉ lớp C, ta sử dụng Subnet Mask nào trong các\nU\nphương án sau đây?\nQ",
+        "options": [
+            "255.255.224.255",
+            "255.255.255.224",
+            "255.0.0.224",
+            "255.225.255.0"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 352,
+        "question": "Hãy xác định phương thức định tuyến nào sau đây có thể tính toán đường đi ngắn\nE\nnhất độc lập?\n*",
+        "options": [
+            "Vector khoảng cách (Distance",
+            "Trạng thái liên kết (Link State).\nVector). Z",
+            "Không tồn tại phương thức này.",
+            "Định tuyến tĩnh (Static Routing)."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 353,
+        "question": "Hãy xác định chiều dài giới hạnQ của các dây cáp xoắn đôi khi tách xoắn là bao nhiêu\ntrong các phương án sau đây?\nU",
+        "options": [
+            "5 cm",
+            "10 cm",
+            "< 5 cm",
+            "20 cm\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 354,
+        "question": "Đâu là Subnet Mask của lớp C? I\nU\n*",
+        "options": [
+            "255.255.255.0",
+            "255.255.0.0",
+            "255.0.0.0",
+            "225.255.255.255"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 355,
+        "question": "Địa chỉ nào được dành riêng cho những chức năng Loopback cục bộ?\nD",
+        "options": [
+            "121.0.0.0",
+            "0.0.0.0",
+            "1.0.0.0",
+            "127.0.0.0"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 356,
+        "question": "Địa chỉ 19.219.255.255 là địa chỉ gì?\nI\n*",
+        "options": [
+            "Broadcast lớp",
+            "Broadcast lớp B",
+            "Subnet Mask lớp",
+            "Subnet Mask lớp B\nQ\nU\nPHẦN MMT 2"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 357,
+        "question": "Một mạng con lớpD A mượn 1 bit để chia Subnet thì Subnet Mask sẽ là?",
+        "options": [
+            "255.255.12E8.0",
+            "255.255.255.240",
+            "255.128.0.0",
+            "255.255.128.0"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 358,
+        "question": "Trong địa chỉ lớp B, một mạng cần chia thành 9 mạng con, sử dụng Subnet Mask là?\nI\n*",
+        "options": [
+            "255.255.240.0 UB. 255.0.0.255",
+            "255.224.255.0 QD. 255.255.255.224",
+            "Không đọc được",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 359,
+        "question": "Địa chỉ lớp C được phép mượn tối đa bao nhiêu bit cho Subnet?\nD",
+        "options": [
+            "2",
+            "8",
+            "4",
+            "6"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 360,
+        "question": "Trong địa chỉ lớp C, một mạng cần chia thành 3 mạng con thì phải sử dụng Subnet\nZ\nMask nào sau đây?\nI\nU",
+        "options": [
+            "255.255.224.0",
+            "255.255.255.224",
+            "255.0.0.255 QD. 255.255.255.1",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 361,
+        "question": "Địa chỉ Broadcast của lớp C là?\nD\n*",
+        "options": [
+            "221.218.2.255",
+            "190.44.255.255",
+            "129.219.145.255",
+            "190.12.2.255\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 362,
+        "question": "Địa chỉ lớp B được phép mượn tối đa bao nhiêuI bit cho Subnet?\nU\n*",
+        "options": [
+            "14",
+            "8",
+            "6",
+            "2"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 363,
+        "question": "Địa chỉ IP nào sau đây là địa chỉ quảng bá cho một mạng bất kỳ?\nD",
+        "options": [
+            "10.16.1.255",
+            "230.20.30.255",
+            "255.255.255.255",
+            "12.255.255.255"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 364,
+        "question": "Phương thức nào cho phép thiết bị Router truyền bảng chỉ đường của mình cho các\nrouter khác cập nhật? I\nU",
+        "options": [
+            "Vector khoảng cách",
+            "Trạng thái liên kết",
+            "Không tồn tại phương thức này",
+            "Định tuyến tĩnh"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 365,
+        "question": "Trong mô hình OSI, thiết bị nào hoạt động ở tầng vật lý?\nD",
+        "options": [
+            "Modem",
+            "Switch",
+            "Repeater",
+            "Bridge"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 366,
+        "question": "Giao thức định tuyến nào tính toán đường đi ngắn nhất độc lập?\nI",
+        "options": [
+            "Link State",
+            "Distance Vector",
+            "Không có phương thức nào",
+            "Static Routing\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 367,
+        "question": "Chức năng chung của các giao thức định tuyến là gì?\nD",
+        "options": [
+            "Lựa chọn đường đi được coi là \"ngắn",
+            "Tất cả đều đúng\nnhất\"",
+            "Gửi gói tin trên mạng",
+            "Trao đổi thông tin định tuyến"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 368,
+        "question": "Trong mô hình TCP/IP, giao thức TCP hoạt động cùng tầng với các giao thức nào?\nI\n*",
+        "options": [
+            "UDP UB. ARP",
+            "IP",
+            "FTP\nQ",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 369,
+        "question": "Xác định Mask Default của địa chỉ 122.50.30.4 là?\nD",
+        "options": [
+            "255.255.255.0",
+            "255.0.0.0",
+            "255.255.0.0",
+            "255.255.255.4\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 370,
+        "question": "Mỗi mạng muốn hoạt động trong môi trường liIên mạng thì cần phải đăng ký gì?\nU",
+        "options": [
+            "Một địa chỉ mạng",
+            "Một địa chỉ IP",
+            "Một địa chỉ IPX",
+            "Một địa chỉ Default Gateway"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 371,
+        "question": "Chọn một phát biểu đúng?\nD",
+        "options": [
+            "Mỗi thiết bị trong mạng có một địa",
+            "Địa chỉ IP được thiết lập từ nhà sản\nE\nchỉ IP cố định xuất",
+            "Địa chỉ IP là duy nhất trong một",
+            "Mỗi card mạng có một địa chỉ IP cố\nZ\nhệ thống mạng định\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 372,
+        "question": "Địa chỉ IP 190.50.1.2?\nQ",
+        "options": [
+            "Thuộc lớp C",
+            "Thuộc lớp",
+            "Là địa chỉ riêng",
+            "Thuộc lớp A"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 373,
+        "question": "Địa chỉ nào sau đây thuộc lớp A?\nE\n*",
+        "options": [
+            "100.1.1.10",
+            "192.34.14.10",
+            "140.8.8.8",
+            "20.5.6.7\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 374,
+        "question": "Muốn chia sẻ ẩn một thư mục nằm trong ổ đĩa với tên MangMayTinh, trong ô Share\nU\nName, ta nhập chuỗi ký tự nào sau đây?\nQ",
+        "options": [
+            "MangMayTinh #",
+            "MangMayTinh",
+            "MangMayTinh%",
+            "MangMayTinh$"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 375,
+        "question": "Một mạng con lớp B mượn 5 bit để chia Subnet thì Subnet Mask là?\nE\n*",
+        "options": [
+            "255.255.248.0",
+            "255.255.255.1",
+            "255.255.255.248",
+            "255.255.255.128\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 376,
+        "question": "Một mạng có địa chỉ lớp B cần chia thành 3 mạng con, ta sử dụng Subnet Mask nào?\nU",
+        "options": [
+            "255.0.0.255",
+            "255.255.1.0",
+            "255.255.224.0",
+            "255.255.255.224"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 377,
+        "question": "Giao thức RIP hoạDt động theo phương thức định tuyến nào?\n*",
+        "options": [
+            "Vector kEhoảng cách",
+            "Trạng thái liên kết",
+            "Định tuyến tĩnh",
+            "Khác\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 378,
+        "question": "IEEE được viết tắt của cụm từ nào sau đây? I\nU\n*",
+        "options": [
+            "Institute of Electrical and",
+            "Institute of Electrical and\nElectronics Engineers Q Electronics Editting",
+            "Internation of ElectricaUl and",
+            "Institute Electrical and Electronics\nElectronics Engineers Engineers\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 379,
+        "question": "CIDR viết tắt của cụm từ nào sau đây?\n*",
+        "options": [
+            "Classless Inter Domain Routing",
+            "Classless Inter Dos Routing",
+            "Class Inter Domain Routing",
+            "Clear Inter Domain Routing\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 380,
+        "question": "Một địa chỉ IP được viết 200.23.16.0/23 có ý nghĩa gì?\nQ\n*",
+        "options": [
+            "Sử dụng 23 bit cho Net ID",
+            "Sử dụng 23 bit cho Host ID",
+            "Không thể viết dưới dạnUg địa chỉ đó",
+            "200.23.16.0 là địa chỉ mạng, 23 là địa\nchỉ máy\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 381,
+        "question": "Địa chỉ mạng con (Subnet Address) được sử dụng từ năm nào?",
+        "options": [
+            "1984",
+            "1985",
+            "1990",
+            "1995\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 382,
+        "question": "Phân loại theo khu vực địa lý thì có mấy loại mạng máy tính?\nQ\n*",
+        "options": [
+            "4",
+            "1",
+            "2",
+            "3"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 383,
+        "question": "Mạng cục bộ \"LAN\" được viết tắt cho cụm từ nào?\nE",
+        "options": [
+            "Local Area Connection",
+            "Local Area Net",
+            "Local Area Name",
+            "Local Area Network\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 384,
+        "question": "Chọn định nghĩa đúng nhất về mô hình mạng ngang hàng (Peer to Peer)?\nU",
+        "options": [
+            "LAN",
+            "Ethernet",
+            "Client - Server",
+            "Peer to Peer"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 385,
+        "question": "Các trạm hoạt độnDg trong một mạng vừa như máy phục vụ (Server) vừa như máy\nkhách (Client) có thể tìm thấy ở mạng nào?\nE\n*",
+        "options": [
+            "Peer to Peer",
+            "Ethernet",
+            "Client - Server",
+            "LAN\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 386,
+        "question": "Mô hình mạng nào có máy phục vụ cung cấp cIác tài nguyên và dịch vụ cho các máy\nU\nkhách trong mạng?",
+        "options": [
+            "Ethernet QB. Peer to Peer",
+            "Client - Server",
+            "LAN",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 387,
+        "question": "Topo mạng cục bộ nào mà tất cả các trạm phân chia chung một đường truyền chính?\nE",
+        "options": [
+            "Star",
+            "Hybrid",
+            "Ring",
+            "Bus"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 388,
+        "question": "Có những hình trạng mạng LAN thông dụng (ToIpology LAN) nào?\nU",
+        "options": [
+            "Ethernet",
+            "Ring, Star, Bus",
+            "Client - Server",
+            "Peer to Peer"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 389,
+        "question": "Công nghệ mạng LAN nào sử dụng phổ biến hiện nay?\nD",
+        "options": [
+            "ADSL",
+            "FDDI",
+            "Ethernet",
+            "Token Ring"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 390,
+        "question": "Hiện nay có những loại đường truyền nào trong mạng LAN?\nI",
+        "options": [
+            "Sóng viba, hồng ngoại, sóng vô tuyến",
+            "Cáp quang, sóng vô tuyến\nU\n(Radio)",
+            "Cáp đồng trục, cáp xoắn đôi",
+            "Tất cả các đáp án trên"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 391,
+        "question": "Có mấy loại kỹ thuDật chuyển mạch trong mạng LAN?",
+        "options": [
+            "1",
+            "4",
+            "2",
+            "3"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 392,
+        "question": "Phương pháp đa truy nhập sử dụng sóng mang có phát hiện xung đột CSMA/CD, trong\nI\nđó \"CSMA/CD\" được viết tắt cho cụm từ nào?\nU",
+        "options": [
+            "Console Sense Multiple Access With Collision Detection",
+            "Carrier Sense Multiple Access With Control Data",
+            "Carrier Sense Multiple Access With Collision Detection",
+            "Carrier Sense Multiple Access With Collision Data\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 393,
+        "question": "Có mấy loại chuẩn hóa mạng? I\nU",
+        "options": [
+            "4",
+            "2",
+            "1",
+            "3"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 394,
+        "question": "Mô hình tham chiếu OSI có mấy lớp?\nD\n*",
+        "options": [
+            "7",
+            "3",
+            "5",
+            "4"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 395,
+        "question": "Lớp nào cung cấp các phương tiện để người sử dụng có thể truy nhập được vào môi\ntrường OSI và cung cấp các dịch vụ thông tin pIhân tán?\nU\n*",
+        "options": [
+            "Application",
+            "Session",
+            "Presentation",
+            "Transport"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 396,
+        "question": "Tầng 2 trong mô hình OSI tách luồng bit từ tầng vật lý chuyển lên thành?\nD",
+        "options": [
+            "Packet",
+            "Segment",
+            "PSU",
+            "Frame"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 397,
+        "question": "Các đơn vị dữ liệu trong giao thức lớp 2 của mô hình OSI được gọi là?\nI",
+        "options": [
+            "Segment",
+            "Packet",
+            "Frame",
+            "PSU\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 398,
+        "question": "Các đơn vị dữ liệu trong giao thức lớp 3 của mô hình OSI được gọi là?\nD",
+        "options": [
+            "Segment",
+            "Frame",
+            "PSU E",
+            "Packet"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 399,
+        "question": "Các đơn vị dữ liệu trong giao thức lớp 7 của mô hình OSI được gọi là?\nZ",
+        "options": [
+            "Frame",
+            "Data\nI",
+            "Packet",
+            "Segment"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 400,
+        "question": "Thiết bị chọn đường (Router) hoạt động ở lớp nào trong mô hình OSI?\nU",
+        "options": [
+            "Tầng ứng dụng (Application Layer)",
+            "Tầng mạng (Network Layer)",
+            "Tầng vận chuyển (Transport Layer)",
+            "Tầng liên kết dữ liệu (Data Link\nE\nLayer)\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 401,
+        "question": "IEEE là gì? I\nU",
+        "options": [
+            "Là tổ chức trong lĩnh vực cấp phép sản xuất thiết bị mạng",
+            "Là tổ chức quản lý tên miền trên mạng",
+            "Là tổ chức trong lĩnh vực chuẩn hóa mạng cục bộ",
+            "Là tổ chức quản lý các chuẩn giao thức mạng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 402,
+        "question": "IEEE 802.3 là chuẩn đặc tả gì?",
+        "options": [
+            "Kiến trúc mạng",
+            "Mạng cục bộ với Tôp mạng dạng Bus",
+            "Tầng dịch vụ giao thức của mạng",
+            "Mạng cục bộ dựa trên mạng\nI\nUEthernet"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 403,
+        "question": "IEEE 802.11 là chuẩn đặc tả gì?\nU",
+        "options": [
+            "Mạng cục bộ với Tôp mạng dạng",
+            "Mạng cục bộ không dây\nRing",
+            "Kiến trúc mEạng",
+            "Mạng cục bộ dựa trên mạng\nEthernet"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 404,
+        "question": "Mô hình OSI được chia thành bao nhiêu lớp?\nI",
+        "options": [
+            "6",
+            "8",
+            "5",
+            "7\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 405,
+        "question": "Các giao thức TCP và UDP làm việc trên lớp nào trong mô hình tham chiếu OSI?\nD",
+        "options": [
+            "Physical",
+            "Data Link",
+            "ApplicatioEn",
+            "Transport"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 406,
+        "question": "Đối với lớp Mạng trong mô hình tham chiếu OSI, chúng ta có thể phát biểu?\nZ",
+        "options": [
+            "Nó chịu trách nhiệm mã hoá các gói dữ liệu mạng\nI",
+            "Tất cả đều đúng",
+            "Các Router làm việc trên lớp nQày",
+            "Nó chịu trách nhiệm chUo việc định tuyến các gói tin cần đưa đến đích"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 407,
+        "question": "Lớp nào trong mô hình tham chiếu OSI có trách nhiệm mã hóa và nén dữ liệu?\nE",
+        "options": [
+            "Session",
+            "Presentation",
+            "Application",
+            "Data Link\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 408,
+        "question": "Các giao thức HTTP, DNS, FTP và SMTP làm việIc trên lớp nào trong mô hình OSI?\nU\n*",
+        "options": [
+            "Application",
+            "Presentation",
+            "Data Link",
+            "Session"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 409,
+        "question": "Lớp nào trong mô hình tham chiếu OSI ghi rõ các thông tin chi tiết về môi trường\nD\ntruyền dẫn, mức điện áp, điều khiển, cáp kết nối,...?\nE\n*",
+        "options": [
+            "Physical",
+            "Transport",
+            "Data Link",
+            "Network"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 410,
+        "question": "Các Switch có khả năng đọc trường địa chỉ MAIC từ các khung gửi dữ liệu đến chúng.\nU\nVậy chúng ta có thể nói rằng chúng làm việc trên lớp nào trong mô hình tham chiếu?\nQ",
+        "options": [
+            "Transport",
+            "Session",
+            "Physical U",
+            "Data Link"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 411,
+        "question": "Khi gửi đi một gói dữ liệu vào mạng (đến từ các lớp cao hơn), lớp Session sẽ xử lý yêu\nE\ncầu này, đưa thêm vào các bit thông tin chịu trách nhiệm cho việc gửi gói dữ liệu đến\nđúng lớp bên dưới nó, đó là lớp?",
+        "options": [
+            "Network",
+            "ZTransport",
+            "Application",
+            "Presentation"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 412,
+        "question": "Khi nhận một gói dữ liệu từ mạnQg (đến từ các lớp thấp hơn), lớp Mạng sẽ xử lý yêu cầu\nnày tách bớt các bit thông tin cần thiết và gửi gói đó lên lớp cao hơn ở trên nó, đó là\nU\nlớp?\nD",
+        "options": [
+            "Presentation",
+            "Data Link",
+            "Session",
+            "Transport"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 413,
+        "question": "Trong mô hình OSI, giao thức ARP thuộc tầng nào?\nZ",
+        "options": [
+            "Data Link BI. Session",
+            "Network",
+            "Presentation",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 414,
+        "question": "Mô hình TCP/IP có mấy lớp?\nU",
+        "options": [
+            "5",
+            "4",
+            "2",
+            "3\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 415,
+        "question": "Mô hình TCP/IP gồm những lớp nào? I\nU",
+        "options": [
+            "Physical, Data Link, Network,",
+            "Physical, Data Link, Transport,\nTransport Q Application",
+            "Network Access, InteUrnet,",
+            "Network Access, Internet, Network,\nTransport, Application Transport\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 416,
+        "question": "Địa chỉ IP dài bao nhiêu Bit?",
+        "options": [
+            "16",
+            "126",
+            "32",
+            "256\nI\nU\nPHẦN MMT 3"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 417,
+        "question": "Địa chỉ IP chia làm mấy phần?",
+        "options": [
+            "1 phần là: địa chỉ mạngU",
+            "Không chia",
+            "1 phần là: địa chDỉ máy",
+            "2 phần là: địa chỉ mạng và địa chỉ\nmáy"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 418,
+        "question": "Địa chỉ lớp A nhận trong khoảng nào?\nZ\n*",
+        "options": [
+            "1.0.0.0 đến 127.0.0.0",
+            "1.0.0.0 đến 191.255.0.0",
+            "1.0.0.0 đến 128.0.0.0",
+            "1.0.0.0 đến 223.255.255.0\nU"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 419,
+        "question": "Địa chỉ lớp B nhận trong khoảng nào?\nU",
+        "options": [
+            "128.0.0.0 đến 240.0.0.0",
+            "128.0.0.0 đến 191.255.0.0",
+            "1.0.0.0 đến 127.0.0.0",
+            "128.0.0.0 đến 192.0.0.0"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 420,
+        "question": "Giao thức TCP có định hướng kết nối không?\n*",
+        "options": [
+            "Có",
+            "Không\nI",
+            "Không đọc được",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 421,
+        "question": "Giao thức UDP có định hướng kết nối không?\nQ\n*",
+        "options": [
+            "Không",
+            "Có\nD\nE\nZ",
+            "Không đọc được",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 422,
+        "question": "Phần cứng trong Router Cisco có NVRAM, FLAISH tương đương với thành phần nào\nU\ntrong máy PC?\n*",
+        "options": [
+            "HDD QB. MAIN",
+            "CPU",
+            "RAM",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 423,
+        "question": "Phần cứng trong Router Cisco, đầy đủ là gồm?\nE",
+        "options": [
+            "MAIN, CPU, RAM, FLASH",
+            "MAIN, CPU, RAM, NVRAM,\nFLASH",
+            "MAIN, CPU, RAM",
+            "MAIN, CPU, RAM, NVRAM\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 424,
+        "question": "Trong Router, nơi nào lưu file cấu hình Startup Config?\nQ",
+        "options": [
+            "FLASH",
+            "RAM",
+            "CPU U",
+            "NVRAM"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 425,
+        "question": "Tên phần mềm giả lập mạng, được hãng Cisco cung cấp, dùng trong học tập sử dụng\nE\ncác thiết bị mạng của Cisco?\n*",
+        "options": [
+            "Packet Tracer",
+            "Advanced IP Scanner",
+            "Network Simulator",
+            "NetSim Standard\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 426,
+        "question": "Cáp Console kết nối từ Router hoặc Switch đến máy tính, trên máy tính sẽ là cổng\nnào? Q",
+        "options": [
+            "Cổng DisplayPort",
+            "Cổng VGA",
+            "Cổng LAN D",
+            "Cổng COM"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 427,
+        "question": "Trong các cổng sau, cổng nào chỉ hỗ trợ trên Router, cho phép kết nối từ xa thông qua\nđường truyền Modem, ít được sử dụng?",
+        "options": [
+            "TELNET",
+            "SSZH",
+            "AUX",
+            "CONSOLE"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 428,
+        "question": "Cáp có một đầu là cổng COM đểQ cắm vào máy tính, một đầu cáp là cổng RJ45 kết nối\nvới Router. Hỏi cáp đó dùng để kết nối cổng gì trên Router?\nU\n*",
+        "options": [
+            "CONSOLE",
+            "TELNET",
+            "SSH",
+            "AUX\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 429,
+        "question": "Phát biểu nào sau đây là đúng về sự so sánh haIi loại kết nối Telnet và SSH?\nU",
+        "options": [
+            "Kết nối Telnet và SSH đều không hỗ trợ bảo mật, tốc độ tương đương",
+            "Kết nối Telnet có tốc độ chậm hơn, nhưng hỗ trợ bảo mật tốt hơn SSH",
+            "Kết nối Telnet có tốc độ nhanh hơn, nhưng hỗ trợ bảo mật kém hơn SSH",
+            "Kết nối Telnet và SSH đều có hỗ trợ bảo mật tốt, tốc độ tương đương"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 430,
+        "question": "Hệ điều hành Cisco IOS cung cấp cho các thiết bị với các dịch vụ mạng gì?",
+        "options": [
+            "Chức năng định tuyến và chuyển mạch, tin cậy và truy cập bảo mật vào tài nguyên\nZ\nmạng",
+            "Chức năng định tuyến và chuyển Umạch, tin cậy và truy cập bảo mật vào tài\nnguyên mạng, khả năng mở rộng hệ thống",
+            "Chức năng định tuyến và chuyển mạch, khả năng mở rộng hệ thống",
+            "Tin cậy và truy cập bảo mật vào tài nguyên mạng, khả năng mở rộng hệ thống"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 431,
+        "question": "Quá trình khEởi động của Router?",
+        "options": [
+            "Điện sẽ được nạp vào ROM, kiểm tra các thiết bị phần cứng, IOS sẽ được load từ bộ\nnhớ Flash, Bootstrap sẽ liên lạc với IOS, IOS và Startup Config được load vào RAM\nZ\ntạo thành file chạy Running Config, file cấu hình được copy từ bộ nhớ NVRAM.",
+            "Điện sẽ được nạp vào ROM, kiểm tUra các thiết bị phần cứng, Bootstrap sẽ liên\nlạc với IOS, IOS sẽ được load từ bộ nhớ Flash, file cấu hình được copy từ bộ\nQ\nnhớ NVRAM, IOS và Startup Config được load vào RAM tạo thành file chạy\nU\nRunning Config.",
+            "Điện sẽ được nạp vào ROM, kiểm tra các thiết bị phần cứng, IOS sẽ được load từ bộ\nnhớ Flash, file cấu hình được copy từ bộ nhớ NVRAM, Bootstrap sẽ liên lạc với IOS,\nE\nIOS và Startup Config được load vào RAM tạo thành file chạy Running Config.",
+            "Điện sẽ được nạp vào ROM, kiểm tra các thiết bị phần cứng, Bootstrap sẽ liên lạc\nZ\nvới IOS, IOS sẽ được load từ bộ nhớ Flash, IOS và Startup Config được load vào RAM\nI\ntạo thành file chạy Running Config, file cấu hình được copy từ bộ nhớ NVRAM."
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 432,
+        "question": "Quá trình khởi động của Router,Q thành phần nào hoạt động đầu tiên khi bật điện?",
+        "options": [
+            "NVRAM U",
+            "ROM",
+            "Flash",
+            "Bootstrap\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 433,
+        "question": "Vị trí PIN trên loại cáp chéo (tương tự 1 đầu chIuẩn T-568A, 1 đầu chuẩn T-568B)?\nU\n*",
+        "options": [
+            "Pin 1 - Pin 3, Pin 2 - Pin 6, Pin 3 - Pin 1, Pin 4 - Pin 4, Pin 5 - Pin 5, Pin 6 - Pin 2,\nPin 7 - Pin 7, Pin 8 - Pin 8",
+            "Pin 1 - Pin 2, Pin 2 - Pin U1, Pin 3 - Pin 6, Pin 4 - Pin 4, Pin 5 - Pin 5, Pin 6 - Pin 3, Pin 7 -\nPin 7, Pin 8 - Pin 8",
+            "Pin 1 - Pin 1, Pin 2 - Pin 2, Pin 3 - Pin 3, Pin 4 - Pin 4, Pin 5 - Pin 5, Pin 6 - Pin 6, Pin 7 -\nE\nPin 7, Pin 8 - Pin 8",
+            "Pin 1 - Pin 4, Pin 2 - Pin 6, Pin 3 - Pin 3, Pin 4 - Pin 1, Pin 5 - Pin 5, Pin 6 - Pin 2, Pin 7 -\nZ\nPin 7, Pin 8 - Pin 8\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 434,
+        "question": "Telnet và SSH kết nối tới Router hay Switch thông qua cổng nào?\nQ",
+        "options": [
+            "Cổng Serial Ports",
+            "Cổng Console",
+            "Cổng mạng",
+            "Cổng AUX"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 435,
+        "question": "Router là thiết bị thuộc lớp nào của mô hình OSI?\nE",
+        "options": [
+            "Transport Layer",
+            "Network Layer",
+            "Data-Link Layer",
+            "Physical Layer\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 436,
+        "question": "Trong cấu hình Router, Mode đầu tiên khi Telnet truy cập, Mode này bị giới hạn chỉ\nU\ncó thể sử dụng một số lệnh như ping hay ssh, là Mode gì?\nQ\n*",
+        "options": [
+            "Mode User",
+            "Mode Privileged",
+            "Mode cấu hình",
+            "Mode vào cổng"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 437,
+        "question": "Trong cấu hình Router, User Mode (chế độ User) có ký hiệu thế nào?\nE\n*",
+        "options": [
+            "Router>",
+            "Router(config-if)#",
+            "Router#",
+            "Router(config)#\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 438,
+        "question": "Trong cấu hình Router, Privileged Mode (chế độ Privileged) có ký hiệu thế nào?\nU\n*",
+        "options": [
+            "Router#",
+            "Router(config)#",
+            "Router(config-if)#",
+            "Router>"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 439,
+        "question": "Trong cấu hình RoDuter, Global Configuration Mode (chế độ Global Configuration) có\nký hiệu thế nào?\nE",
+        "options": [
+            "Router>",
+            "Router(config-if)#",
+            "Router#",
+            "Router(config)#\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 440,
+        "question": "Trong cấu hình Router, nếu đầu dòng lệnh đanIg ở ký hiệu: Router(config-if)#, thì\nU\nđang ở chế độ nào?",
+        "options": [
+            "Chế độ Privileged QB. Chế độ User",
+            "Chế độ Global ConfigurUation",
+            "Chế độ Interface Configuration\nMode\nD",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 441,
+        "question": "Dòng lệnh sau dùng để làm gì: Router(config)# line vty 0 4",
+        "options": [
+            "Vào chế độ line console",
+            "Vào chế độ line auxiliary",
+            "Không có đáp án đúng",
+            "Vào chế độ line vty để cho phép\nITelnet"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 442,
+        "question": "Dòng lệnh sau dùng để làm gì: RQouter# configure terminal\n*",
+        "options": [
+            "Vào chế độ Global Configuration",
+            "Vào chế độ Privileged",
+            "Vào chế độ Interface Configuration",
+            "Vào chế độ User\nD\nMode"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 443,
+        "question": "Dòng lệnh sau dùng để làm gì: Router> enable",
+        "options": [
+            "Chuyển chế độ Interface",
+            "CZhuyển chế độ Global Configuration\nConfiguration Mode I",
+            "Chuyển vào chế độ Privileged",
+            "Chuyển vào chế độ User"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 444,
+        "question": "Tại 01 Domain Member bất kỳ, thực hiện lệnh ping IP Public và nhận được Reply,\nU\nnhưng các Domain Member không thể truy cập Internet. Trình bày cách khắc phục?\nD",
+        "options": [
+            "Chưa khai báo Preferred DNS trên",
+            "Chưa khai báo địa chỉ IP Address\nDNS ServeEr trên DNS Server",
+            "Chưa khai báo Subnet Mask trên",
+            "Chưa khai báo Default Gateway\nDNS Server trên DNS Server\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 445,
+        "question": "Chức năng chính của bản ghi DNS RecoUrd CNAME?",
+        "options": [
+            "Chỉ ra toàn bộ DNS Server trong",
+            "Chỉ ra Primary DNS Server\nQ\nDomain",
+            "Chỉ ra tên miền có nhiều bí danh",
+            "Chỉ ra ánh xạ Domain thành địa chỉ\nD\nđể truy cập vào IP\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 446,
+        "question": "Chức năng chính của bản ghi DNS Record A? I\nU",
+        "options": [
+            "Chỉ ra dịch vụ sử dụng máy tính sử",
+            "Chỉ ra Primary DNS Server\ndụng",
+            "Chỉ ra toàn bộ DNS ServUer trong",
+            "Chỉ ra ánh xạ Domain thành địa\nDomain chỉ IP\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 447,
+        "question": "Chức năng chính của bản ghi DNS Record Name Server (NS)?",
+        "options": [
+            "Chỉ ra dịch vụ máy tính sử dụng",
+            "Chỉ ra toàn bộ DNS Server\nZDomain",
+            "Chỉ ra Primary DNS Server DI. Chỉ ra tên máy tính",
+            "Không đọc được"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 448,
+        "question": "Chức năng chính của bản ghi DNQS Record Start Of Authority (SOA)?",
+        "options": [
+            "Chỉ ra dịch vụ máy tính sử dụng",
+            "Chỉ ra toàn bộ DNS Server Domain",
+            "Chỉ ra Primary DNS Server",
+            "Chỉ ra tên máy tính\nD"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 449,
+        "question": "DNS Record SOA là viết tắt của từ nào sau đây?\n*",
+        "options": [
+            "Start Of Authority",
+            "Start Of Authen",
+            "Start Of Auther",
+            "Start Of Autthor\nI"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 450,
+        "question": "Trình bày cách truy vấn để biết được tên và địa chỉ IP SMTP Mail Server của một\nDomain? Q",
+        "options": [
+            "Nslookup > Set type=CNUAME",
+            "Nslookup > Set type=MX",
+            "Nslookup > Set tDype=NS",
+            "Nslookup > Set type=SOA"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 451,
+        "question": "Trình bày cách truy vấn để biết được tên và địa chỉ IP Primary DNS Server của một\nDomain?",
+        "options": [
+            "Nslookup > Set type=CNAME",
+            "NZslookup > Set type=MX",
+            "Nslookup > Set type=NS",
+            "Nslookup > Set type=SOA"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 452,
+        "question": "Trình bày cách truy vấn để biếtQ được tên và địa chỉ IP các DNS Server của một\nDomain?\nU",
+        "options": [
+            "Nslookup > Set type=CNAME",
+            "Nslookup > Set type=MX",
+            "Nslookup > Set type=NS",
+            "Nslookup > Set type=SOA\nE\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 453,
+        "question": "Giao thức DNS làm việc ở tầng nào trong mô hìInh OSI?\nU",
+        "options": [
+            "Session Layer",
+            "Network Layer",
+            "Application Layer",
+            "Transport Layer"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 454,
+        "question": "Trong dịch vụ DNS, Record nào sau đây được dùng trong trường hợp ánh xạ tên miền\nD\nthành địa chỉ IP?\nE",
+        "options": [
+            "MX",
+            "A",
+            "CNAME",
+            "PTR"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 455,
+        "question": "MX Record dùng để làm gì? I\nU",
+        "options": [
+            "Định chuyển gói tin",
+            "Dùng cho mạng LAN",
+            "Dùng cho dịch vụ FTP",
+            "Dùng cho dịch vụ chuyển Mail"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 456,
+        "question": "Record nào sau đây hỗ trợ cơ chế chứng thực cho miền?\nD",
+        "options": [
+            "SRV Record",
+            "SOV Record",
+            "SOA Record",
+            "SOS Record"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 457,
+        "question": "Tên FQDN (Fully Qualified Domain Name) được hiểu như là tên DNS …?\nI",
+        "options": [
+            "Server Name",
+            "Host Name",
+            "Tên gọi tắt",
+            "Đầy đủ\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 458,
+        "question": "Phương thức nào sau đây là phương thức ánh xạ tên miền tới địa chỉ IP có tần suất\nthay đổi cao? D",
+        "options": [
+            "DNS Server",
+            "Dynamic Routing",
+            "DNS Lookup",
+            "Dynamic DNS"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 459,
+        "question": "Lệnh nào dùng để kiểm tra dịch vụ DNS?\nI",
+        "options": [
+            "Net Map",
+            "Nslookup",
+            "Ping",
+            "Ipconfig\nQ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 460,
+        "question": "Các loại Resource Record nào sau đây được mô tả trong DNS?\nD\n*",
+        "options": [
+            "Name Server (NS)",
+            "NS",
+            "MS",
+            "NAMED\nZ"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 461,
+        "question": "Dịch vụ DNS Server có chức năng chính là gì?I\nU",
+        "options": [
+            "Phân giải địa chỉ MAC",
+            "Tất cả đều sai",
+            "Phân giải tên miền (IP sang tên",
+            "Phân giải tên NetBIOS\nmiền và ngược lại) U"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 462,
+        "question": "Dòng lệnh sau dùng để làm gì: Router(config)# exit?\nE",
+        "options": [
+            "Chuyển về chế độ cấu hình User",
+            "Chuyển về chế độ Previlidge",
+            "Chuyển về chế độ cấu hình Global",
+            "Chuyển về chế độ cấu hình Interface UConfiguration Mode"
+        ],
+        "answer": 0,
+        "hasImage": false
+    },
+    {
+        "id": 463,
+        "question": "Dòng lệnh sau dùng để làm gì: Router(config-line)# exit?\nU",
+        "options": [
+            "Chuyển về chế độ cấu hình User",
+            "Chuyển về chế độ Previlidge",
+            "Chuyển về chế độ cấu hình Global",
+            "Chuyển về chế độ cấu hình Interface Configuration Mode\nZ\nI\nU\nQ\nU\nD\nE\nZ\nI\nU\nQ\nU\nD\nE"
+        ],
+        "answer": 0,
+        "hasImage": false
+    }
+]

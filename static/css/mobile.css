@@ -1,0 +1,52 @@
+/* Chỉ áp dụng cho màn hình điện thoại */
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 10px;
+        padding: 0;
+        font-size: 16px;
+    }
+
+    .container {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    h1, h2, h3 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    .question {
+        font-size: 18px;
+        line-height: 1.5;
+        margin-bottom: 15px;
+    }
+
+    .option,
+    button {
+        width: 100%;
+        min-height: 48px;
+        margin: 8px 0;
+        padding: 12px;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .score {
+        font-size: 20px;
+        text-align: center;
+        font-weight: bold;
+    }
+}

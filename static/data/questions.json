@@ -1,0 +1,2857 @@
+[
+    {
+        "id": 1,
+        "question": "Mô hình tường lửa ISA là viết tắt của?",
+        "options": [
+            "Microsoft International Security and Acceleration",
+            "Manager Internet Security and Association",
+            "Microsoft Internet Security and Acceleration",
+            "Microsoft Internet System and Acknowledgement"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 2,
+        "question": "Khi cấu hình cho dịch vụ DNS mục Reverse lookup Zone là?",
+        "options": [
+            "Vùng ánh xạ từ địa chỉ IP thành địa chỉ tên miền",
+            "Vùng ánh xạ từ địa chỉ tên miền thành địa chỉ IP",
+            "Chứa các zone không sử dụng",
+            "Chứa toàn bộ zone của DNS"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 3,
+        "question": "Thông tin về DNS được ghi ở đâu?",
+        "options": [
+            "Window\\system32\\DNS",
+            "Win/bin/etc/DNS",
+            "Unix/etc/bin",
+            "system32\\etc\\DNS"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 4,
+        "question": "DNS chủ yếu hoạt động trên mô hình mạng nào?",
+        "options": [
+            "Client/Server",
+            "Peer to peer",
+            "Server-based",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 5,
+        "question": "Hệ thống phân giải tên miền DNS ra đời năm nào?",
+        "options": [
+            "1984",
+            "1981",
+            "1985",
+            "1995"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 6,
+        "question": "Trường hợp nào sau đây là sai đối với DNS Root server?",
+        "options": [
+            "Không nhất thiết phải có DNS root server",
+            "Root DNS database được duy trì bởi người có thẩm quyền",
+            "Root server được sử dụng để định tuyến các yêu cầu tới các server tiếp theo",
+            "Các Root server cung cấp các địa chỉ để các server domain kết hợp với root đó"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 7,
+        "question": "DNS name root được quản lý bởi tổ chức nào?",
+        "options": [
+            "ICANN",
+            "INIC",
+            "ISO",
+            "ICAN"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 8,
+        "question": "Ký hiệu mặc định của Root name là gì?",
+        "options": [
+            "(.)",
+            "Không có",
+            "(*)",
+            "()"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 9,
+        "question": "Chọn phát biểu đúng?",
+        "options": [
+            "Địa chỉ IP của máy trạm do người dùng tự cài đặt",
+            "Địa chỉ IP của máy trạm do máy chủ tự động cấp phát",
+            "Các phương án trên đều đúng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 10,
+        "question": "Truy vấn đệ quy là gì?",
+        "options": [
+            "Truy vấn giữa DNS server và DNS server",
+            "Không được sử dụng trong DNS",
+            "Là một truy vấn trong quá trình cấp phát IP động",
+            "Truy vấn giữa Resolver và DNS server"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 11,
+        "question": "Thành phần của DNS gồm?",
+        "options": [
+            "DNS server, các Zone, các Resolver và các Resource Record",
+            "DNS server, các Zone, các Resolver, client và các Resource Record",
+            "DNS server, các Zone, và các Resource Record",
+            "DNS server, các Resolver, client và các Resource Record"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 12,
+        "question": "Khi bạn dùng lệnh nslookup, nếu thấy báo có địa chỉ IP nhưng tên Server là Unknow có nghĩa là?",
+        "options": [
+            "DNS server đã cài đặt chưa thành công",
+            "Chưa tìm được DNS server",
+            "Máy của bạn không kết nối mạng",
+            "Dùng lệnh sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 13,
+        "question": "Khi cấu hình cho dịch vụ DNS mục Forward lookup Zone là?",
+        "options": [
+            "Vùng ánh xạ từ địa chỉ tên miền thành địa chỉ IP",
+            "Vùng ánh xạ từ địa chỉ IP thành địa chỉ tên miền",
+            "Chứa các zone không sử dụng",
+            "Chứa toàn bộ zone của DNS"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 14,
+        "question": "Hệ thống tên miền DNS được cài đặt nhằm để làm gì?",
+        "options": [
+            "Dễ nhớ địa chỉ máy tính hơn",
+            "Định danh 1 máy tính trên mạng cục bộ",
+            "Để thay thế địa chỉ IP, máy tính sẽ không cần dùng địa chỉ IP nữa",
+            "Giúp Server cấp phát địa chỉ IP cho client"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 15,
+        "question": "Khi dùng lệnh Ping www.google.com bạn không thấy reply. Nguyên nhân là gì?",
+        "options": [
+            "Do bạn chưa khai báo địa chỉ server DNS cho máy bạn",
+            "Trong cơ sở dữ liệu của DNS server không có tên máy này",
+            "Do máy có tên miền này không cùng Netid với máy bạn",
+            "Tất cả đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 16,
+        "question": "Truy vấn tương tác là?",
+        "options": [
+            "Truy vấn giữa Resolver và DNS server",
+            "Không được sử dụng trong DNS",
+            "Truy vấn giữa DNS server và DNS server",
+            "Tất cả đều sai"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 17,
+        "question": "Nếu một DNS server không phân giải được tên miền trong cơ sở dữ liệu cục bộ nó sẽ làm gì?",
+        "options": [
+            "Dừng phân giải ngay lập tức",
+            "DNS server sẽ tiếp tục gửi truy vấn tới các DNS server khác ở mức cao hơn",
+            "Gửi trả thông báo không tồn tại tên miền đó cho Resolver",
+            "DNS server sẽ tiếp tục gửi truy vấn tới các DNS server khác ở mức cao hơn, để name server này",
+            "sẽ tự gủi trả địa chỉ cho các Resolver"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 18,
+        "question": "Resource Records là gì?",
+        "options": [
+            "Nơi lưu giữ các Top level name",
+            "Bản ghi nhật ký của các DNS client khi tham gia vào truy vấn đệ quy",
+            "Là các Root server",
+            "Là danh sách cơ sở dữ liệu được sử dụng để trả lời các truy vấn từ DNS client"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 19,
+        "question": "Theo bạn nếu không có DNS thì sẽ ra sao?",
+        "options": [
+            "Phải nhớ địa chỉ IP khi gõ vào một trình duyệt",
+            "Không thể truy cập Internet",
+            "Chỉ sử dụng mạng Lan",
+            "Phải ghi tên miền ra danh bạ như sử dụng danh bạ điện thoại"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 20,
+        "question": "Một DNS domain namespace gồm?",
+        "options": [
+            "Root name, Top-Level Domain, Second-level-domain,zone, Subdomain, host",
+            "Root name, Top-Level Domain, zone, Subdomain, host",
+            "Root name, Top-Level Domain, Second-level-domain, Subdomain",
+            "Root name, Top-Level Domain, Second-level-domain, Subdomain, host"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 21,
+        "question": "Bạn có thể tạo ra máy loại DNS zone?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 22,
+        "question": "Truy vấn tới 1 name Server là công việc của?",
+        "options": [
+            "Resolver",
+            "DHCP server",
+            "Root hint",
+            "Zone"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 23,
+        "question": "ISA là sản phẩm của hãng nào?",
+        "options": [
+            "Bekerly",
+            "Apple",
+            "Microsoft",
+            "Novell"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 24,
+        "question": "ISA server 2006 có mấy phiên bản?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 25,
+        "question": "Microsoft ISA Server 2006 có khả năng bảo vệ như thế nào?",
+        "options": [
+            "Bảo vệ toàn hệ thống mạng",
+            "Bảo vệ một máy duy nhất có cài đặt ISA",
+            "Bảo vệ Web server và Mail server",
+            "Tuỳ vào người quản trị cấu hình ISA"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 26,
+        "question": "ISA server tối thiểu cần bao nhiêu card mạng?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 27,
+        "question": "ISA client nào không thể chứng thực được User?",
+        "options": [
+            "SecureNAT client",
+            "Firewall client",
+            "Web Proxy client",
+            "Tất cả các ý trên đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 28,
+        "question": "ISA client nào phải sử dụng cài Software?",
+        "options": [
+            "Firewall client",
+            "Web Proxy client",
+            "Tất cả các ý trên"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 29,
+        "question": "Firewall client có thể cài được trên môi trường nào?",
+        "options": [
+            "Window",
+            "MSDOS",
+            "Unix",
+            "Tất cả các hệ điều hành"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 30,
+        "question": "Web proxy trên ISA chạy port là bao nhiêu?",
+        "options": [
+            "80",
+            "8080",
+            "25",
+            "8098"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 31,
+        "question": "Mô hình ISA nào cho phép ta có thể cài đặt nhiều ISA server trong mạng?",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả đều đúng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 32,
+        "question": "Khi muốn xin lại IP address, DHCP client sẽ gửi lại gói tin DHCP REQUEST trực tiếp cho DHCP",
+        "options": [
+            "server mà nó đã xin ban đầu với dạng truyền gói tin nào?",
+            "Unicast",
+            "Broadcast",
+            "Multicast",
+            "Tất cả đều sai"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 33,
+        "question": "ISA client chỉ có thể cài trên hệ điều hành Window?",
+        "options": [
+            "Web Proxy client",
+            "SecureNAT client",
+            "Firewall client",
+            "Tất cả các ý trên"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 34,
+        "question": "Theo thời gian mặc định của DHCP server thì mỗi IP lease chỉ được 8 ngày. Sau khoảng thời gian",
+        "options": [
+            "bao lâu thì DHCP client phải tự động gửi một DHCP request trực tiếp tới DHCP server mà nó xin",
+            "ban đầu để xin lại IP address?",
+            "4 ngày (sau 50% thời gian xin cấp phát IP)",
+            "8 ngày (sau khi hết thời gian xin cấp phát IP)",
+            "Không phải gửi lại gói tin xin cấp lại, vẫn hoạt động bình thường với IP đã được cấp",
+            "Không thể xin cấp lại, DHCP server chỉ cấp phát 1 lần duy nhất"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 35,
+        "question": "Cổng mặc định của Remote desktop là?",
+        "options": [
+            "8098",
+            "3389",
+            "8080",
+            "2120"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 36,
+        "question": "Cổng mặc định của Remote web brower là?",
+        "options": [
+            "8098",
+            "3389",
+            "8080",
+            "2120"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 37,
+        "question": "Nếu sau 50% thời gian hoạt động DHCP client gủi DHCP request tới DHCP server đã cấp phát cho",
+        "options": [
+            "nó địa chỉ IP, nhưng DHCP đó đã ngưng hoạt động, thì sẽ xẩy ra vấn đề gì?",
+            "DHCP vẫn hoạt động bình thường đến hết 87,5 thời gian Lease mặc định thì xin DHCP khác cấp",
+            "phát địa chỉ IP cho mình",
+            "DHCP client đó không thể kết nối vào mạng nữa",
+            "DHCP client vẫn hoạt động bình thường cho đến hết thời gian Lease mặc định ban đầu thì ngừng",
+            "hoạt động, không thể xin cấp phát IP một lần nữa",
+            "DHCP vẫn hoạt động bình thường đến hết thời gian Lease mặc định thì xin DHCP khác cấp phát",
+            "địa chỉ IP cho mình"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 38,
+        "question": "Thông tin người dùng được lưu trong tệp nào tại Domain controller server khi sử dụng dịch vụ",
+        "options": [
+            "Active Directory?",
+            "NTDS.DIT",
+            "SYSTEM32"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 39,
+        "question": "Tệp SAM viết tắt của?",
+        "options": [
+            "Security Accounts Manager",
+            "Set Accounts Manager",
+            "Security Accounts Management",
+            "Security Access Manager"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 40,
+        "question": "Bạn quản trị mạng trong công ty A, tất cả các máy kiểm soát miền là Window server 2003, bạn sẽ",
+        "options": [
+            "phải cài đặt dịch vụ gì để có thể cấu hình một máy thành Web server?",
+            "IIS",
+            "DNS",
+            "DHCP",
+            "Active directory"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 41,
+        "question": "Chọn phát biểu đúng về tài khoản cục bộ được tạo trên máy trạm?",
+        "options": [
+            "Có trên Domain controller",
+            "Đăng nhập được trên máy cục bộ và máy chủ",
+            "Quản lý việc đăng nhập",
+            "Không thể truy nhập tài nguyên miền"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 42,
+        "question": "Muốn cài đặt dịch vụ AD (Active Directory) ta sử dụng lệnh nào sau đây?",
+        "options": [
+            "Start run dcpromo",
+            "Khởi động tệp active directory.exe",
+            "Không cần cài đặt vì đã tự động chạy khi cài Window",
+            "Start run gpedit.msc"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 43,
+        "question": "Chọn phát biểu đúng nhất về Domain controller là gì?",
+        "options": [
+            "Chỉ lưu thông tin DNS",
+            "Được sử dụng để quản lý miền",
+            "Một máy trạm được quyền truy xuất tài nguyên miền",
+            "Được dùng để lưu thông tin account cục bộ"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 44,
+        "question": "Chọn phát biểu đúng về OU (Organizational Unit)?",
+        "options": [
+            "Là một thành phần trong cấu trúc AD",
+            "Một nhóm địa chỉ IP để cấp phát động",
+            "Là đối tượng để làm tăng số miền (domain)",
+            "OU không thể thay thế cho Subdomain"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 45,
+        "question": "Thế nào được gọi là một Domain?",
+        "options": [
+            "Gồm các máy hoạt động riêng lẻ",
+            "Một vùng dùng chung cơ sở dữ liệu",
+            "Một vùng làm việc với hạn chế về tài nguyên",
+            "Chỉ gồm các server được cài đặt hệ điều hành Window server"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 46,
+        "question": "Exchange là sản phẩm của hãng nào?",
+        "options": [
+            "Bekerly",
+            "Apple",
+            "Microsoft",
+            "Novell"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 47,
+        "question": "Khi cài đặt xong DNS, có mấy thành phần trong DNS?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 48,
+        "question": "Khi cài đặt xong DNS, những thành phần nào có trong DNS?",
+        "options": [
+            "Forward Lookup Zones, Reverse Lookup Zones, Event Viewer",
+            "Forward Lookup Server, Reverse Lookup Server, Event Viewer",
+            "Forward Lookup Zones, Reverse Lookup Zones, Event Lookup Zones",
+            "Forward Lookup Server, Reverse Lookup Server, Event Lookup Server"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 49,
+        "question": "Chức năng của Event Viewer trong DNS là?",
+        "options": [
+            "Đây là trình theo dõi sự kiện nhật ký dịch vụ DNS, nó sẽ lưu trữ các thông tin về cảnh giác alert,",
+            "cảnh báo warnings, lỗi errors",
+            "Chứa tất cả các Zone thuận của dịch vụ DNS, zone này được lưu tại máy DNS Server",
+            "Chứa tất cả các Zone nghịch của dịch vụ DNS, zone này được lưu tại máy DNS Server.",
+            "Tất cả đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 50,
+        "question": "Chức năng của Forward Lookup Zones trong DNS là?",
+        "options": [
+            "Đây là trình theo dõi sự kiện nhật ký dịch vụ DNS, nó sẽ lưu trữ các thông tin về cảnh giác alert,",
+            "cảnh báo warnings, lỗi errors",
+            "Chứa tất cả các Zone thuận của dịch vụ DNS, zone này được lưu tại máy DNS Server",
+            "Chứa tất cả các Zone nghịch của dịch vụ DNS, zone này được lưu tại máy DNS Server.",
+            "Tất cả đều sai"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 51,
+        "question": "Câu 51: Lấy thông tin cấu hình TCP/IP từ DHCP server ta dùng lệnh nào trên máy client?",
+        "options": [
+            "Ipconfig/renew",
+            "Ipconfig/all",
+            "Ipconfig/release",
+            "Ping",
+            "Ipconfig/renew"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 52,
+        "question": "Câu 52: Một client phải gửi một gói tin Broadcast nào để yêu cầu DHCP server cấp phát IP cho",
+        "options": [
+            "mình?",
+            "DHCP OFFER",
+            "DHCP ACK",
+            "DHCP DISCOVER",
+            "Không cần gửi"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 53,
+        "question": "Câu 53: Khi nào Client phải gửi gói tin DHCP Request tới DHCP server?",
+        "options": [
+            "Khi Client chấp nhận lời đề nghị cấp phát IP DHCP OFFER từ một DHCP server",
+            "Khi client yêu cầu cấp phát IP từ một DHCP server",
+            "Khi client chấp nhận lời đề nghị cấp phát Ip DHCP ACK từ một DHCP server",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 54,
+        "question": "Câu 54: Lệnh Ipconfig/release dùng để làm gì?",
+        "options": [
+            "Lấy thông tin TCP/IP cho DHCP server",
+            "Trả thông tin TCP/IP cho DHCP server",
+            "Khi muốn xem cấu hình trên máy client",
+            "Tất cả đều sai"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 55,
+        "question": "Câu 55: Giao thức DHCP được phát triển bởi tổ chức nào?",
+        "options": [
+            "IETF",
+            "IEEE",
+            "INIC",
+            "IETT",
+            "Phần 2 (120 câu):"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 56,
+        "question": "Câu 1: Group policy trên Hệ điều hành Window là gì?",
+        "options": [
+            "Lưu giữ thông tin về tài khoản và mật khẩu đã tạo trên máy cục bộ",
+            "Lưu giữ thông tin về quyền chia sẻ và bảo mật dữ liệu",
+            "Dùng để tạo chính sách nhóm và là tệp ứng dụng được tạo ra bởi công cụ MMC",
+            "Thông tin về tài khoản người dùng quản lý trên máy chủ"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 57,
+        "question": "Câu 2: Microsoft Exchange Server 2003 tồn tại mấy phiên bản chính?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 58,
+        "question": "Câu 3: Muốn cài đặt thêm một máy chủ Mail exchange server trong hệ thống mạng mà bạn đang",
+        "options": [
+            "quản trị, bạn chọn tuỳ chọn nào khi cài đặt Microsoft Exchange server 2003?",
+            "Install Exchange 2003 on additions Server",
+            "Deploy the First Exchange 2003 Server",
+            "Additions mail Server",
+            "Deploy the additions Exchange 2003 Server"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 59,
+        "question": "Câu 4: Giao thức nào cho phép Web server và web client có thể giao tiếp với nhau qua dịch vụ",
+        "options": [
+            "WWW?",
+            "POP3",
+            "HTML",
+            "SMTP",
+            "HTTP"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 60,
+        "question": "Câu 5: ứng dụng máy khách loại nào được hỗ trợ bởi Exchange Server 2003?",
+        "options": [
+            "SMTP",
+            "Microsoft word 2003",
+            "Các ứng dụng Internet e-mail",
+            "Microsoft"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 61,
+        "question": "Câu 6: Cổng hoạt động TCP của dịch vụ Web là?",
+        "options": [
+            "21",
+            "80",
+            "81",
+            "8080"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 62,
+        "question": "Câu 7: Một máy chủ Domain controler phải được cài đặt?",
+        "options": [
+            "Active directory",
+            "DHCP",
+            "DNS",
+            "WINS"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 63,
+        "question": "Câu 8: Để hệ thống AD (Active directory) hoạt động được thì trong Domain phải có?",
+        "options": [
+            "Một máy làm DNS server",
+            "Một máy làm DHCP server",
+            "Hoạt động bình thờng không cần phụ thuộc vào dich vụ nào khác",
+            "Chỉ cần cài đặt dịch vụ AD trên máy Domain controller"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 64,
+        "question": "Câu 9: Công việc quản trị chính của DC (Domain Controller) là?",
+        "options": [
+            "Account người dùng",
+            "DNS",
+            "Quản lý địa chỉ cấp phát IP động",
+            "Tất cả đáp án trên"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 65,
+        "question": "Câu 10: Một Domain có thể có bao nhiêu DC (Domain Controller)?",
+        "options": [
+            "Chỉ được một DC",
+            "Tối đa là hai DC",
+            "Có thể cài đặt nhiều DC",
+            "Không thể cài đặt DC"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 66,
+        "question": "Câu 11: Active Directory được xây dựng dựa trên?",
+        "options": [
+            "DNS và LDAP",
+            "DHCP và DNS",
+            "MMC",
+            "LDAP"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 67,
+        "question": "Câu 12: Công cụ nào có chức năng tạo và quản lý các đối tượng cơ bản của hệ thống Active",
+        "options": [
+            "Directory?",
+            "Active Directory User and Computer",
+            "Computer Management",
+            "Active Directory Domains and Trusts",
+            "Active Directory Sites and Services"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 68,
+        "question": "Câu 13: Cấu trúc vật lý của AD gồm?",
+        "options": [
+            "Domain controller và site",
+            "Object, Organization Unit, Domain, Domain tree, Forest",
+            "Domain controller, Domain tree, Forest, Object, Organization Unit",
+            "Domain controller, Domain tree, Forest và site"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 69,
+        "question": "Câu 14: Cấu trúc logic của AD gồm",
+        "options": [
+            "Domain controller và site",
+            "Domain controller, Domain tree, Forest, Object, Organization Unit",
+            "Object, Organization Unit, Domain, Domain tree, Forest"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 70,
+        "question": "Câu 15: Một nút trong DNS name space quy định tối đa bao nhiêu ký tự?",
+        "options": [
+            "255",
+            "63",
+            "256",
+            "60"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 71,
+        "question": "Câu 16: Bạn tạo tài khoản trên máy trạm, thì thông tin tài khoản cục bộ sẽ tồn tại ở đâu?",
+        "options": [
+            "Máy chủ",
+            "Máy trạm",
+            "Máy chủ và máy trạm"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 72,
+        "question": "Câu 17: Lợi ích khi sử dụng dịch vụ active directory?",
+        "options": [
+            "Quản trị tài khoản và tài nguyên tập trung, cần ít người quản trị",
+            "Cho phép người sử dụng tự log on",
+            "Cung cấp một server chứng thực",
+            "Tất cả đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 73,
+        "question": "Câu 18: Tệp NTDS.DIT là viết tắt của?",
+        "options": [
+            "New technology directory service. Directory Information Tree",
+            "Network technology directory service. Directory Information Tree",
+            "New technology domain service. Directory Internet Tree",
+            "New technology directory service. Directory Information Training"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 74,
+        "question": "Câu 19: Firewall phần mềm hoạt động trên tầng nào trong mô hình TCP/IP?",
+        "options": [
+            "Tầng ứng dụng và Tầng mạng",
+            "Tầng mạng và Tầng vận chuyển",
+            "Tầng vật lý",
+            "Tầng vận chuyển"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 75,
+        "question": "Câu 20: Nếu sau 50% thời gian hoạt động DHCP client gửi DHCP Request tới DHCP server đã cấp",
+        "options": [
+            "phát cho nó địa chỉ IP, nhưng DHCP server đó đã ngưng hoạt động, thì sẽ xẩy ra vấn đề gì?",
+            "DHCP client đó không thể kết nối vào mạng nữa",
+            "DHCP client vẫn hoạt động bình thường cho đến hết thời gian Lease mặc định ban đầu thì ngừng",
+            "hoạt động, không thể xin cấp phát IP một lần nữa",
+            "DHCP vẫn hoạt động bình thường đến hết khoảng 87,5% thời gian Lease mặc định thì xin DHCP",
+            "server khác cấp phát địa chỉ IP cho mình",
+            "DHCP vẫn hoạt động bình thường đến hết khoang 60% thời gian Lease mặc định thì xin DHCP",
+            "server khác cấp phát địa chỉ IP cho mình"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 76,
+        "question": "Câu 21: Firewall phần cứng hoạt động trên tầng nào trong mô hình TCP/IP?",
+        "options": [
+            "Tầng ứng dụng",
+            "Tầng mạng",
+            "Tầng vận chuyển",
+            "Tầng Vật lý"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 77,
+        "question": "Câu 22: Bạn đang muốn ngưng dịch vụ DNS trên máy chủ, bạn sẽ chọn lệnh nào sau đây?",
+        "options": [
+            "Net stop dns",
+            "Net start dns",
+            "Stop dns",
+            "Start dns"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 78,
+        "question": "Câu 23: Bạn đang muốn khởi động dịch vụ DNS trên máy chủ, bạn sẽ chọn lệnh nào sau đây?",
+        "options": [
+            "Net stop dns",
+            "Net start dns",
+            "Stop dns",
+            "Start dns"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 79,
+        "question": "Câu 24: Có mấy loại ISA client?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 80,
+        "question": "Câu 25: DHCP server phụ trách công việc gì?",
+        "options": [
+            "Cấp phát và thu hồi IP động cho, từ các máy DHCP client",
+            "Quản lý tệp tin trong mạng",
+            "Cấp phát địa chỉ gửi Email",
+            "Quản lý và chia sẻ tài nguyên trên mạng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 81,
+        "question": "Câu 26: SMTP viết tắt của cụm từ nào sau đây?",
+        "options": [
+            "Simple Mail Transfer Protocol",
+            "Simplex Mail Transfer Protocol",
+            "Source Mail Transfer Protocol",
+            "Simple Message Transfer Protocol"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 82,
+        "question": "Câu 27: Tường lửa là gì?",
+        "options": [
+            "Một hệ thống được xây dựng để đảm bảo an ninh cho công ty",
+            "Một hệ thống có mục đích chống lại sự xâm nhập trái phép từ Internet",
+            "Một hệ thống báo cháy",
+            "Một hệ thống bảo vệ thông tin"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 83,
+        "question": "Câu 28: Trong các mô hình hoạt động của thư điện tử, mô hình Internet cho phép các máy chủ",
+        "options": [
+            "phục vụ thư kết nối Internet và chuyển thư cho nhau qua giao thức?",
+            "SMTP",
+            "POP3",
+            "FTP",
+            "HTTP"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 84,
+        "question": "Câu 29: Những biện pháp gì để bảo vệ an toàn thông tin trên mạng?",
+        "options": [
+            "Tường lửa",
+            "Phần mềm virus",
+            "Mã hoá dữ liệu",
+            "Tất cả đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 85,
+        "question": "Câu 30: Tại sao phải duy trì an ninh mạng?",
+        "options": [
+            "Bảo vệ tài nguyên máy tính",
+            "Đảm bảo danh tiếng",
+            "An toàn dữ liệu",
+            "Tất cả đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 86,
+        "question": "Câu 31: Mô hình ISA nào có độ bảo mật cao nhưng chi phí đầu tư ban đầu rất lớn?",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả các phương án trên"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 87,
+        "question": "Câu 32: Bạn là một quản trị viên, trên Server bạn đã bật chức năng Remote desktop, vậy tại máy",
+        "options": [
+            "trạm bạn phải gõ lệnh gì tiếp theo khi đã chọn Start- Run để thực hiện điều khiển server?",
+            "MSTSC",
+            "GPEDIT.MSC",
+            "NSLOOKUP",
+            "CMD"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 88,
+        "question": "Câu 33: IIS 6.0 cung cấp những công cụ gì để hỗ trợ và quản lý Website?",
+        "options": [
+            "IIS Manager",
+            "Remote Administration (HTML) Tool",
+            "Command –line administration scipts",
+            "Tất cả các đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 89,
+        "question": "Câu 34: HTTP viết tắt của cụm từ nào sau đây?",
+        "options": [
+            "Hexa Transfer Protocol",
+            "Hypertext Transfer Program",
+            "Hypertext Transfer Protocol",
+            "Header Transfer Protocol"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 90,
+        "question": "Câu 35: DNS name space quy định tối đa bao nhiêu ký tự?",
+        "options": [
+            "255",
+            "63",
+            "256",
+            "60"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 91,
+        "question": "Câu 36: Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa ISA,",
+        "options": [
+            "công ty đã đăng ký dịch vụ internet có băng thông là 25Mbps, yêu cầu cho bộ nhớ máy chủ để",
+            "cài đặt được ISA server là bao nhiêu?",
+            "512Mb",
+            "1Gb",
+            "2Gb",
+            "4Gb"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 92,
+        "question": "Câu 37: Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa ISA,",
+        "options": [
+            "công ty đã đăng ký dịch vụ internet có băng thông là 7.5Mbps,, yêu cầu cho bộ nhớ máy chủ để",
+            "cài đặt được ISA server là bao nhiêu?",
+            "512Mb",
+            "1Gb",
+            "2Gb",
+            "4Gb"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 93,
+        "question": "Câu 38: Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa ISA,",
+        "options": [
+            "công ty đã đăng ký dịch vụ internet có băng thông là 90Mbps, cho phép số VPN đồng thới kết nối",
+            "là bao nhiêu?",
+            "850",
+            "2000",
+            "150",
+            "700"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 94,
+        "question": "Câu 39: Những thông số có thể lọc được của một packet, khi bạn áp dụng tường lửa có chức",
+        "options": [
+            "năng Packet filtering?",
+            "Địa chỉ IP nguồn",
+            "Địa chỉ Ip đích",
+            "Cổng TCP nguồn và đích",
+            "Tất cả đều đúng"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 95,
+        "question": "Câu 40: Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa ISA,",
+        "options": [
+            "công ty đã đăng ký dịch vụ internet có băng thông là 45Mbps,, yêu cầu cho bộ nhớ máy chủ để",
+            "cài đặt được ISA server là bao nhiêu?",
+            "512Mb",
+            "1Gb",
+            "2Gb",
+            "4Gb"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 96,
+        "question": "Câu 41: Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa ISA,",
+        "options": [
+            "công ty đã đăng ký dịch vụ internet có băng thông là 45Mbps, cho phép số VPN đồng thới kết nối",
+            "là bao nhiêu?",
+            "2000",
+            "700",
+            "850",
+            "150"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 97,
+        "question": "Câu 42: Hệ điều hành Window Server 2003 gồm mấy phiên bản?",
+        "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 98,
+        "question": "Câu 43: Khi bạn sử dụng công cụ quản trị MMC, bạn sẽ cài đặt chế độ làm việc nào để cho phép",
+        "options": [
+            "người sử dụng có quyền truy cập đầy đủ tới các chức năng trong MMC nhưng không thể thêm bớt",
+            "các Snap-in?",
+            "Author mode",
+            "User mode-limited access multiple window",
+            "User mode-limited access single window",
+            "User mode – full access"
+        ],
+        "answer": 5
+    },
+    {
+        "id": 99,
+        "question": "Câu 44: Khi bạn sử dụng công cụ quản trị MMC, bạn sẽ cài đặt chế độ làm việc nào để cho phép",
+        "options": [
+            "người sử dụng chỉ có quyền truy cập các chức năng trong MMC đã được lưu có thể tạo cửa sổ",
+            "mới nhưng không thể đóng cửa sổ hiện tại?",
+            "Author mode",
+            "User mode – full access",
+            "User mode-limited access multiple window",
+            "User mode-limited access single window"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 100,
+        "question": "Câu 45: Khi bạn sử dụng công cụ quản trị MMC, bạn sẽ cài đặt chế độ làm việc nào để cho phép",
+        "options": [
+            "người sử dụng chỉ có quyền truy cập các chức năng trong MMC đã được lưu nhưng không thể mở",
+            "cửa sổ mới?",
+            "Author mode",
+            "User mode – full access",
+            "User mode-limited access multiple window",
+            "User mode-limited access single window"
+        ],
+        "answer": 5
+    },
+    {
+        "id": 101,
+        "question": "Câu 46: Công cụ quản trị MMC viết tắt của?",
+        "options": [
+            "Microsoft Management Console",
+            "Microsoft Management Control",
+            "Management Module Control",
+            "Microsoft Manager Console"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 102,
+        "question": "Câu 47: Bạn đang làm việc tại một công ty, công ty bạn đang thiết lập một hệ thống tường lửa ISA,",
+        "options": [
+            "công ty đã đăng ký dịch vụ internet có băng thông là 90Mbps,, yêu cầu cho bộ nhớ máy chủ để",
+            "cài đặt được ISA server là bao nhiêu?",
+            "1Gb",
+            "2Gb",
+            "4Gb",
+            "512Mb"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 103,
+        "question": "Câu 48: Trước khi cài đặt dịch DHCP trên Window 2003 server, cần thiết lập các thành phần nào",
+        "options": [
+            "sau?",
+            "Địa chỉ IP tĩnh, subnet mask và default gateway",
+            "Subnet mask và DNS",
+            "Địa chỉ IP tĩnh và DNS",
+            "Subnet mask và default gateway"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 104,
+        "question": "Câu 49: Thiết lập địa chỉ IP tĩnh chỉ dùng khi nào?",
+        "options": [
+            "Quy mô hoạt động mạng nhỏ",
+            "Khó thiết lập IP động",
+            "Tất cả đều đúng",
+            "Không có DHCP server"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 105,
+        "question": "Câu 50: Sau khi tạo Scope trong việc cấu hình dịch vụ DHCP, làm thế nào để hiệu chỉnh địa chỉ",
+        "options": [
+            "mạng?",
+            "Hiệu chỉnh bình thường bằng cách nhập địa chỉ mạng mới",
+            "Xoá và tạo lại Scope",
+            "Hiệu chỉnh subnetmask",
+            "Không thể thay đổi được"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 106,
+        "question": "Câu 51: Lấy thông tin cấu hình TCP/IP từ DHCP server ta dùng lệnh nào trên máy client?",
+        "options": [
+            "Ipconfig/renew",
+            "Ipconfig/all",
+            "Ipconfig/release",
+            "Ping"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 107,
+        "question": "Câu 52: Một client phải gửi một gói tin Broadcast nào để yêu cầu DHCP server cấp phát IP cho",
+        "options": [
+            "mình?",
+            "DHCP OFFER",
+            "DHCP ACK",
+            "DHCP DISCOVER",
+            "Không cần gửi"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 108,
+        "question": "Câu 53: Khi nào Client phải gửi gói tin DHCP Request tới DHCP server?",
+        "options": [
+            "Khi Client chấp nhận lời đề nghị cấp phát IP DHCP OFFER từ một DHCP server",
+            "Khi client yêu cầu cấp phát IP từ một DHCP server",
+            "Khi client chấp nhận lời đề nghị cấp phát Ip DHCP ACK từ một DHCP server",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 109,
+        "question": "Câu 54: Lệnh Ipconfig/release dùng để làm gì?",
+        "options": [
+            "Lấy thông tin TCP/IP cho DHCP server",
+            "Trả thông tin TCP/IP cho DHCP server",
+            "Khi muốn xem cấu hình trên máy client",
+            "Tất cả đều sai"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 110,
+        "question": "Câu 55: Giao thức DHCP được phát triển bởi tổ chức nào?",
+        "options": [
+            "IETF",
+            "IEEE",
+            "INIC",
+            "IETT"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 111,
+        "question": "Câu 56: DHCP server gửi gói tin DHCP ACK cho client để làm gì?",
+        "options": [
+            "Không chấp nhận cấp phát địa chỉ IP cho client đó",
+            "Chấp nhận lời đề nghị cấp phát Ip cho client",
+            "Tất cả đều sai",
+            "Xác nhận lời đề nghị cấp phát địa chỉ IP của Client từ DHCP server đó"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 112,
+        "question": "Câu 57: Khi cài đặt cấu hình DHCP thì mục IP Address Range là?",
+        "options": [
+            "Khoảng địa chỉ cấp cho client",
+            "Khoảng địa chỉ không cấp cho Client",
+            "Địa chỉ riêng",
+            "Để nhập địa chỉ mạng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 113,
+        "question": "Câu 58: Khi cài đặt cấu hình DHCP thì mục Add Exclusion là?",
+        "options": [
+            "Khoảng địa chỉ cấp cho client",
+            "Khoảng điạ chỉ để dành",
+            "Địa chỉ riêng",
+            "Để nhập địa chỉ mạng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 114,
+        "question": "Câu 59: Trong gói tin DHCP OFFER được gửi từ DHCP server tới client gồm những nội dung gì?",
+        "options": [
+            "Địa chỉ IP của DHCP server đó",
+            "Địa chỉ IP sẽ cấp phát cho client",
+            "Defaul gateway",
+            "Tất cả đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 115,
+        "question": "Câu 60: Tên miền nào là thuộc các trung tâm hỗ trợ về mạng?",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM",
+            ".INT"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 116,
+        "question": "Câu 61: Tên miền nào là thuộc các tổ chức quân sự?",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM",
+            ".INT"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 117,
+        "question": "Câu 62: Tên miền nào là thuộc các tổ chức giáo dục?",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM",
+            ".INT"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 118,
+        "question": "Câu 63: Tên miền nào là thuộc các tổ chức thương mại?",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM",
+            ".INT"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 119,
+        "question": "Câu 64: Tên miền nào thuộc các tổ chức được thành lập bởi các hiệp ước quốc tế?",
+        "options": [
+            ".NET",
+            ".MIL",
+            ".EDU",
+            ".COM",
+            ".INT"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 120,
+        "question": "Câu 65: LDAP là viết tắt của?",
+        "options": [
+            "Lightweight Directory Access Protocol",
+            "Light Directory Access Program",
+            "Light Directory Access Protocol",
+            "Lightweight Directory Access program"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 121,
+        "question": "Câu 66: Giao thức nào được hỗ trợ bởi Exchange 2003 để các ứng dụng nhận Mail có thể truy",
+        "options": [
+            "xuất mail trên máy chủ Exchange và tải các thư điện tử này về?",
+            "POP3",
+            "PPTP",
+            "BITS",
+            "SMTP"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 122,
+        "question": "Câu 67: Trên máy client, bạn không thể kết nối vào mạng Internet. Bạn dùng lệnh PING vẫn có thể",
+        "options": [
+            "kết nối tới địa chỉ 172.28.220.1, đây là địa chỉ của một máy chủ ở trong mạng của bạn. Bạn thử",
+            "PING tên một Website và nhận được thông báo lỗi sau PING REQUEST COULD NOT FIND HOST.",
+            "Bạn nên kiểm tra gì trước?",
+            "Máy chủ DNS",
+            "Card mạng",
+            "Máy chủ Web",
+            "Máy chủ DHCP"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 123,
+        "question": "Câu 68: Khi cài đặt cấu hình cho DHCP thì thời gian mặc định để cấp phát 1 địa chỉ IP là bao",
+        "options": [
+            "nhiêu?",
+            "Trong 8 ngày",
+            "Vô thời gian đến khi nào client tắt kết nối",
+            "Cấp phát đến khi DHCP server thu hồi địa chỉ IP",
+            "Trong 4 ngày"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 124,
+        "question": "Câu 69: Một máy chủ được gọi là một DHCP server khi nào?",
+        "options": [
+            "Được cài đặt dịch vụ DHCP, được cấu hình bằng địa chỉ IP tĩnh",
+            "Được cài đặt dịch vụ DHCP, được cấu hình bằng địa chỉ IP động",
+            "Được cài đặt dịch vụ DNS",
+            "Tự động mặc định khi cài đặt hệ điều hành Window Server"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 125,
+        "question": "Câu 70: DHCP viết tắt của cụm từ nào",
+        "options": [
+            "Dynamic Home Configuration Protocol",
+            "Driver Host Configuration Protocol",
+            "Dynamic Host Configuration Program",
+            "Dynamic Host Configuration Protocol"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 126,
+        "question": "Câu 71: Hãy chọn phát biểu đúng?",
+        "options": [
+            "Một mô hình mạng chỉ cài đặt được duy nhất một DHCP server",
+            "Một mô hình mạng có thể tồn tại nhiều DHCP server",
+            "Một mô hình mạng hoạt động không thể cài đặt được DHCP server",
+            "DHCP server chỉ hoạt động trên những mô hình mạng nhỏ"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 127,
+        "question": "Câu 72: Công ty A đang dự kiến triển khai hệ thống thư điện tử Exchange 2003. Để đảm bảo kiến",
+        "options": [
+            "trúc AD (Active directory) được chuẩn bị hỗ trợ cho việc cài đặt. Công ty đó cần phải làm gì?",
+            "Thực hiện cài đặt DHCP",
+            "Thực hiện cài đặt IIS",
+            "Thực hịên lệnh chuẩn bị về rừng setup/forestprep",
+            "Thực hiện tạo nhóm người dùng cho Exchange"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 128,
+        "question": "Câu 73: Trong Group Policy có 3 từ khoá quan trọng là:",
+        "options": [
+            "Not Config, Enable và Disable",
+            "Not Config, Enable và Config",
+            "Not Config, Enable",
+            "Tất cả đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 129,
+        "question": "Câu 74: Trong Group Policy, ý nghĩa của từ khoá Not Config là:",
+        "options": [
+            "Registry sẽ giữ nguyên trạng thái ban đầu của nó",
+            "Thực thi hành động trong gpedit và Registry sẽ phát sinh 1 khoá mới để thực thi",
+            "Cấm không cho phép thực thi hành động đó",
+            "Tất cả đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 130,
+        "question": "Câu 75: Trong Group Policy, ý nghĩa của từ khoá Enable là:",
+        "options": [
+            "Thực thi hành động trong gpedit và Registry sẽ phát sinh 1 khoá mới để thực thi",
+            "Registry sẽ giữ nguyên trạng thái ban đầu của nó",
+            "Cấm ko cho phép thực thi hành động đó",
+            "Tất cả đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 131,
+        "question": "Câu 76: Trong Group Policy, ý nghĩa của từ khoá Disable là:",
+        "options": [
+            "Cấm không cho phép thực thi hành động đó",
+            "Thực thi hành động trong gpedit và Registry sẽ phát sinh 1 khoá mới để thực thi",
+            "Registry sẽ giữ nguyên trạng thái ban đầu của nó",
+            "Cho phép thực thi hành động đó"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 132,
+        "question": "Câu 77: Thao tác thực hiện cấm truy cập vào ổ D là thao tác thuộc thành phần xử lý nào trong",
+        "options": [
+            "Group Policy?",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "Desktop",
+            "System",
+            "Control Panel"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 133,
+        "question": "Câu 78: Thao tác thực hiện ẩn ổ D là thao tác thuộc thành phần xử lý nào trong Group Policy?",
+        "options": [
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "Desktop",
+            "System",
+            "Control Panel"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 134,
+        "question": "Câu 79: Thao tác thực hiện ẩn Folder Option của Menu Tools là thao tác thuộc thành phần xử lý",
+        "options": [
+            "nào trong Group Policy?",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "Desktop",
+            "System",
+            "Control Panel"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 135,
+        "question": "Câu 80: Thao tác thực hiện tắt chức năng All Programs là thao tác thuộc thành phần xử lý nào",
+        "options": [
+            "trong Group Policy?",
+            "Start Menu và TaskBar",
+            "Windows Component",
+            "Desktop",
+            "System",
+            "Control Panel"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 136,
+        "question": "Câu 81: Thao tác thực hiện loại bỏ nút Logoff là thao tác thuộc thành phần xử lý nào trong Group",
+        "options": [
+            "Policy?",
+            "Start Menu và TaskBar",
+            "Windows Component",
+            "Desktop",
+            "System",
+            "Control Panel"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 137,
+        "question": "Câu 82: Thao tác thực hiện bỏ thuộc tính (Properties) của Recycle Bin là thao tác thuộc thành",
+        "options": [
+            "phần xử lý nào trong Group Policy?",
+            "Desktop",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "System",
+            "Control Panel"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 138,
+        "question": "Câu 83: Thao tác thực hiện loại bỏ thuộc tính (Properties) của My Computer là thao tác thuộc",
+        "options": [
+            "thành phần xử lý nào trong Group Policy",
+            "Desktop",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "System",
+            "Control Panel"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 139,
+        "question": "Câu 84: Thao tác thực hiện vô hiệu hóa chức năng Add/Remove Programs là thao tác thuộc thành",
+        "options": [
+            "phần xử lý nào trong Group Policy",
+            "Control Panel",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "System",
+            "Desktop"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 140,
+        "question": "Câu 85: Thao tác thực hiện ẩn danh sách các chương trình ứng dụng trong danh mục",
+        "options": [
+            "Add/Remove Programs là thao tác thuộc thành phần xử lý nào trong Group Policy",
+            "Control Panel",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "System",
+            "Desktop"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 141,
+        "question": "Câu 86: Thao tác thực hiện không cho phép dùng trình ứng dụng Command Promtp (CMD) là thao",
+        "options": [
+            "tác thuộc thành phần xử lý nào trong Group Policy",
+            "System",
+            "Windows Component",
+            "Start Menu và TaskBar",
+            "Control Panel",
+            "Desktop"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 142,
+        "question": "Câu 87: Hãy chọn phát biểu đúng về Recursive Query (truy vấn đệ quy) trong quá trình hoạt động",
+        "options": [
+            "của dịch vụ DNS?",
+            "Khi Name server nhận được truy vấn đệ quy, nó không nhất thiết phải trả về kết quả tìm được",
+            "hoặc thông báo lỗi nếu như truy vấn này không phân giải được",
+            "Khi Name server nhận được truy vấn đệ quy, nó trả lời cho DNS client với thông tin tốt nhất mà",
+            "nó có được vào thời điểm đó",
+            "Khi Name server nhận được truy vấn đệ quy, nó không cần trả lời ngay cho DNS client với thông",
+            "tin tốt nhất mà nó có được vào thời điểm đó",
+            "Khi Name server nhận được truy vấn đệ quy thông báo lỗi nếu như truy vấn này phân giải được"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 143,
+        "question": "Câu 88: Hãy chọn phát biểu đúng về Interactive query (truy vấn tương tác) trong quá trình hoạt",
+        "options": [
+            "động của dịch vụ DNS?",
+            "Khi Name server nhận được truy vấn tương tác, nó không nhất thiết phải trả về kết quả tìm được",
+            "hoặc thông báo lỗi nếu như truy vấn này không phân giải được",
+            "Khi Name server nhận được truy vấn tương tác, nó trả lời cho DNS client với thông tin tốt nhất mà",
+            "nó có được vào thời điểm đó",
+            "Khi Name server nhận được truy vấn tương tác, nó không cần trả lời ngay cho DNS client với",
+            "thông tin tốt nhất mà nó có được vào thời điểm đó",
+            "Khi Name server nhận được truy vấn tương tác, nó bắt buộc phải trả về kết quả tìm được hoặc",
+            "thông báo lỗi nếu như truy vấn này không phân giải được"
+        ],
+        "answer": 7
+    },
+    {
+        "id": 144,
+        "question": "Câu 89: Sau khi cài đặt và cấu hình dịch vụ DHCP server, một số máy tính đặt địa chỉ IP tĩnh rơi",
+        "options": [
+            "vào trong vùng địa chỉ cần cấp phát của DHCP. Như vậy, hệ thống mạng hiện tại có ảnh hưởng gì",
+            "không? Nếu có thì cách khắc phục thế nào?",
+            "Các máy tính đặt địa chỉ IP tĩnh có thể bị đụng địa chỉ IP với các máy nhận IP động. Do đó chúng",
+            "ta cần phải khai báo vùng loại trừ để loại bỏ các địa chỉ IP đã khai báo",
+            "Các máy tính đặt địa chỉ IP tĩnh sẽ không ảnh hưởng gì",
+            "Các máy tính đặt địa chỉ IP tĩnh không bị đụng địa chỉ IP với các máy nhận IP động. Do đó chúng",
+            "ta không cần phải khai báo vùng loại trừ để loại bỏ các địa chỉ IP đã khai báo",
+            "Các phương án trên đều sai"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 145,
+        "question": "Câu 90: Tài khoản tạo sẵn nào trên Windows cho phép người dùng truy cập vào các máy tính nếu",
+        "options": [
+            "họ không có mật mã riêng. Mặc định là tài khoản này không được sử dụng, nếu được sử dụng thì",
+            "nó bị giới hạn về quyền?",
+            "Administrator",
+            "User",
+            "Remote local user",
+            "Guest"
+        ],
+        "answer": 5
+    },
+    {
+        "id": 146,
+        "question": "Câu 91: Khi một người dùng nào đó đăng nhập vào mạng, Domain controller (DC) sẽ kiểm tra tính",
+        "options": [
+            "hợp lệ của Username và password họ nhập vào có chính xác và khớp với dữ liệu lưu trong máy",
+            "chủ hay không. Vậy DC đã cung cấp dịch vụ gì?",
+            "Dịch vụ thẩm định",
+            "Dịch vụ cấp phép",
+            "Dịch vụ DNS",
+            "Dịch vụ bảo mật"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 147,
+        "question": "Câu 92: Cùng một công ty nhưng đó là công ty cực lớn và cần nhiều người quản lý các vùng khác",
+        "options": [
+            "nhau để đảm bảo việc quản lý DNS một cách dễ dàng. Khi một hệ thống tên miền được chia nhỏ",
+            "ra để dễ quản lý được gọi làgì?",
+            "Các Domain",
+            "Các Domain tree",
+            "Các Zone",
+            "Không thể chia nhỏ"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 148,
+        "question": "Câu 93: Một DNS name space như Servertt.hubt.edu.vn còn được gọi là gì?",
+        "options": [
+            "FQND",
+            "QDFN",
+            "FFQD",
+            "FQDN"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 149,
+        "question": "Câu 94: Bạn có dự tính sử dụng hệ thống thư điện tử Exchange 2003 và sẽ sử dụng http,",
+        "options": [
+            "SMTP/POP3 để kết nối tới Exchange servers. Hãy lựa chọn các thành phần chỉ định của Windows",
+            "server 2003 được yêu cầu?",
+            "SMTP service",
+            "World Wide Web Service",
+            "NNTP service",
+            "Tất cả đều đúng"
+        ],
+        "answer": 5
+    },
+    {
+        "id": 150,
+        "question": "Câu 95: Tài khoản thực hiện cài đặt Exchange Server 2003 trên một máy Windows server 2003",
+        "options": [
+            "phải thuộc nhóm tài khoản nào dưới đây?",
+            "Domain Users",
+            "Domain name",
+            "Administrators",
+            "Local Administrators"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 151,
+        "question": "Câu 96: Một công ty A đang lập kế hoạch cài đặt MS ISA server 2006 và muốn có một vài chọn",
+        "options": [
+            "lọc để giới hạn sự truy cập của người dùng tới Internet. Bước đầu tiên nên làm gì khi cài đặt ISA",
+            "server 2006?",
+            "Cài đặt ISA server 2006",
+            "Thiết kế các quy tắc truy cập sẽ cho phép truy cập Internet",
+            "Tạo dựng một chính sách sử dụng Internet định nghĩa các đòi hỏi an toàn của tổ chức",
+            "Thiết kế một chiến lược xuất bản máy chủ (server Publishing)"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 152,
+        "question": "Câu 97: Hình ảnh mô tả mô hình ISA nào?",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 153,
+        "question": "Câu 98: Hình ảnh trên mô tả mô hình ISA nào?",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả đều đúng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 154,
+        "question": "Câu 99: Hình ảnh trên thể hiện mô hình ISA nào?",
+        "options": [
+            "Edge Firewall",
+            "3-Leg Perimeter",
+            "Front/Back Firewall",
+            "Tất cả đều đúng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 155,
+        "question": "Câu 100: Hãy cho biết ý nghĩa của hình ảnh trên?",
+        "options": [
+            "Máy ABC luôn nhận địa chỉ 192.168.0.19 từ server DHCP",
+            "Máy ABC có địa chỉ tĩnh là 192.168.0.19",
+            "Máy ABC luôn nhận địa chỉ lp động trừ địa chỉ 192.168.0.19",
+            "Máy ABC không thể đặt địa chỉ tĩnh là 192.168.0.19 trong mọi trường hợp"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 156,
+        "question": "Câu 101: Bạn hãy cho biết Domain mới được tạo ra dưới dạng nào sau đây khi chọn tùy chọn 1",
+        "options": [
+            "trong hình?",
+            "Tạo Domain đầu tiên trong một rừng mới",
+            "Tạo Domain dựa trên cây đã có sẵn",
+            "Tạo ra một cây Domain mới trong một rừng có sẵn",
+            "Không tạo được cây Domain"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 157,
+        "question": "Câu 102: Bạn hãy cho biết Domain mới được tạo ra dưới dạng nào sau đây khi chọn tùy chọn 2",
+        "options": [
+            "trong hình?",
+            "Tạo Domain đầu tiên trong một rừng mới",
+            "Tạo Domain dựa trên cây đã có sẵn",
+            "Tạo ra một cây Domain mới trong một rừng có sẵn",
+            "Không tạo được cây Domain"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 158,
+        "question": "Câu 103: Bạn hãy cho biết Domain mới được tạo ra dưới dạng nào sau đây khi chọn tùy chọn 3",
+        "options": [
+            "trong hình?",
+            "Tạo Domain đầu tiên trong một rừng mới",
+            "Tạo Domain dựa trên cây đã có sẵn",
+            "Tạo ra một cây Domain mới trong một rừng có sẵn",
+            "Không tạo được cây Domain"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 159,
+        "question": "Câu 104: Hãy cho biết biểu tượng máy tính bị chéo đỏ cho biết Card mạng đang ở trạng thái nào",
+        "options": [
+            "sau đây?",
+            "Card mạng đang nhận IP",
+            "Card mạng không nhận được IP",
+            "Card mạng bị trùng IP với một card mạng khác",
+            "Card mạng không được gắn cáp"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 160,
+        "question": "Câu 105: Khi cài đặt dịch vụ AD. Ta chọn tùy chọn 1 trong hình, thì hệ điều hành nào được sử",
+        "options": [
+            "dụng?",
+            "Window 2000 server và window 2003 server",
+            "Window XP và window 2003 server",
+            "Những hệ điều hành trước win 2000 server",
+            "Window NT"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 161,
+        "question": "Câu 106: Khi cài đặt dịch vụ AD. Ta chọn tùy chọn 2 trong hình, thì hệ điều hành nào được sử",
+        "options": [
+            "dụng?",
+            "Window 2000 server và window 2003 server",
+            "Window XP và window 2003 server",
+            "Những hệ điều hành trước win 2000 server",
+            "Window NT"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 162,
+        "question": "Câu 107: Hãy cho biết ý nghĩa của hình ảnh trên trong quá trình cấu hình dịch vụ DHCP?",
+        "options": [
+            "Client nhận được Ip và Subnet mask",
+            "Client nhận được Default getway",
+            "DHCP không được cấu hình",
+            "Client nhận được địa chỉ DNS"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 163,
+        "question": "Câu 108: Mô hình ISA nào có độ bảo mật kém nhất trong các mô hình dưới đây?",
+        "options": [
+            "Edge Firewall",
+            "Front/Back Firewall",
+            "3-Leg Perimeter",
+            "Tất cả đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 164,
+        "question": "Câu 109: Thông số 1 trong hình có ý nghĩa là gì trong quá trình cấu hình dịch vụ DHCP?",
+        "options": [
+            "Tên máy tính được phép sử dụng 1 địa chỉ IP cố định trên mạng",
+            "Tên máy chủ DHCP cấp địa chỉ IP động cho toàn mạng",
+            "Tên client đã được cấu hình địa chỉ IP tĩnh từ trước do người quản trị cài đặt",
+            "Các phương án đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 165,
+        "question": "Câu 110: Thông số 3 trong hình có ý nghĩa gìtrong quá trình cấu hình dịch vụ DHCP?",
+        "options": [
+            "Địa chỉ vật lý của một máy tính",
+            "Tên máy tính cho người dùng đặt ngẫu nhiên",
+            "Số ký tự của thông số trong chip của máy tính",
+            "Các phương án đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 166,
+        "question": "Câu 111: Thông số 2 trong hình có ý nghĩa gìtrong quá trình cấu hình dịch vụ DHCP?",
+        "options": [
+            "Địa chỉ IP chỉ dành riêng cho May ABC",
+            "Địa chỉ IP của máy chủ DHCP",
+            "Địa chỉ Ip tĩnh của May ABC đã được cài đặt, không thể cấp phát cho máy khác",
+            "Địa chỉ Ip có thể cấp phát cho các máy trong mạng trừ May ABC"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 167,
+        "question": "Câu 112: Hãy cho biết trong quá trình cấu hình dịch vụ DHCP ta chọn tùy chọn Yes, I want to",
+        "options": [
+            "configure these options now có tác dụng gì?",
+            "Đồng ý lưu toàn bộ thông tin cấu hình vào máy tính và thoát khỏi quá trình cài đặt",
+            "Đồng ý tiếp tục khai báo các lựa chọn cơ bản trong quá trình cấu hình DHCP",
+            "DHCP không được cấu hình",
+            "Đồng ý xóa hoàn toàn các cài đặt trong quá trình cấu hình DHCP"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 168,
+        "question": "Câu 113: Để xem địa chỉ MAC của một PC, chúng ta dùng lệnh nào?",
+        "options": [
+            "Ipconfig/renew",
+            "Ipconfig/all",
+            "Ipconfig/release",
+            "Ping"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 169,
+        "question": "Câu 114: Chức năng của Group Policy?",
+        "options": [
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng. Giới hạn những ứng",
+            "dụng mà người dùng được phép thi hành. Kiểm soát các thiết lập hệ thống. Thiết lập các kịch",
+            "bản đăng nhập, thoát, khởi động và tắt máy. Đơn giản hóa và hạn chế các chương trình. Hạn chế",
+            "tổng quát màn hình của người dùng.",
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng. Giới hạn những ứng",
+            "dụng mà người dùng được phép thi hành. Kiểm soát các thiết lập hệ thống.",
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng. Giới hạn những ứng",
+            "dụng mà người dùng được phép thi hành. Kiểm soát các thiết lập hệ thống. Thiết lập các kịch bản",
+            "đăng nhập, thoát, khởi động và tắt máy. Đơn giản hóa và hạn chế các chương trình.",
+            "Triển khai phần mềm ứng dụng. Gán các quyền hệ thống cho người dùng. Giới hạn những ứng",
+            "dụng mà người dùng được phép thi hành. Kiểm soát các thiết lập hệ thống. Thiết lập các kịch bản",
+            "đăng nhập, thoát, khởi động và tắt máy. Đơn giản hóa và hạn chế các chương trình. Hạn chế tổng",
+            "quát màn hình của người dùng. Hạn chế hệ thống."
+        ],
+        "answer": 0
+    },
+    {
+        "id": 170,
+        "question": "Câu 115: Chọn câu sai, phân loại Domain Name Server gồm có?",
+        "options": [
+            "Primary Name Server",
+            "Secondary Name Server",
+            "Cachinh Name Server",
+            "Address Name Server"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 171,
+        "question": "Câu 116: Có mấy loại tài khoản người dùng?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 172,
+        "question": "Câu 117: Có mấy loại tài khoản nhóm?",
+        "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 173,
+        "question": "Câu 118: Tài khoản người dùng cục bộ được quản lý bằng công cụ?",
+        "options": [
+            "Computer Management COMPMGMT.MSC",
+            "Active Directory Users and Computer DSA.MSC",
+            "Security Accounts Manager SAM",
+            "Domain Controller"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 174,
+        "question": "Câu 119: Tài khoản người dùng miền được quản lý bằng công cụ?",
+        "options": [
+            "Computer Management COMPMGMT.MSC",
+            "Active Directory Users and Computer DSA.MSC",
+            "Security Accounts Manager SAM",
+            "Domain Controller"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 175,
+        "question": "Câu 120: Mail Server là?",
+        "options": [
+            "Chứa mailbox của người dùng.",
+            "Những chương trình hỗ trợ chức năng đọc và soạn thảo thư",
+            "Máy giữ vai trò máy chủ mail chính trong hệ thống mạng",
+            "Máy kết nối giữa các mạng dùng các giao thức truyền thông khác nhau hoặc kết nối các mạng",
+            "khác nhau dùng chung giao thức.",
+            "Phần 3 ( 70 câu) :"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 176,
+        "question": "Câu 1: Để nâng cao bảo mật trong mạng bạn thực hiện chính sách Maximum Password Age là 7",
+        "options": [
+            "ngày. Chính sách này sẽ yêu cầu người sử dụng phải đổi mật khẩu hàng tuần. Tuy nhiên sau một",
+            "thời gian bạn nhận thấy có một vài người sử dụng sau khi đổi sang mật khẩu mới lại đôỉ ngay về",
+            "mật khẩu cũ. Bạn sẽ dụng chính sách nào dưới đây để tránh tình trạng này",
+            "Mini Password Age",
+            "Store Passwords Using Reversible Encryption",
+            "Enforce password history",
+            "Maximum Password Age"
+        ],
+        "answer": 5
+    },
+    {
+        "id": 177,
+        "question": "Câu 2: Địa chỉ IP v4 được hiểu thế nào?",
+        "options": [
+            "Là một dãy gồm 4 nhóm số, mỗi nhóm có giá trị 1 bit dùng để định danh địa chỉ máy tính trong một",
+            "mạng nào đó",
+            "là một dãy gồm 6 nhóm số, mỗi nhóm có giá trị 2 byte dùng để định danh địa chỉ máy tính trong",
+            "một mạng nào đó",
+            "là một dãy gồm 4 nhóm số, mỗi nhóm có giá trị 1 byte dùng để định danh địa chỉ máy tính trong",
+            "một mạng nào đó",
+            "là một dãy gồm 6 nhóm số, mỗi nhóm có giá trị 1 byte dùng để định danh địa chỉ máy tính trong",
+            "một mạng nào đó"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 178,
+        "question": "Câu 3: Địa chỉ IP được cấp phát thế nào?",
+        "options": [
+            "Do người dùng tự cài đặt",
+            "Do máy chủ tự động cấp phát",
+            "Các phương án trên đều đúng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 179,
+        "question": "Câu 4: IIS 6.0 cung cấp những cộng cụ gì để hỗ trợ và quản lý Website?",
+        "options": [
+            "IIS manager",
+            "Remote Administration (HTML) Tool",
+            "Command–line administration scipts",
+            "Tất cả các đều đúng"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 180,
+        "question": "Câu 5: Server (máy chủ) là gì?",
+        "options": [
+            "Là một máy tính dùng để cung cấp dịch vụ WEB",
+            "Là một máy tính dùng để cung cấp dịch vụ tên miền",
+            "là một máy tính dùng để cung cấp các thông tin dịch vụ mà người quản trị cài đặt trên đó",
+            "Là một máy tính dùng để quản trị mạng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 181,
+        "question": "Câu 6: HTTP viết tắt của cụm từ nào sau đây?",
+        "options": [
+            "Hexa Transfer Protocol",
+            "Hypertext Transfer Program",
+            "Hypertext Transfer Protocol",
+            "Header Transfer Protocol"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 182,
+        "question": "Câu 7: Hệ điều hành máy chủ là gì?",
+        "options": [
+            "Là phần mềm đóng vai trò như là một môi trường trên đó người quản trị có thể cài đặt thêm các",
+            "phần mềm ứng dụng theo yêu cầu",
+            "Là một phần mềm quản trị nội dung Web và các tài nguyên như email hay chia sẻ ứng dụng",
+            "Là phần cứng đóng vai trò như là một môi trường trên đó người quản trị có thể cài đặt thêm các",
+            "phần mềm ứng dụng theo yêu cầu",
+            "Là một chương trình ứng dụng hỗ trợ soạn thảo van bản và in ấn"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 183,
+        "question": "Câu 8: DNS name space quy định tối đa bao nhiêu ký tự?",
+        "options": [
+            "255",
+            "63",
+            "256",
+            "60"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 184,
+        "question": "Câu 9: Subdomain (tên miền con) là gì?",
+        "options": [
+            "Không có tên miền con",
+            "Là tên một máy tính trong workgroup",
+            "Là tên đặt theo tên miền chính nhằm chia nhỏ tên miền chính",
+            "Tên miền con được xem như là một tên miền chính"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 185,
+        "question": "Câu 10: ICANN viết tắt là gì?",
+        "options": [
+            "International Corporation for Assigned Names and Numbers",
+            "Internet Corporate for Assigned Names and Nations",
+            "Internet Corporation for Assigned Names and Numbers",
+            "Internet Corporate for Assigned Names and Numbers"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 186,
+        "question": "Câu 11: Máy chủ Web là gì?",
+        "options": [
+            "là một máy tính trong đó cài các hệ điều hành dòng server và được cài đặt các phần mềm xử lý",
+            "yêu cầu truy cập dịch vụ Web",
+            "là một máy tính trong đó cài các hệ điều hành Window XP và được cài đặt các phần mềm xử lý",
+            "yêu cầu truy cập dịch vụ Web",
+            "là một máy tính trong đó cài các hệ điều hành Window và được cài đặt các phần mềm xử lý yêu",
+            "cầu truy cập dịch vụ Web",
+            "là một máy tính trong đó cài các hệ điều hành Unix được cài đặt các phần mềm xử lý yêu cầu truy",
+            "cập dịch vụ Web"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 187,
+        "question": "Câu 12: Các đối tượng (Object) lưu trữ trong Active directory gồm?",
+        "options": [
+            "User, Printers",
+            "Server, Computer",
+            "Tất cả đều đúng",
+            "Database, Groups"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 188,
+        "question": "Câu 13: Chọn phát biểu đúng về Forest trong cấu trúc AD (Active directory)?",
+        "options": [
+            "Forest gồm một nhóm hay tổ chức phân cấp của nhiều cây domain độc lập hoàn toàn",
+            "Forest tồn tại trong cấu trúc vật lý của AD",
+            "Forest là một đối tượng trong OU",
+            "Tất cả đều đúng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 189,
+        "question": "Câu 14: Domain name (tên miền) là gì?",
+        "options": [
+            "Là một tên định danh trên mạng Internet dùng để thay thế cho một địa chỉ lp của một máy chủ",
+            "nào đó",
+            "Là một tên định danh trên mạng Internet dùng để phân chia thành nhiều lớp mạng con",
+            "Là tên một máy trạm",
+            "là tên máy tính do người dùng đặt tuỳ ý"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 190,
+        "question": "Câu 15: Phiên bản Web Edition thuộc hệ điều hành nào sau đây?",
+        "options": [
+            "Window XP",
+            "Unix",
+            "Window server 2003",
+            "Tất cả các phương án trên"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 191,
+        "question": "Câu 16: Mục đích chính của việc đăng nhập (logging) vào AD (active directory) của một user",
+        "options": [
+            "Account?",
+            "Để truy nhập Domain Controller",
+            "Để truy nhập các dịch vụ mạng",
+            "Để truy nhập file trong máy tính cục bộ",
+            "Để duy trì bảo mật cục bộ"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 192,
+        "question": "Câu 17: Bạn phải hoàn thành những tác vụ gì trước khi nâng cấp một máy chủ Domain controller?",
+        "options": [
+            "Cấu hình địa chỉ IP động và cài đặt DNS",
+            "Cấu hình địa chỉ IP tĩnh và cài đặt DNS",
+            "Cài đặt dịch vụ DHCP và DNS",
+            "Cấu hình địa chỉ IP tĩnh và cài đặt DHCP"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 193,
+        "question": "Câu 18: OU trong cấu trúc của AD (active directory) là viết tắt của?",
+        "options": [
+            "Organizational Unit",
+            "Object Unkhown",
+            "Object Unit",
+            "Organizational Unique"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 194,
+        "question": "Câu 19: Chọn một phát biểu sai về AD(Active Directory)?",
+        "options": [
+            "AD có thể lưu trữ phân bố trên nhiều máy",
+            "Thông tin trong AD được sử dụng cho việc quản lý và xử lý các tài nguyên trên mạng",
+            "Cấu trúc logic của AD gồm nhiều Site nối với nhau",
+            "Cấu trúc logic hoàn toàn khác với cấu trúc vật lý của AD"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 195,
+        "question": "Câu 20: Phần mềm Web server là gì?",
+        "options": [
+            "Là một phần mềm chia sẻ ứng dụng Web",
+            "Là một hệ điều hành quản lý quá trình duyệt Web và dịch vụ Email",
+            "Là một phần mềm đóng vai trò xử lý các yêu cầu duyệt Web và các dịch vụ trên Internet từ phía",
+            "người dùng",
+            "Tất cả đều đúng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 196,
+        "question": "Câu 21: Với hình vẽ sau bạn hãy cho biết máy tính của bạn đang hoạt động trong môi trường nào?",
+        "options": [
+            "Môi trường Domain",
+            "Môi trường Workgroup",
+            "Môi trường là một Domain controller",
+            "Môi trường là một máy cấp phát địa chỉ IP"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 197,
+        "question": "Câu 22: Bạn hãy cho biết 24 dưới có ý nghĩa như thế nào?",
+        "options": [
+            "Số máy tối đa trong mạng có thể nhận được địa chỉ IP",
+            "Địa chỉ cuối cùng trong vùng cấp lp động",
+            "Số Bit thuộc vùng mạng",
+            "Số bit thuộc vùng Host"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 198,
+        "question": "Câu 23: Chọn đáp án đúng cho ý nghĩa của hình ảnh trên trong các bước cấu hình DHCP?",
+        "options": [
+            "Server sẽ cấp địa chỉ từ 172.29.1.100 đến172.29.1.200",
+            "Server sẽ không cấp địa chỉ từ 172.29.1.100 đến172.29.1.200",
+            "Server sẽ cấp địa chỉ theo lớp địa chỉ 172.29.1.0",
+            "Server không được cài đặt dịch vụ DHCP"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 199,
+        "question": "Câu 24: Để đăng nhập một máy con vào một máy Domain Controller bạn phải đảm bảo những yêu",
+        "options": [
+            "cầu nào sau đây?",
+            "Khai báo IP DNS",
+            "Tất cả các đáp án đều đúng",
+            "Thay đổi môi trường Workgroup thành Domain",
+            "Tất cả các đáp án đều sai"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 200,
+        "question": "Câu 25: Dịch vụ mạng nào sau đây có thể đảm bảo cho máy tính của bạn nhận được IP, Default",
+        "options": [
+            "gateway, subnet mask, DNS . . .?",
+            "DHCP",
+            "DNS",
+            "IIS",
+            "FTP"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 201,
+        "question": "Câu 26: Khi cài đặt AD, Password trên đặt trong trường hợp nào sau đây?",
+        "options": [
+            "Password đặt cho user adminitrator",
+            "Password đặt cho hệ thống khởi động ở chế độ safe mode",
+            "Password đặt cho hệ thống khởi động ở chế độ Directory service restore mode.",
+            "Tất cả các đáp án trên đều sai"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 202,
+        "question": "Câu 27: Để đảm bảo cho việc quản lý một cách dễ dàng và thuận tiện thì người quản trị mạng phải",
+        "options": [
+            "tạo ra các user như thế nào?",
+            "Tạo ra một Organiztional Units và tạo các user trong đó",
+            "Tạo ra một group riêng và tạo các user vào group đó",
+            "Tạo ra các user và phân quyền đặc trưng cho các user đó",
+            "Tạo ra các user và gán cho các user vào nhóm Administrator"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 203,
+        "question": "Câu 28: Hãy cho biết ý nghĩa của hình ảnh trên?",
+        "options": [
+            "Vùng địa chỉ không được cấp phát bởi DHCP server",
+            "Vùng địa chỉ được ưu tiên khi cấp phát",
+            "Vùng địa chỉ từ 172.29.14.100 đến 172.29.14.110 không có trong danh sách địa chỉ IP của DHCP",
+            "server"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 204,
+        "question": "Câu 29: Tại công ty A, có hệ thống mạng Workgroup với 60 máy, dữ liệu hiện tại của công ty được",
+        "options": [
+            "lưu trữ phân tán tại mỗi PC .Nhu cầu của công ty muốn quản lý hệ thống mạng tập trung với mọi",
+            "thông tin, dữ liệu, tài nguyên ... Công ty sẽ phải làm gì để có thể triển khai hệ thống mạng theo",
+            "yêu cầu trên?",
+            "Chọn một Server chuyên dụng và cài đặt Win server 2003",
+            "Cài đặt dịch vụ Active Directory cho server",
+            "Gia nhập hệ thống client vào domain",
+            "Các đáp án đều đúng"
+        ],
+        "answer": 6
+    },
+    {
+        "id": 205,
+        "question": "Câu 30: Các phiên bản Windows Server sau đây, phiên bản nào không có dịch vụ Active",
+        "options": [
+            "Directory?",
+            "MS Windows Server 2003 Web Edition",
+            "MS Windows Server 2003 Standard",
+            "MS Windows Server 2003 Enterprise",
+            "MS Windows Server 2003 Data Center"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 206,
+        "question": "Câu 31: Cấu hình mặc định khi chúng ta thực hiện các policy là?",
+        "options": [
+            "Not Configured",
+            "Disabled",
+            "Default Configured",
+            "Enabled"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 207,
+        "question": "Câu 32: Trên máy tính sử dụng Window 2000 Pro, bạn tạo ra phân vùng D: sử dụng file hệ thống",
+        "options": [
+            "FAT32, sau một thời gian sử dụng để tăng tính bảo mật, bạn quyết định chuyển phân vùng này",
+            "thành NTFS. Ban sẽ dùng lệnh nào?",
+            "Convert D:/FS:NTFS",
+            "Convert D:/FS-NTFS",
+            "Convert D:/FS/NTFS",
+            "Convert D:/NTFS"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 208,
+        "question": "Câu 33: Bạn là quản trị mạng cho một công ty A, công ty bạn muốn triển khai 2 NetID khác nhau",
+        "options": [
+            "cho hai phòng ban, bạn làm thế nào để trên mạng không bị trùng IP và tiết kiệm công sức nhất",
+            "cho người quản trị?",
+            "Sử dụng Ip tĩnh trên mỗi nhánh mạng",
+            "Cài đặt và cấu hình DHCP server trên mỗi nhánh mạng",
+            "Một nhánh mạng dùng DHCP server, nhánh còn lại sử dung IP tĩnh",
+            "Cấu hình DHCP server và DNS server"
+        ],
+        "answer": 3
+    },
+    {
+        "id": 209,
+        "question": "Câu 34: Tại hệ thống mạng của công ty A đã cài đặt và cấu hình DHCP server. Công ty hiện triển",
+        "options": [
+            "khai thêm một vài server và muốn giành riêng một số địa chỉ IP cho các server này, bạn sẽ là gì để",
+            "thực hiện việc cấp IP cho các server mới như yêu cầu?",
+            "Xóa và tạo lại Scope",
+            "Trong DHCP server không cho phép bổ sung",
+            "Trong DHCP server chọn Addess Pool",
+            "Trong DHCP server chọn DHCP Reservation"
+        ],
+        "answer": 5
+    },
+    {
+        "id": 210,
+        "question": "Câu 35: Dịch vụ nào sau đây cần phải cài đặt khi cài đặt Mail Exchange Server 2003 trên các Mail",
+        "options": [
+            "server?",
+            "ASP.NET, IIS",
+            "ASP.NET, IIS, SMTP, NNTP",
+            "ASP.NET, IIS, SMTP, NNTP, FTP",
+            "Không yêu cầu dịch vụ nào"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 211,
+        "question": "Câu 36: Tổ chức IETF viết tắt là?",
+        "options": [
+            "Internet Engineering Task Force",
+            "International Engineering Task Force",
+            "Internet Engineering Task Form",
+            "Internet Electric Task Force"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 212,
+        "question": "Câu 37: Trước khi cài đặt DNS hay DHCP cần phải đảm bảo vấn đề nào sau đây?",
+        "options": [
+            "Máy được cài đặt phải đảm bảo là một máy điều khiển vùng",
+            "Máy được cài đặt phải đảm bảo nằm trong Domain của một máy điều khiển vùng",
+            "Máy được cài đặt phải đảm bảo cấu hình IP",
+            "Máy được cài đặt phải đảm bảo không cài dịch vụ khác trên máy DNS hay máy DHCP"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 213,
+        "question": "Câu 38: Phần nào dưới đây không phải là một dịch vụ mạng?",
+        "options": [
+            "File",
+            "In ấn",
+            "Remote Desktop",
+            "cơ sở dữ liệu"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 214,
+        "question": "Câu 39: Giao thức truyền mail trên Window 2003 server?",
+        "options": [
+            "SMTP và POP 3",
+            "SMTP",
+            "FTP",
+            "H TTP và SMTP"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 215,
+        "question": "Câu 40: Sau bao nhiêu thời gian thuê thì client gửi tín hiệu DHCP Request?",
+        "options": [
+            "87.5%",
+            "100%",
+            "80%",
+            "50%"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 216,
+        "question": "Câu 41: Địa chỉ IP 172.28.146.2 là địa chỉ của server nào?",
+        "options": [
+            "Server DNS",
+            "Mail Server",
+            "Server FTP",
+            "Server DHCP"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 217,
+        "question": "Câu 42: Để cấu hình cho client nhận địa chỉ IP động ta chọn tùy chọn nào trong hình trên?",
+        "options": [
+            "1",
+            "3",
+            "2",
+            "Không thể cấu hình IP động"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 218,
+        "question": "Câu 43: Để cấu hình cho client nhận địa chỉ IP tĩnh ta chọn tùy chọn nào trong hình trên?",
+        "options": [
+            "1",
+            "3",
+            "2",
+            "Không thể cấu hình IP tĩnh"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 219,
+        "question": "Câu 44: Để cấu hình địa chỉ DNS server trên client ta chọn tùy chọn nào trong hình trên?",
+        "options": [
+            "1",
+            "3",
+            "2",
+            "Tất cả đều sai"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 220,
+        "question": "Câu 45: Khi cài đặt cấu hình Web server để chỉ định địa chỉ sử dụng cho Website trong mục 1 nếu",
+        "options": [
+            "ta nhập 172.18.100.2 có nghĩa là gì?",
+            "HTTP không thể hoạt động trên địa chỉ 172.18.100.2 của server mà bạn đang cấu hình",
+            "HTTP được hoạt động trên địa chỉ IP của server là 172.18.100.2",
+            "Chưa khai báo địa chỉ server",
+            "Địa chỉ của Client khi tham gia truy cập tới Web server"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 221,
+        "question": "Câu 46: Khi cài đặt cấu hình Web server mục 2 trong hình có tác dụng làm gì?",
+        "options": [
+            "Chỉ định cổng hoạt động cho dịch vụ",
+            "Chỉ định số máy client có thể truy cập tới Web server",
+            "Chỉ định số Web server có trong mạng",
+            "Các phương án đều sai"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 222,
+        "question": "Câu 47: Khi cài đặt cấu hình Web server, khi nào thì ta không cần cài đặt thông số cho mục 3",
+        "options": [
+            "trong hình?",
+            "Khi ta tổ chức 1 Website tương ứng với 1 địa chỉ IP",
+            "Khi ta tổ chức nhiều Website tương ứng với 1 địa chỉ IP",
+            "Khi ta tổ chức 1 Website tương ứng với nhiều địa chỉ IP",
+            "Các phương án đều đúng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 223,
+        "question": "Câu 48: Khi cài đặt cấu hình Web server, khi nào thì ta cần cài đặt thông số (Ví dụ:",
+        "options": [
+            "www.hubt.edu.vn) cho mục 3 trong hình?",
+            "Khi ta tổ chức 1 Website tương ứng với 1 địa chỉ IP",
+            "Khi ta tổ chức nhiều Website cùng dùng chung 1 địa chỉ IP",
+            "Khi ta tổ chức 1 Website tương ứng với nhiều địa chỉ IP",
+            "Các phương án đều đúng"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 224,
+        "question": "Câu 49: Hình ảnh trên là?",
+        "options": [
+            "Cấu trúc logic của Active Directory",
+            "Cấu trúc vật lý của Active Directory",
+            "Mô hình dịch vụ DNS",
+            "Mô hình dịch vụ DHCP"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 225,
+        "question": "Câu 50: Tạo tài khoản đăng nhập trên Window server 2003 có thể tối đa bao nhiêu ký tự?",
+        "options": [
+            "104",
+            "20",
+            "100",
+            "255"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 226,
+        "question": "Câu 51: Giao thức HTTP sử dụng Port bao nhiêu?",
+        "options": [
+            "443",
+            "80",
+            "8080",
+            "21"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 227,
+        "question": "Câu 52: DNS nhận nhiệm vụ gì?",
+        "options": [
+            "Phân giải IP thành tên miền và tên miền thành IP",
+            "Phân giải IP thành tên miền",
+            "Phân giải tên miền thành IP",
+            "Là máy điều khiển vùng"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 228,
+        "question": "Câu 53: Trên Domain, bạn cấu hình Password Policy đặt thông số Minimum Password Age là 1",
+        "options": [
+            "ngày. Hãy chọn đáp án đúng đối với người sử dụng thông thường trong Domain này?",
+            "Người sử dụng sau khi thay đổi mật khẩu phải đợi một ngày sau mới thay đổi mật khẩu lần nữa",
+            "Người sử dụng có thể thay đổi mật khẩu ngay tức khắc",
+            "Sau một ngày người sử dụng này sẽ nhận được thông báo Mật khẩu của bạn đã hết hạn",
+            "Các đáp án đều sai"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 229,
+        "question": "Câu 54: Có thể áp dụng chính sách nhóm (group policy) trực tiếp cho những đối tượng nào sau",
+        "options": [
+            "đây?",
+            "OU",
+            "Domain",
+            "Group",
+            "Các đáp án đều đúng"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 230,
+        "question": "Câu 55: ISP viết tắt của?",
+        "options": [
+            "Internet Service Providers",
+            "Internet Service Promotion",
+            "Internet Service Protocol",
+            "International Service Providers"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 231,
+        "question": "Câu 56: Windows 2003 server hỗ trợ bộ giao thức nào?",
+        "options": [
+            "Các đáp án đều đúng",
+            "Apple Talk",
+            "IPX/SPX",
+            "TCP/IP"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 232,
+        "question": "Câu 57: Windows Server 2003 có thêm những chức năng nào so với các hệ điều hành Window",
+        "options": [
+            "thông thường",
+            "Web server",
+            "Application server",
+            "File server",
+            "Các đáp án đều đúng"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 233,
+        "question": "Câu 58: Sử dụng công cụ MMC trong Window 2003 server có tác dụng lớn là gì?",
+        "options": [
+            "Quản trị tập trung từ máy tính",
+            "Cấu hình dịch vụ Web",
+            "Quản lý phân tán tài nguyên các máy client",
+            "Cấu hình dịch vụ DNS"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 234,
+        "question": "Câu 59: Công cụ nào được sử ụng để kích hoạt Remote Desktop trên một máy chủ?",
+        "options": [
+            "System Properties",
+            "Terminal Services Licensing",
+            "Services Manager",
+            "Terminal Services Configuration"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 235,
+        "question": "Câu 60: Một máy tính khi bắt đầu tham gia vào mạng thì đã tồn tại địa chỉ gì?",
+        "options": [
+            "Địa chỉ vật lý",
+            "Địa chỉ IP",
+            "Địa chỉ IP và vật lý",
+            "không có địa chỉ nào"
+        ],
+        "answer": 0
+    },
+    {
+        "id": 236,
+        "question": "Câu 61: Công ty của bạn kết nối Internet. Bạn mở cửa sổ trình duyệt trên máy để truy nhập vào",
+        "options": [
+            "một trong Web trên Internet nhưng thông báo lỗi. Bạn chạy lệnh Ipconfig và nhận được thông báo",
+            "Media disconnected và cũng không thể thực hiện được lệnh Ping tới bất kỳ một địa chỉ nào khác.",
+            "Nguyên nhân nào gây ra trục trặc này?",
+            "Máy chủ DHCP",
+            "Card mạng",
+            "Máy chủ Web",
+            "Máy chủ DNS"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 237,
+        "question": "Câu 62: Bạn đang quản trị mạng tại một công ty. Công ty này đang sử dụng một server với dịch",
+        "options": [
+            "vụ Proxy để chia sẻ quyền truy cập Internet cho các máy trong công ty. Bạn cần triển khai một",
+            "tường lửa nào để cung cấp một kết nối an toàn giữa mạng bên trong và Internet",
+            "Packet filtering",
+            "Stateful filtering",
+            "Intrusion detection",
+            "Application gateway"
+        ],
+        "answer": 5
+    },
+    {
+        "id": 238,
+        "question": "Câu 63: Khi cài đặt cấu hình Web server để chỉ định địa chỉ sử dụng cho Wesite trong mục Enter",
+        "options": [
+            "the IP address to use for this Website, nếu ta chỉ định all Unassigned có nghĩa là gì?",
+            "HTTP không thể hoạt động trên địa chỉ của server mà bạn đang cấu hình",
+            "HTTP được hoạt động trên tất cả các địa chỉ của server",
+            "Chưa khai báo địa chỉ server",
+            "Mặc định không cần chỉ định"
+        ],
+        "answer": 2
+    },
+    {
+        "id": 239,
+        "question": "Câu 64: Khi tiến hành cài đặt dịch vụ Active Directory, muốn nâng cấp thành Domain Controller để",
+        "options": [
+            "quản lý một miền con của một một Domain đã có sẵn thì sẽ chọn mục nào?",
+            "Domain in a new forest",
+            "Domain tree in an existing forest",
+            "Tất cả đều đúng",
+            "Child domain in an existing domain tree"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 240,
+        "question": "Câu 65: Để xây dựng thêm một Server đảm nhiệm cùng nhiệm vụ với Domain Controller Server đã",
+        "options": [
+            "có trong hệ thống mạng, về việc quản lý tài nguyên, tài khoản và chính sách hệ thống. Bạn cần",
+            "xây dựng Server nàocho hệ thống mạng của mình?",
+            "Child Domain Controller server",
+            "Sub Domain Controller server",
+            "Backup Domain Controller server",
+            "Domain Controller server."
+        ],
+        "answer": 5
+    },
+    {
+        "id": 241,
+        "question": "Câu 66: Cấu hình DHCP như trong hình. Hãy cho biết máy nhận IP động sẽ nhận địa chỉ nào sau",
+        "options": [
+            "đây?",
+            "Default Gateway",
+            "IP Address",
+            "Subnet mask",
+            "Preferred DNS server"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 242,
+        "question": "Câu 67: Hãy chọn phát biểu đúng khi nói về quá trình cài đặt Window Server 2003?",
+        "options": [
+            "Trình cài đặt có thể được nạp bằng cách khởi động từ đĩa CD",
+            "Trình cài đặt yêu cầu mật khẩu của tài khoản Administrator không là trống để đáp ứng các yêu",
+            "cầu về tính phức tạp",
+            "Trình cài đặt yêu cầu bạn phải kích hoạt bản quyền sản phẩm trước khi cài đặt hệ điều hành",
+            "Tất cả đều đúng"
+        ],
+        "answer": 4
+    },
+    {
+        "id": 243,
+        "question": "Câu 68: Tạo tên tài khoản đăng nhập trên Window 2000/XP có thể tối đa bao nhiêu ký tự?",
+        "options": [
+            "104",
+            "20",
+            "105",
+            "255"
+        ],
+        "answer": 1
+    },
+    {
+        "id": 244,
+        "question": "Câu 69: Mail Client là?",
+        "options": [
+            "máy kết nối giữa các mạng dùng các giao thức truyền thông khác nhau hoặc kết nối các mạng",
+            "khác nhau dùng chung giao thức",
+            "máy giữ vai trò máy chủ Mail chính trong hệ thống mạng.",
+            "Chứa mailbox của người dùng",
+            "Chương trình hỗ trợ chức năng đọc và soạn thảo thư."
+        ],
+        "answer": 4
+    },
+    {
+        "id": 245,
+        "question": "Câu 70: Mail Gateway là?",
+        "options": [
+            "máy kết nối giữa các mạng dùng các giao thức truyền thông khác nhau hoặc kết nối các mạng",
+            "khác nhau dùng chung giao thức",
+            "máy giữ vai trò máy chủ Mail chính trong hệ thống mạng.",
+            "Chứa mailbox của người dùng",
+            "Chương trình hỗ trợ chức năng đọc và soạn thảo thư."
+        ],
+        "answer": 0
+    }
+]
