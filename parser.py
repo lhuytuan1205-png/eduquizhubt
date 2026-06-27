@@ -3,7 +3,7 @@ import pdfplumber
 import re
 import json
 
-PDF_FILE = r"uploads/uploads/Hệ hỗ trợ quyết định HUBT (2TC) - Full 2026.pdff"
+PDF_FILE = r"uploads/Hệ hỗ trợ quyết định HUBT (2TC) - Full 2026.pdf"
 OUTPUT_FILE = "static/data/HHTQD.json"
 
 
@@ -53,19 +53,27 @@ def read_pdf():
             if not page_text:
                 continue
 
-            for line in page_text.split("\n"):
+            lines = page_text.split("\n")
+
+            for i,line in enumerate(lines):
 
                 line = clean_line(line)
 
-                if line:
-                    text.append(line)
+                if not line:
+                    continue
+
+                text.append(line)
 
     return "\n".join(text)
+def normalize_text(text):
 
+    text = re.sub(r"\s+", " ", text)
+
+    return text.strip()
 
 def split_blocks(text):
 
-    pattern = r"(Câu\s+\d+\s+\(Một đáp án\))"
+    pattern = r"(Câu\s+\d+\s*\(.*?\))"
 
     parts = re.split(pattern, text)
 
@@ -83,151 +91,114 @@ def split_blocks(text):
         i += 2
 
     return blocks
+def merge_broken_lines(lines):
 
+    merged = []
+    current = ""
 
-def parse_block(block):
-
-    lines = [x.strip() for x in block.split("\n") if x.strip()]
-
-    if len(lines) < 3:
-        return None
-
-    # -----------------------
-    # Lấy số câu
-    # -----------------------
-
-    m = re.search(r"Câu\s+(\d+)", lines[0], re.I)
-
-    if not m:
-        return None
-
-    qid = int(m.group(1))
-
-    body = "\n".join(lines[1:])
-
-    # chuẩn hóa
-    body = body.replace("*A.", "\n*A.")
-    body = body.replace(" A.", "\nA.")
-    body = body.replace(" B.", "\nB.")
-    body = body.replace(" C.", "\nC.")
-    body = body.replace(" D.", "\nD.")
-
-    body = body.replace(" A)", "\nA)")
-    body = body.replace(" B)", "\nB)")
-    body = body.replace(" C)", "\nC)")
-    body = body.replace(" D)", "\nD)")
-
-    lines = [x.strip() for x in body.split("\n") if x.strip()]
-
-    # =====================================================
-    # TÌM DẠNG A B C D
-    # =====================================================
-
-    abc_idx = None
-
-    for i, line in enumerate(lines):
+    for line in lines:
 
         test = line.lstrip("*").strip()
 
-        if re.match(r"^[A-D][\.\)]\s*", test):
-            abc_idx = i
+        if re.match(r'^(HA\(\d+\)|[A-D][\.\)])', test):
+
+            if current:
+                merged.append(current.strip())
+
+            current = line
+
+        else:
+
+            if current:
+                current += " " + line
+            else:
+                current = line
+
+    if current:
+        merged.append(current.strip())
+
+    return merged
+
+def parse_block(block):
+    """
+    Parse 1 block câu hỏi
+    """
+
+    lines = [x.strip() for x in block.splitlines() if x.strip()]
+
+    if len(lines) < 3:
+        raise ValueError("Block quá ngắn")
+
+    # -------------------------------------------------
+    # Tìm dòng chứa HA(...)
+    # -------------------------------------------------
+
+    q_line_index = -1
+
+    for i, line in enumerate(lines):
+        if "HA(" in line:
+            q_line_index = i
             break
 
-    # -----------------------------------------------------
-    # DẠNG A/B/C/D
-    # -----------------------------------------------------
+    if q_line_index == -1:
+        raise ValueError("Không tìm thấy HA(...)")
 
-    if abc_idx is not None:
+    question_line = lines[q_line_index]
 
-        question = " ".join(lines[:abc_idx]).strip()
+    # -------------------------------------------------
+    # Lấy nội dung câu hỏi
+    # -------------------------------------------------
 
-        options = []
-        answer = 0
+    if "=" in question_line:
+        question_text = question_line.split("=", 1)[1].strip()
+    else:
+        question_text = question_line
 
-        options = []
-        answer = 0
+    question_text = question_text.strip()
 
-        current = ""
-        current_correct = False
+    # bỏ dấu ngoặc kép
+    question_text = question_text.replace('"', '')
+    question_text = question_text.replace('“', '')
+    question_text = question_text.replace('”', '')
 
-        for line in lines[abc_idx:]:
+    # -------------------------------------------------
+    # Các dòng sau là đáp án
+    # -------------------------------------------------
 
-            raw = line
-
-            correct = False
-
-            if raw.startswith("*"):
-                correct = True
-                raw = raw[1:].strip()
-
-            # bắt đầu đáp án mới
-            if re.match(r"^[A-D][\.\)]\s*", raw):
-
-                if current:
-                    options.append(current.strip())
-
-                if correct:
-                    answer = len(options)
-
-                current = re.sub(
-                    r"^[A-D][\.\)]\s*",
-                    "",
-                    raw
-                ).strip()
-
-                current_correct = correct
-
-            else:
-                # dòng nối tiếp của đáp án trước
-                current += " " + raw.strip()
-
-        if current:
-            options.append(current.strip())
-
-        if len(options) >= 2:
-
-            return {
-                "id": qid,
-                "question": question,
-                "options": options,
-                "answer": answer
-            }
-
-    # -----------------------------------------------------
-    # DẠNG KHÔNG CÓ A/B/C/D
-    # -----------------------------------------------------
-
-    question = lines[0]
+    answer_lines = lines[q_line_index + 1:]
 
     options = []
-    answer = 0
+    correct_index = None
 
-    for line in lines[1:]:
+    for ans in answer_lines:
 
-        correct = False
+        ans = ans.strip()
 
-        if line.startswith("*"):
-            correct = True
-            line = line[1:].strip()
-
-        if not line:
+        if not ans:
             continue
 
-        if correct:
-            answer = len(options)
+        is_correct = False
 
-        options.append(line)
+        if ans.startswith("*"):
+            is_correct = True
+            ans = ans[1:].strip()
 
-    if len(options) >= 2:
+        options.append(ans)
 
-        return {
-            "id": qid,
-            "question": question,
-            "options": options,
-            "answer": answer
-        }
+        if is_correct:
+            correct_index = len(options) - 1
 
-    return None
+    if len(options) < 2:
+        raise ValueError("Không đủ đáp án")
+
+    if correct_index is None:
+        raise ValueError("Không tìm thấy đáp án đúng (*)")
+
+    return {
+        "question": question_text,
+        "options": options,
+        "answer": correct_index
+    }
 
 
 def main():
